@@ -70,14 +70,17 @@ class Fetcher:
 
     @staticmethod
     def _retry(call, tries: int = 3):
-        """Retry dropped connections and timeouts, which small theatre sites do now and then."""
+        """Retry dropped connections, timeouts and server errors (5xx), which small
+        theatre sites have now and then."""
         for i in range(tries):
             try:
-                return call()
+                r = call()
+                if r.status_code < 500 or i == tries - 1:
+                    return r
             except (requests.ConnectionError, requests.Timeout):
                 if i == tries - 1:
                     raise
-                time.sleep(20 * (i + 1))
+            time.sleep(20 * (i + 1))
 
     def get(self, url: str, **kw) -> str:
         self._wait()
