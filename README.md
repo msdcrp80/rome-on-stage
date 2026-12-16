@@ -76,3 +76,11 @@ Sapienza, Teatro Palladium, Teatro Belli, Teatro della Cometa, Off/Off Theatre.
 
 One run a day, one request at a time with a pause between them, an honest User-Agent,
 and every event links back to the venue's own page for details and tickets.
+
+## Weekly email
+
+`digest.py` runs after each daily build and writes `site/digest.json`: shows that
+first appeared in the past 7 days ("New this week", tracked in
+`site/first_seen.json`) and everything on in the next 3 weeks, one line per show,
+grouped by genre. A weekly scheduled task in Claude fetches that file and emails it
+from the owner's Gmail.
