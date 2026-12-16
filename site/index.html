@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music in Rome</title>
+<meta name="claude:search" content="A calendar of upcoming music performances in Rome, Italy, gathered from the Teatro dell'Opera di Roma, the Accademia di Santa Cecilia and the Auditorium Parco della Musica. A strip of bars shows how busy each day is; below it every performance is listed by date, with filters by venue and genre and a search box. Also called a concert listings page or an opera and concert agenda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141010);--ink:light-dark(#1b1515,#f3ece6);--mute:light-dark(#6b5f5a,#b3a59d);
+--red:#8e1b17;--red2:light-dark(#8e1b17,#e06a5c);--ochre:#d9a441;--line:light-dark(#eadfd8,#2e2522);--chip:light-dark(#f6efea,#221a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header{background:var(--red);color:#fff;padding-block:28px 0}
+h1{font:700 clamp(34px,6vw,52px)/1.05 Cinzel,Georgia,serif;margin:0;letter-spacing:.02em}
+.sub{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;margin:10px 0 18px;color:#f6d9cf}
+.sub b{color:#fff;font-weight:600}
+.sub a{color:var(--ochre);font-weight:600}
+#strip{display:flex;gap:2px;align-items:flex-end;height:150px;overflow-x:auto;padding-bottom:0;scrollbar-width:thin}
+.day{flex:0 0 10px;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;border:0;background:none;padding:0;position:relative}
+.day i{display:block;background:#fff;opacity:.85;border-radius:2px 2px 0 0}
+.day.we i{background:var(--ochre);opacity:1}
+.day:hover i,.day:focus-visible i{opacity:1;outline:2px solid var(--ochre)}
+.day.mstart::before{content:attr(data-m);position:absolute;top:0;left:0;font-size:13px;color:#f6d9cf;white-space:nowrap}
+.legend{font-size:13px;color:#f6d9cf;padding:8px 0 14px}
+.legend span{display:inline-block;width:10px;height:10px;background:var(--ochre);border-radius:2px;margin:0 4px 0 0;vertical-align:-1px}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row+.row{margin-top:8px}
+input[type=search]{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);flex:1 1 220px;min-height:44px}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.chip{font:500 14px Inter,sans-serif;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.lab{font-size:13px;color:var(--mute);margin-right:2px}
+#count{font-size:14px;color:var(--mute);margin-left:auto}
+main{padding-block:8px 48px}
+.d{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 20px;border-bottom:1px solid var(--line);padding-block:16px}
+.dh{line-height:1.1}
+.dh .n{font:700 34px/1 Cinzel,Georgia,serif;color:var(--red2)}
+.dh .w{font-size:13px;color:var(--mute);margin-top:4px}
+.dh .w b{color:var(--ink);font-weight:600}
+.ev{display:grid;grid-template-columns:52px minmax(0,1fr);gap:2px 12px;padding:6px 0}
+.ev+.ev{border-top:1px dashed var(--line)}
+.t{font-weight:600;font-variant-numeric:tabular-nums;padding-top:1px}
+.ti{font-weight:600;color:var(--ink);text-decoration:none}
+.ti:hover{color:var(--red2);text-decoration:underline}
+.meta{font-size:14px;color:var(--mute)}
+.pill{display:inline-block;font-size:13px;padding:0 8px;border-radius:999px;background:var(--chip);color:var(--ink);margin-right:6px}
+.pill.Opera{background:var(--red);color:#fff}.pill.Ballet{background:#3d4f7a;color:#fff}.pill.Classical{background:#5c3b2a;color:#fff}.pill.Jazz{background:#1f6157;color:#fff}.pill.Pop{background:var(--ochre);color:#1b1515}
+.buy{font-size:14px;color:var(--red2);margin-left:6px}
+.empty{padding:48px 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding-block:24px 40px;font-size:14px;color:var(--mute)}
+footer a{color:var(--red2)}
+@media(max-width:600px){.tools{position:static}.d{grid-template-columns:64px minmax(0,1fr);gap:0 12px}.dh .n{font-size:28px}#count{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="in">
+  <h1>Music in Rome</h1>
+  <div class="sub" id="sub"><span>Loading performances…</span></div>
+  <div id="strip" role="list" aria-label="Performances per day; select a day to jump to it"></div>
+  <div class="legend">Each bar is one day; its height is the number of performances. <span></span>Weekends.</div>
+ </div>
+</header>
+<div class="tools band">
+ <div class="in">
+  <div class="row"><input type="search" id="q" placeholder="Search a title, composer, artist or hall" aria-label="Search"><span id="count"></span></div>
+  <div class="row" id="venues"><span class="lab">Venue</span></div>
+  <div class="row" id="genres"><span class="lab">Genre</span></div>
+ </div>
+</div>
+<main class="band"><div class="in" id="list"></div></main>
+<footer class="band"><div class="in" id="foot">Data from each venue's own website, refreshed daily. Check times and buy tickets on the venue's page.</div></footer>
+<script>
+{
+const TZ='Europe/Rome';
+const GENRE={Opera:'Opera',Ballet:'Ballet',Danza:'Ballet',Classical:'Classical',Contemporanea:'Classical',
+ Jazz:'Jazz','Pop/Rock':'Pop','D\'autore':'Pop',World:'Pop',Gospel:'Pop',Elettronica:'Pop','Colonne sonore':'Pop'};
+const GLABEL={Opera:'Opera',Ballet:'Ballet & dance',Classical:'Classical',Jazz:'Jazz',Pop:'Pop, rock & songwriters',Other:'Talks, theatre & other'};
+const VSHORT={'Auditorium Parco della Musica':'Auditorium','Teatro Costanzi':'Teatro Costanzi','Teatro Nazionale':'Teatro Nazionale'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dayKey=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'});
+const hm=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
+const wd=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',weekday:'short'});
+const mon=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',month:'short',year:'numeric'});
+const monS=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',month:'short'});
+const st={q:'',venue:new Set(),genre:new Set()};
+let all=[];
+try{const s=JSON.parse(localStorage.getItem('rm-filters')||'{}');st.venue=new Set(s.venue||[]);st.genre=new Set(s.genre||[])}catch(e){}
+const save=()=>{try{localStorage.setItem('rm-filters',JSON.stringify({venue:[...st.venue],genre:[...st.genre]}))}catch(e){}};
+const vname=e=>e.venue==='Auditorium Parco della Musica'||!e.venue?'Auditorium':(VSHORT[e.venue]||'Other venues');
+
+function chips(id,items,set,label){
+ const box=document.getElementById(id);
+ box.insertAdjacentHTML('beforeend',items.map(([k,n])=>`<button class="chip" data-k="${esc(k)}" aria-pressed="${set.has(k)}">${esc(label(k))} <span style="opacity:.7">${n}</span></button>`).join(''));
+ box.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;const k=b.dataset.k;set.has(k)?set.delete(k):set.add(k);b.setAttribute('aria-pressed',set.has(k));save();render()});
+}
+function counts(f){const m=new Map();all.forEach(e=>m.set(f(e),(m.get(f(e))||0)+1));return [...m].sort((a,b)=>b[1]-a[1])}
+
+function shown(){
+ const q=st.q.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
+ return all.filter(e=>(!st.venue.size||st.venue.has(e._v))&&(!st.genre.size||st.genre.has(e._g))&&(!q||e._s.includes(q)));
+}
+
+function render(){
+ const evs=shown();
+ document.getElementById('count').textContent=`${evs.length} of ${all.length} performances`;
+ const by=new Map();evs.forEach(e=>{if(!by.has(e._d))by.set(e._d,[]);by.get(e._d).push(e)});
+ // day strip spans every day from today to the last event, empty days included
+ const strip=document.getElementById('strip');
+ if(all.length){
+  const first=new Date(all[0]._d+'T00:00:00Z'),last=new Date(all[all.length-1]._d+'T00:00:00Z');
+  const max=Math.max(1,...[...by.values()].map(a=>a.length));
+  const days=[];
+  for(let d=new Date(first);d<=last;d.setUTCDate(d.getUTCDate()+1)){
+   const k=d.toISOString().slice(0,10),n=(by.get(k)||[]).length,dow=d.getUTCDay();
+   days.push(`<button class="day${dow===0||dow===6?' we':''}${d.getUTCDate()===1||days.length===0?' mstart':''}" data-m="${esc(monS.format(d))}" data-d="${k}" role="listitem" aria-label="${esc(k)}: ${n} performances" title="${esc(wd.format(d)+' '+k)}: ${n}"><i style="height:${n?Math.max(4,n/max*100*0.82):0}%"></i></button>`);
+  }
+  strip.innerHTML=days.join('');
+ }
+ const list=document.getElementById('list');
+ if(!evs.length){list.innerHTML='<p class="empty">No performances match these filters.</p>';return}
+ let lastMonth='';
+ list.innerHTML=[...by].map(([k,a])=>{
+  const d=new Date(k+'T00:00:00Z');const m=mon.format(d);
+  const mh=m!==lastMonth?(lastMonth=m,`<h2 style="font:700 22px/1.1 Cinzel,Georgia,serif;margin:28px 0 0;color:var(--red2)">${esc(m)}</h2>`):'';
+  return mh+`<section class="d" id="d-${k}"><div class="dh"><div class="n">${d.getUTCDate()}</div><div class="w"><b>${esc(wd.format(d))}</b> ${esc(monS.format(d))}</div></div><div>`+
+  a.map(e=>`<div class="ev"><div class="t">${e._t}</div><div><a class="ti" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="meta"><span class="pill ${esc(e._g)}">${esc(e.category||'Other')}</span>${esc([e.hall,e.venue].filter(Boolean).join(', '))}${e.ticket_url?` <a class="buy" href="${esc(e.ticket_url)}" target="_blank" rel="noopener">Tickets</a>`:''}</div></div></div>`).join('')+'</div></section>';
+ }).join('');
+}
+
+document.getElementById('strip').addEventListener('click',ev=>{
+ const b=ev.target.closest('.day');if(!b)return;
+ let el=document.getElementById('d-'+b.dataset.d);
+ if(!el){el=[...document.querySelectorAll('.d')].find(s=>s.id.slice(2)>=b.dataset.d)}
+ if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+});
+let tq;document.getElementById('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{st.q=e.target.value;render()},120)});
+
+fetch('events.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
+ const today=dayKey.format(new Date());
+ all=data.events.map(e=>{const s=new Date(e.start);const g=GENRE[e.category]||'Other';
+  return {...e,_d:dayKey.format(s),_t:e.start.slice(11,16)==='00:00'?'':hm.format(s),_g:g,_v:vname(e),
+   _s:[e.title,e.hall,e.venue,e.category,e.organizer,...(e.tags||[])].join(' ').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')}})
+  .filter(e=>e._d>=today).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0);
+ const gen=new Date(data.generated);
+ const lastDay=all.length?new Date(all[all.length-1]._d+'T00:00:00Z'):null;
+ const ok=Object.entries(data.sources||{});
+ document.getElementById('sub').innerHTML=`<span><b>${all.length}</b> performances</span>`+
+  (lastDay?`<span>through <b>${esc(mon.format(lastDay))}</b></span>`:'')+
+  `<span>updated ${esc(gen.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:TZ}))}</span>`+
+  `<a href="calendar.ics">Add to your calendar (.ics)</a>`;
+ const bad=ok.filter(([,s])=>!s.ok).map(([k])=>k);
+ if(bad.length)document.getElementById('foot').insertAdjacentHTML('afterbegin',`<p style="color:var(--red2)">Last update failed for: ${esc(bad.join(', '))}. Their listings are from the previous good run.</p>`);
+ chips('venues',counts(e=>e._v),st.venue,k=>k);
+ chips('genres',counts(e=>e._g),st.genre,k=>GLABEL[k]||k);
+ render();
+}).catch(err=>{document.getElementById('sub').innerHTML=`<span>Could not load events.json (${esc(err.message)}). Run <b>python build.py</b> first.</span>`});
+}
+</script>
+</body>
+</html>
