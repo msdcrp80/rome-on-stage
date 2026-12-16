@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Music in Rome</title>
-<meta name="claude:search" content="A calendar of upcoming music performances in Rome, Italy, gathered from the Teatro dell'Opera di Roma, the Accademia di Santa Cecilia and the Auditorium Parco della Musica. A strip of bars shows how busy each day is; below it every performance is listed by date, with filters by venue and genre and a search box. Also called a concert listings page or an opera and concert agenda.">
+<title>Rome on stage</title>
+<meta name="claude:search" content="A day-by-day calendar of shows on stage in Rome, Italy: plays, musicals, comedy, opera, ballet and concerts from the city's main theatres and concert halls. A strip of bars shows how busy each day is; below it every performance is listed by date, with filters by theatre and genre and a search box. Also called a theatre listings page, what's-on guide or stage agenda.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -52,29 +52,33 @@ main{padding-block:8px 48px}
 .ti:hover{color:var(--red2);text-decoration:underline}
 .meta{font-size:14px;color:var(--mute)}
 .pill{display:inline-block;font-size:13px;padding:0 8px;border-radius:999px;background:var(--chip);color:var(--ink);margin-right:6px}
-.pill.Opera{background:var(--red);color:#fff}.pill.Ballet{background:#3d4f7a;color:#fff}.pill.Classical{background:#5c3b2a;color:#fff}.pill.Jazz{background:#1f6157;color:#fff}.pill.Pop{background:var(--ochre);color:#1b1515}
 .buy{font-size:14px;color:var(--red2);margin-left:6px}
 .empty{padding:48px 0;color:var(--mute)}
 footer{border-top:1px solid var(--line);padding-block:24px 40px;font-size:14px;color:var(--mute)}
 footer a{color:var(--red2)}
 @media(max-width:600px){.tools{position:static}.d{grid-template-columns:64px minmax(0,1fr);gap:0 12px}.dh .n{font-size:28px}#count{margin-left:0;width:100%}}
+.also{font-size:14px;color:var(--mute);padding:8px 0 2px;border-top:1px dashed var(--line);margin-top:4px}
+.also a{color:var(--ink);text-decoration:none;font-weight:500}.also a:hover{color:var(--red2);text-decoration:underline}
+.run{font-size:13px;font-weight:600;color:var(--red2);margin-right:6px}
+.pill.g0{background:var(--red);color:#fff}.pill.g1{background:#3d4f7a;color:#fff}.pill.g2{background:#5c3b2a;color:#fff}.pill.g3{background:var(--ochre);color:#1b1515}.pill.g4{background:#1f6157;color:#fff}.pill.g5{background:#7a3d6b;color:#fff}.pill.g6{background:#2f5d8a;color:#fff}.pill.g7{background:#9a5b12;color:#fff}
+@media(max-width:600px){.row.sc{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.row.sc .chip,.row.sc .lab{flex:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header class="band">
  <div class="in">
-  <h1>Music in Rome</h1>
+  <h1>Rome on stage</h1>
   <div class="sub" id="sub"><span>Loading performances…</span></div>
   <div id="strip" role="list" aria-label="Performances per day; select a day to jump to it"></div>
-  <div class="legend">Each bar is one day; its height is the number of performances. <span></span>Weekends.</div>
+  <div class="legend">Each bar is one day; its height is the number of shows on. <span></span>Weekends.</div>
  </div>
 </header>
 <div class="tools band">
  <div class="in">
-  <div class="row"><input type="search" id="q" placeholder="Search a title, composer, artist or hall" aria-label="Search"><span id="count"></span></div>
-  <div class="row" id="venues"><span class="lab">Venue</span></div>
-  <div class="row" id="genres"><span class="lab">Genre</span></div>
+  <div class="row"><input type="search" id="q" placeholder="Search a show, artist, composer or theatre" aria-label="Search"><span id="count"></span></div>
+  <div class="row sc" id="venues"><span class="lab">Theatre</span></div>
+  <div class="row sc" id="genres"><span class="lab">Genre</span></div>
  </div>
 </div>
 <main class="band"><div class="in" id="list"></div></main>
@@ -82,21 +86,21 @@ footer a{color:var(--red2)}
 <script>
 {
 const TZ='Europe/Rome';
-const GENRE={Opera:'Opera',Ballet:'Ballet',Danza:'Ballet',Classical:'Classical',Contemporanea:'Classical',
- Jazz:'Jazz','Pop/Rock':'Pop','D\'autore':'Pop',World:'Pop',Gospel:'Pop',Elettronica:'Pop','Colonne sonore':'Pop'};
-const GLABEL={Opera:'Opera',Ballet:'Ballet & dance',Classical:'Classical',Jazz:'Jazz',Pop:'Pop, rock & songwriters',Other:'Talks, theatre & other'};
-const VSHORT={'Auditorium Parco della Musica':'Auditorium','Teatro Costanzi':'Teatro Costanzi','Teatro Nazionale':'Teatro Nazionale'};
+const GORDER=['Opera','Ballet & dance','Classical','Concerts','Theatre','Musicals','Comedy','Family','Other'];
+const VSHORT={'Auditorium Parco della Musica':'Auditorium'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dayKey=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'});
 const hm=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit'});
 const wd=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',weekday:'short'});
-const mon=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',month:'short',year:'numeric'});
+const mon=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',month:'long',year:'numeric'});
 const monS=new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',month:'short'});
+const dm=k=>{const d=new Date(k+'T00:00:00Z');return d.getUTCDate()+' '+monS.format(d)};
+const addDays=(k,n)=>{const d=new Date(k+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const st={q:'',venue:new Set(),genre:new Set()};
-let all=[];
-try{const s=JSON.parse(localStorage.getItem('rm-filters')||'{}');st.venue=new Set(s.venue||[]);st.genre=new Set(s.genre||[])}catch(e){}
-const save=()=>{try{localStorage.setItem('rm-filters',JSON.stringify({venue:[...st.venue],genre:[...st.genre]}))}catch(e){}};
-const vname=e=>e.venue==='Auditorium Parco della Musica'||!e.venue?'Auditorium':(VSHORT[e.venue]||'Other venues');
+let all=[],today='';
+try{const s=JSON.parse(localStorage.getItem('ros-filters')||'{}');st.venue=new Set(s.venue||[]);st.genre=new Set(s.genre||[])}catch(e){}
+const save=()=>{try{localStorage.setItem('ros-filters',JSON.stringify({venue:[...st.venue],genre:[...st.genre]}))}catch(e){}};
+const gcls=g=>'g'+Math.max(0,GORDER.indexOf(g));
 
 function chips(id,items,set,label){
  const box=document.getElementById(id);
@@ -104,64 +108,69 @@ function chips(id,items,set,label){
  box.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;const k=b.dataset.k;set.has(k)?set.delete(k):set.add(k);b.setAttribute('aria-pressed',set.has(k));save();render()});
 }
 function counts(f){const m=new Map();all.forEach(e=>m.set(f(e),(m.get(f(e))||0)+1));return [...m].sort((a,b)=>b[1]-a[1])}
-
 function shown(){
  const q=st.q.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
- return all.filter(e=>(!st.venue.size||st.venue.has(e._v))&&(!st.genre.size||st.genre.has(e._g))&&(!q||e._s.includes(q)));
+ return all.filter(e=>(!st.venue.size||st.venue.has(e._v))&&(!st.genre.size||st.genre.has(e.genre))&&(!q||e._s.includes(q)));
 }
+const where=e=>[e.hall,e.venue].filter(Boolean).join(', ');
 
 function render(){
  const evs=shown();
- document.getElementById('count').textContent=`${evs.length} of ${all.length} performances`;
- const by=new Map();evs.forEach(e=>{if(!by.has(e._d))by.set(e._d,[]);by.get(e._d).push(e)});
- // day strip spans every day from today to the last event, empty days included
- const strip=document.getElementById('strip');
- if(all.length){
-  const first=new Date(all[0]._d+'T00:00:00Z'),last=new Date(all[all.length-1]._d+'T00:00:00Z');
-  const max=Math.max(1,...[...by.values()].map(a=>a.length));
-  const days=[];
-  for(let d=new Date(first);d<=last;d.setUTCDate(d.getUTCDate()+1)){
-   const k=d.toISOString().slice(0,10),n=(by.get(k)||[]).length,dow=d.getUTCDay();
-   days.push(`<button class="day${dow===0||dow===6?' we':''}${d.getUTCDate()===1||days.length===0?' mstart':''}" data-m="${esc(monS.format(d))}" data-d="${k}" role="listitem" aria-label="${esc(k)}: ${n} performances" title="${esc(wd.format(d)+' '+k)}: ${n}"><i style="height:${n?Math.max(4,n/max*100*0.82):0}%"></i></button>`);
-  }
-  strip.innerHTML=days.join('');
+ document.getElementById('count').textContent=`${evs.length} of ${all.length} listings`;
+ // days: full entries (performances, and runs on their first visible day) + runs continuing that day
+ const days=new Map(),get=k=>{if(!days.has(k))days.set(k,{full:[],also:[]});return days.get(k)};
+ for(const e of evs){
+  const first=e._d<today?today:e._d;
+  get(first).full.push(e);
+  if(e._end){for(let k=addDays(first,1),i=0;k<=e._end&&i<200;k=addDays(k,1),i++)get(k).also.push(e)}
  }
+ const keys=[...days.keys()].sort();
+ const strip=document.getElementById('strip');
+ if(keys.length){
+  const max=Math.max(1,...keys.map(k=>days.get(k).full.length+days.get(k).also.length));
+  const out=[];
+  for(let k=keys[0],i=0;k<=keys[keys.length-1]&&i<900;k=addDays(k,1),i++){
+   const d=new Date(k+'T00:00:00Z'),n=days.has(k)?days.get(k).full.length+days.get(k).also.length:0,dow=d.getUTCDay();
+   out.push(`<button class="day${dow===0||dow===6?' we':''}${d.getUTCDate()===1||i===0?' mstart':''}" data-m="${esc(monS.format(d))}" data-d="${k}" role="listitem" aria-label="${esc(k)}: ${n} shows" title="${esc(wd.format(d)+' '+dm(k))}: ${n} shows"><i style="height:${n?Math.max(4,n/max*82):0}%"></i></button>`);
+  }
+  strip.innerHTML=out.join('');
+ }else strip.innerHTML='';
  const list=document.getElementById('list');
- if(!evs.length){list.innerHTML='<p class="empty">No performances match these filters.</p>';return}
+ if(!evs.length){list.innerHTML='<p class="empty">Nothing matches these filters.</p>';return}
  let lastMonth='';
- list.innerHTML=[...by].map(([k,a])=>{
-  const d=new Date(k+'T00:00:00Z');const m=mon.format(d);
+ list.innerHTML=keys.map(k=>{
+  const {full,also}=days.get(k);const d=new Date(k+'T00:00:00Z');const m=mon.format(d);
   const mh=m!==lastMonth?(lastMonth=m,`<h2 style="font:700 22px/1.1 Cinzel,Georgia,serif;margin:28px 0 0;color:var(--red2)">${esc(m)}</h2>`):'';
-  return mh+`<section class="d" id="d-${k}"><div class="dh"><div class="n">${d.getUTCDate()}</div><div class="w"><b>${esc(wd.format(d))}</b> ${esc(monS.format(d))}</div></div><div>`+
-  a.map(e=>`<div class="ev"><div class="t">${e._t}</div><div><a class="ti" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="meta"><span class="pill ${esc(e._g)}">${esc(e.category||'Other')}</span>${esc([e.hall,e.venue].filter(Boolean).join(', '))}${e.ticket_url?` <a class="buy" href="${esc(e.ticket_url)}" target="_blank" rel="noopener">Tickets</a>`:''}</div></div></div>`).join('')+'</div></section>';
+  full.sort((a,b)=>(a._t||'99').localeCompare(b._t||'99'));
+  const rows=full.map(e=>`<div class="ev"><div class="t">${e._t}</div><div><a class="ti" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="meta">${e._end?`<span class="run">${e._d<today?'Running until':'Runs to'} ${esc(dm(e._end))}</span>`:''}<span class="pill ${gcls(e.genre)}">${esc(e.genre)}</span>${esc(where(e))}${e.ticket_url?` <a class="buy" href="${esc(e.ticket_url)}" target="_blank" rel="noopener">Tickets</a>`:''}</div></div></div>`).join('');
+  const al=also.length?`<div class="also">Also on stage: ${also.map(e=>`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a> (${esc(e.venue)}, to ${esc(dm(e._end))})`).join(' · ')}</div>`:'';
+  return mh+`<section class="d" id="d-${k}"><div class="dh"><div class="n">${d.getUTCDate()}</div><div class="w"><b>${esc(wd.format(d))}</b> ${esc(monS.format(d))}</div></div><div>${rows}${al}</div></section>`;
  }).join('');
 }
 
 document.getElementById('strip').addEventListener('click',ev=>{
  const b=ev.target.closest('.day');if(!b)return;
- let el=document.getElementById('d-'+b.dataset.d);
- if(!el){el=[...document.querySelectorAll('.d')].find(s=>s.id.slice(2)>=b.dataset.d)}
+ const el=document.getElementById('d-'+b.dataset.d)||[...document.querySelectorAll('.d')].find(s=>s.id.slice(2)>=b.dataset.d);
  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
 });
 let tq;document.getElementById('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{st.q=e.target.value;render()},120)});
 
 fetch('events.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
- const today=dayKey.format(new Date());
- all=data.events.map(e=>{const s=new Date(e.start);const g=GENRE[e.category]||'Other';
-  return {...e,_d:dayKey.format(s),_t:e.start.slice(11,16)==='00:00'?'':hm.format(s),_g:g,_v:vname(e),
-   _s:[e.title,e.hall,e.venue,e.category,e.organizer,...(e.tags||[])].join(' ').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')}})
-  .filter(e=>e._d>=today).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0);
- const gen=new Date(data.generated);
- const lastDay=all.length?new Date(all[all.length-1]._d+'T00:00:00Z'):null;
- const ok=Object.entries(data.sources||{});
- document.getElementById('sub').innerHTML=`<span><b>${all.length}</b> performances</span>`+
-  (lastDay?`<span>through <b>${esc(mon.format(lastDay))}</b></span>`:'')+
-  `<span>updated ${esc(gen.toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:TZ}))}</span>`+
+ today=dayKey.format(new Date());
+ all=data.events.map(e=>{const s=new Date(e.start);
+  return {...e,genre:e.genre||'Other',_d:dayKey.format(s),_end:e.end||'',_t:e.start.slice(11,16)==='00:00'?'':hm.format(s),_v:VSHORT[e.venue]||e.venue||'Other',
+   _s:[e.title,e.hall,e.venue,e.genre,e.category,e.organizer,...(e.tags||[])].join(' ').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')}})
+  .filter(e=>(e._end||e._d)>=today).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0);
+ const last=all.reduce((m,e)=>(e._end||e._d)>m?(e._end||e._d):m,'');
+ const theatres=new Set(all.map(e=>e._v)).size;
+ document.getElementById('sub').innerHTML=`<span><b>${all.length}</b> listings at <b>${theatres}</b> venues</span>`+
+  (last?`<span>through <b>${esc(mon.format(new Date(last+'T00:00:00Z')))}</b></span>`:'')+
+  `<span>updated ${esc(new Date(data.generated).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:TZ}))}</span>`+
   `<a href="calendar.ics">Add to your calendar (.ics)</a>`;
- const bad=ok.filter(([,s])=>!s.ok).map(([k])=>k);
+ const bad=Object.entries(data.sources||{}).filter(([,s])=>!s.ok).map(([k])=>k);
  if(bad.length)document.getElementById('foot').insertAdjacentHTML('afterbegin',`<p style="color:var(--red2)">Last update failed for: ${esc(bad.join(', '))}. Their listings are from the previous good run.</p>`);
  chips('venues',counts(e=>e._v),st.venue,k=>k);
- chips('genres',counts(e=>e._g),st.genre,k=>GLABEL[k]||k);
+ chips('genres',counts(e=>e.genre).sort((a,b)=>GORDER.indexOf(a[0])-GORDER.indexOf(b[0])),st.genre,k=>k);
  render();
 }).catch(err=>{document.getElementById('sub').innerHTML=`<span>Could not load events.json (${esc(err.message)}). Run <b>python build.py</b> first.</span>`});
 }

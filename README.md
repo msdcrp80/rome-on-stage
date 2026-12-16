@@ -1,13 +1,33 @@
-# Music in Rome
+# Rome on stage
 
-One calendar of every announced music performance at Rome's main venues,
-refreshed daily from the venues' own websites.
+One calendar of what's on at Rome's theatres and concert halls (plays, musicals,
+comedy, opera, ballet, concerts), refreshed daily from the venues' own websites.
+Stadium and arena concerts are deliberately out of scope.
 
-| Source | What it covers | How it's read |
-|---|---|---|
-| `scrapers/operaroma.py` | Teatro dell'Opera di Roma: Teatro Costanzi, Teatro Nazionale, Caracalla, other spaces | The season list (`admin-ajax.php?action=stagione`), then each show's page for every performance date and time |
-| `scrapers/santacecilia.py` | Accademia di Santa Cecilia concerts at the Auditorium | The concert calendar (`?pg=N` returns everything at once); exact times from each concert's add-to-calendar link. Concerts on tour abroad are skipped |
-| `scrapers/auditorium.py` | Fondazione Musica per Roma at the Auditorium Parco della Musica: pop, jazz, songwriters, festivals, talks | The `/it/eventi/page/N/` listing cards. Santa Cecilia concerts listed there are skipped as duplicates |
+| Source | Venues | How it's read | Times? |
+|---|---|---|---|
+| `operaroma.py` | Teatro Costanzi, Teatro Nazionale, Caracalla (Opera di Roma) | Season list endpoint, then each show's page | Every performance |
+| `santacecilia.py` | Santa Cecilia concerts at the Auditorium | Concert calendar (`?pg=N`); tour dates abroad skipped | Every concert |
+| `auditorium.py` | Auditorium Parco della Musica (pop, jazz, festivals, talks) | `/it/eventi/page/N/` cards; Santa Cecilia duplicates skipped | Every event |
+| `teatro256.py` | Teatro Brancaccio, Sala Umberto | `/wp-json/teatro256/v1/spettacoli-futuri` (same theme on both sites) | Every performance |
+| `vittoria.py` | Teatro Vittoria | WordPress API for the season, then each show's "Calendario delle repliche" table | Every performance |
+| `olimpico.py` | Teatro Olimpico | The Events Calendar API (`/wp-json/tribe/events/v1/events`) | Date range only |
+| `teatrodiroma.py` | Teatro Argentina, India, Valle, Torlonia | `/wp-json/tdr/v2/plays/calendar` (POST); tours skipped | Date range only |
+| `ghione.py` | Teatro Ghione | iCal export (`/spettacoli/?ical=1`, slow: 1–2 min) | Date range only |
+
+Where a site gives only a run ("17 Dec – 6 Jan"), the event has an `end` date and
+no time; the page lists it in full on its opening day and as "Also on stage" on the
+following days. Some runs are series of separate evenings (e.g. a concert season),
+so check the theatre's page for the exact nights.
+
+Genres are unified in `build.py` (`GENRES`, `PRIORITY`, `TITLE_HINTS`) into: Opera,
+Ballet & dance, Classical, Concerts, Theatre, Musicals, Comedy, Family, Other.
+
+### Not covered yet
+
+Teatro Sistina, Quirino, Ambra Jovinelli, Parioli and Manzoni: their sites reset the
+connection from the build environment (bot protection or a wrong domain; not yet known).
+Teatro Vascello answered 403. Worth retrying from GitHub Actions or your own computer.
 
 ## Output
 
@@ -19,7 +39,7 @@ refreshed daily from the venues' own websites.
 
 ```bash
 pip install -r requirements.txt
-python build.py              # all venues, takes about 2 minutes (polite 1.5 s between requests)
+python build.py              # all venues, takes about 6-7 minutes (polite 1.5 s between requests)
 python build.py operaroma    # just one venue; the others keep their last data
 cd site && python -m http.server 8000   # then open http://localhost:8000
 ```
@@ -46,8 +66,8 @@ Write `scrapers/<venue>.py` with a `scrape(fetcher) -> list[Event]` function and
 `<script type="application/ld+json">` with `"@type": "Event"`, an `.ics` or RSS feed,
 a WordPress REST/AJAX endpoint, and "add to calendar" links.
 
-Good next candidates: Teatro Olimpico (Accademia Filarmonica Romana), IUC at the Aula
-Magna of Sapienza, Teatro Sistina and Teatro Brancaccio (musicals), Teatro Palladium.
+Good next candidates: the ones under "Not covered yet", IUC at the Aula Magna of
+Sapienza, Teatro Palladium, Teatro Belli, Teatro della Cometa, Off/Off Theatre.
 
 ## Being polite
 

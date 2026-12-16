@@ -11,14 +11,62 @@ import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from scrapers import auditorium, operaroma, santacecilia
+import re
+from datetime import date
+
+from scrapers import (auditorium, ghione, olimpico, operaroma, santacecilia,
+                      teatro256, teatrodiroma, vittoria)
 from scrapers.common import Event, Fetcher, ROME
 
 SCRAPERS = {
     "operaroma": operaroma.scrape,
     "santacecilia": santacecilia.scrape,
     "auditorium": auditorium.scrape,
+    "brancaccio": teatro256.brancaccio,
+    "salaumberto": teatro256.salaumberto,
+    "olimpico": olimpico.scrape,
+    "teatrodiroma": teatrodiroma.scrape,
+    "vittoria": vittoria.scrape,
+    "ghione": ghione.scrape,
 }
+
+# One genre list for every venue. Keys are lower-case labels the sites use.
+GENRES = {
+    "Opera": ["opera", "opere", "opera e operette", "operetta", "opere in concerto"],
+    "Ballet & dance": ["ballet", "balletti", "balletto", "danza", "dance"],
+    "Classical": ["classical", "contemporanea", "classica", "concerti sinfonici"],
+    "Concerts": ["pop/rock", "jazz", "d'autore", "world", "gospel", "elettronica", "colonne sonore",
+                 "concerti", "concerto", "music", "musica", "tributo"],
+    "Musicals": ["musical", "commedia musicale"],
+    "Comedy": ["comedy", "commedia", "comico", "cabaret", "stand up", "stand-up", "comici"],
+    "Theatre": ["prosa", "teatro", "theatre", "drammaturgia", "fuori abbonamento", "abbonamento"],
+    "Family": ["family", "famiglie", "bambini", "ragazzi", "abracadabra", "magia", "kids"],
+}
+TITLE_HINTS = [  # when a site gives no genre, the title often does
+    ("Musicals", r"\bmusical\b"), ("Ballet & dance", r"ballett|\bdanza\b|schiaccianoci|lago dei cigni"),
+    ("Concerts", r"tribute|\bin concerto\b|\blive\b|orchestra|\bband\b|sinfoni"),
+    ("Comedy", r"stand.?up|comedy|\bshow\b"), ("Opera", r"\boperett|\bopera\b"),
+]
+# Theatres whose shows are plays unless the site says otherwise
+THEATRE_DEFAULT = {"brancaccio", "salaumberto", "olimpico", "teatrodiroma", "vittoria", "ghione"}
+
+
+# When a show carries several labels, the first genre in this list wins
+PRIORITY = ["Musicals", "Opera", "Ballet & dance", "Comedy", "Classical", "Concerts", "Family"]
+VENUE_ALIASES = {"Teatro Valle Franca Valeri": "Teatro Valle"}
+
+
+def genre_of(e: dict) -> str:
+    labels = [x.lower().strip().replace("-", " ") for x in [e.get("category", "")] + list(e.get("tags", [])) if x]
+    for g in PRIORITY:
+        if any(lab in GENRES[g] for lab in labels):
+            return g
+    for g, rx in TITLE_HINTS:
+        if re.search(rx, e["title"], re.I):
+            return g
+    if any(lab in GENRES["Theatre"] for lab in labels) or e["source"] in THEATRE_DEFAULT:
+        return "Theatre"
+    return "Other"
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "site" / "events.json"
@@ -42,20 +90,22 @@ def fold(line: str) -> str:
 
 def write_ics(events: list[dict]) -> None:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//roma-musica//IT",
-             "CALSCALE:GREGORIAN", "X-WR-CALNAME:Musica a Roma", "X-WR-TIMEZONE:Europe/Rome"]
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//rome-on-stage//IT",
+             "CALSCALE:GREGORIAN", "X-WR-CALNAME:Rome on stage", "X-WR-TIMEZONE:Europe/Rome"]
     for e in events:
         start = datetime.fromisoformat(e["start"])
         utc = start.astimezone(timezone.utc)
         all_day = start.hour == 0 and start.minute == 0
-        lines += ["BEGIN:VEVENT", f"UID:{e['id']}@roma-musica", f"DTSTAMP:{stamp}"]
+        lines += ["BEGIN:VEVENT", f"UID:{e['id']}@rome-on-stage", f"DTSTAMP:{stamp}"]
         if all_day:
+            last = date.fromisoformat(e["end"]) if e.get("end") else start.date()
             lines.append(f"DTSTART;VALUE=DATE:{start:%Y%m%d}")
+            lines.append(f"DTEND;VALUE=DATE:{last + timedelta(days=1):%Y%m%d}")
         else:
             lines.append(f"DTSTART:{utc:%Y%m%dT%H%M%SZ}")
             lines.append(f"DTEND:{(utc + timedelta(hours=2)):%Y%m%dT%H%M%SZ}")
         where = ", ".join(x for x in (e["hall"], e["venue"]) if x)
-        desc = " · ".join(x for x in (e["category"], e["organizer"], e["url"]) if x)
+        desc = " · ".join(x for x in (e["genre"], e["organizer"], e["url"]) if x)
         lines += [f"SUMMARY:{ics_escape(e['title'])}", f"LOCATION:{ics_escape(where)}",
                   f"DESCRIPTION:{ics_escape(desc)}"]
         if e["url"]:
@@ -98,13 +148,18 @@ def main(only: list[str]) -> int:
             all_events += [_from_dict(e) for e in kept]
 
     cutoff = datetime.now(ROME) - timedelta(hours=6)
+    today = datetime.now(ROME).date()
     seen, events = set(), []
     for e in sorted(all_events, key=lambda e: (e.start, e.title)):
-        key = (e.start, e.title.lower(), e.venue)
-        if e.start < cutoff or key in seen:
+        key = (e.start, e.end, e.title.lower(), e.venue)
+        over = e.end < today if e.end else e.start < cutoff and not (e.start.hour == 0 and e.start.date() == today)
+        if over or key in seen:
             continue
         seen.add(key)
-        events.append(e.to_dict())
+        d = e.to_dict()
+        d["venue"] = VENUE_ALIASES.get(d["venue"], d["venue"])
+        d["genre"] = genre_of(d)
+        events.append(d)
 
     DATA.parent.mkdir(exist_ok=True)
     DATA.write_text(json.dumps({
@@ -117,8 +172,9 @@ def main(only: list[str]) -> int:
 
 
 def _from_dict(d: dict) -> Event:
-    d = {k: v for k, v in d.items() if k != "id"}
+    d = {k: v for k, v in d.items() if k not in ("id", "genre")}
     d["start"] = datetime.fromisoformat(d["start"])
+    d["end"] = date.fromisoformat(d["end"]) if d.get("end") else None
     return Event(**d)
 
 
