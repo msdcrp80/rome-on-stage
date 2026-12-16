@@ -14,6 +14,7 @@ Stadium and arena concerts are deliberately out of scope.
 | `olimpico.py` | Teatro Olimpico | The Events Calendar API (`/wp-json/tribe/events/v1/events`) | Date range only |
 | `teatrodiroma.py` | Teatro Argentina, India, Valle, Torlonia | `/wp-json/tdr/v2/plays/calendar` (POST); tours skipped | Date range only |
 | `ghione.py` | Teatro Ghione | iCal export (`/spettacoli/?ical=1`, slow: 1–2 min) | Date range only |
+| `comune.py` | Every other theatre and concert hall in Rome's official listing: Sistina, Quirino, Ambra Jovinelli, Parioli, Manzoni, Vascello, de' Servi, Belli, Off/Off, Casa del Jazz, Aula Magna (IUC) and ~40 more | 060608's public API (`ws.comune.roma.it/060608/api/public/entita/ricerca`), categories Teatro, Musica, Danza. Kept only when the host is a theatre, concert hall, Casa della cultura or conservatory; stadiums, arenas, clubs, bars, hotels and months-long "season" placeholders are dropped, and so are venues already read directly | Date range only |
 
 Where a site gives only a run ("17 Dec – 6 Jan"), the event has an `end` date and
 no time; the page lists it in full on its opening day and as "Also on stage" on the
@@ -23,11 +24,13 @@ so check the theatre's page for the exact nights.
 Genres are unified in `build.py` (`GENRES`, `PRIORITY`, `TITLE_HINTS`) into: Opera,
 Ballet & dance, Classical, Concerts, Theatre, Musicals, Comedy, Family, Other.
 
-### Not covered yet
+### Coverage notes
 
-Teatro Sistina, Quirino, Ambra Jovinelli, Parioli and Manzoni: their sites reset the
-connection from the build environment (bot protection or a wrong domain; not yet known).
-Teatro Vascello answered 403. Worth retrying from GitHub Actions or your own computer.
+Venues that come only from the city listing (060608) depend on each theatre
+submitting its programme there, so some show fewer listings than their own site
+(e.g. Sistina, Quirino, Manzoni). Their own sites refused connections from the
+build environment; a direct scraper is worth trying where they turn out reachable
+(Manzoni's site is `teatromanzoniroma.it`).
 
 ## Output
 
