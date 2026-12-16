@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-16T17:21:12+01:00",
+ "generated": "2026-12-16T17:44:20+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
-   "count": 120
+   "count": 126
   },
   "santacecilia": {
    "ok": true,
@@ -5609,21 +5609,6 @@
    "genre": "Classical"
   },
   {
-   "title": "RAFFAELLA il musical",
-   "start": "2027-02-11T16:00:00+01:00",
-   "venue": "Teatro Brancaccio",
-   "hall": "",
-   "category": "musical",
-   "organizer": "Teatro Brancaccio",
-   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/raffaella-il-musical/",
-   "ticket_url": "",
-   "source": "brancaccio",
-   "tags": [],
-   "end": null,
-   "id": "a9cfe59089154fcb",
-   "genre": "Musicals"
-  },
-  {
    "title": "Antonio Pappano / Jan Lisiecki",
    "start": "2027-02-11T19:30:00+01:00",
    "venue": "Auditorium Parco della Musica",
@@ -5637,6 +5622,21 @@
    "end": null,
    "id": "9ef2d817db319d60",
    "genre": "Classical"
+  },
+  {
+   "title": "RAFFAELLA il musical",
+   "start": "2027-02-11T21:00:00+01:00",
+   "venue": "Teatro Brancaccio",
+   "hall": "",
+   "category": "musical",
+   "organizer": "Teatro Brancaccio",
+   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/raffaella-il-musical/",
+   "ticket_url": "",
+   "source": "brancaccio",
+   "tags": [],
+   "end": null,
+   "id": "b15566bdf5d6f87d",
+   "genre": "Musicals"
   },
   {
    "title": "Rumori Fuori Scena",
@@ -7908,21 +7908,6 @@
    "genre": "Theatre"
   },
   {
-   "title": "I due Foscari (Giuseppe Verdi)",
-   "start": "2027-03-13T00:00:00+01:00",
-   "venue": "Teatro Costanzi",
-   "hall": "",
-   "category": "Opera",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
-   "ticket_url": "",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "db442e174b966be7",
-   "genre": "Opera"
-  },
-  {
    "title": "Baby sound 0/2 e donne in gravidanza",
    "start": "2027-03-13T15:30:00+01:00",
    "venue": "Auditorium Parco della Musica",
@@ -7983,6 +7968,21 @@
    "end": null,
    "id": "eef19ce0346fe7cc",
    "genre": "Theatre"
+  },
+  {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-13T20:00:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243588/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "0f18d79dbe34edcc",
+   "genre": "Opera"
   },
   {
    "title": "Vincen García",
@@ -8088,6 +8088,21 @@
    "end": null,
    "id": "0826a8227199de3d",
    "genre": "Theatre"
+  },
+  {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-14T16:30:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243589/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "69724b5827d8e815",
+   "genre": "Opera"
   },
   {
    "title": "Les Étoiles",
@@ -8242,6 +8257,21 @@
    "genre": "Theatre"
   },
   {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-16T20:00:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243590/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "e178eb7256141331",
+   "genre": "Opera"
+  },
+  {
    "title": "Non c’è due senza me",
    "start": "2027-03-16T21:00:00+01:00",
    "venue": "Teatro Vittoria",
@@ -8289,6 +8319,21 @@
    "end": null,
    "id": "14646236bee1ea0f",
    "genre": "Theatre"
+  },
+  {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-17T20:00:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243591/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "ccea54360da625ba",
+   "genre": "Opera"
   },
   {
    "title": "Lucas e Arthur Jussen",
@@ -8488,6 +8533,21 @@
    "genre": "Classical"
   },
   {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-19T20:00:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243592/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "0c218f5c1d478e4d",
+   "genre": "Opera"
+  },
+  {
    "title": "FRIDA Opera Musical",
    "start": "2027-03-19T20:30:00+01:00",
    "venue": "Teatro Brancaccio",
@@ -8548,6 +8608,21 @@
    "end": null,
    "id": "1a67900307f82656",
    "genre": "Classical"
+  },
+  {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-20T18:00:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243593/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "150bd2d56d6495e4",
+   "genre": "Opera"
   },
   {
    "title": "Non c’è due senza me",
@@ -8612,6 +8687,21 @@
    "end": null,
    "id": "597c47cb8a845f8c",
    "genre": "Musicals"
+  },
+  {
+   "title": "I due Foscari (Giuseppe Verdi)",
+   "start": "2027-03-21T16:30:00+01:00",
+   "venue": "Teatro Costanzi",
+   "hall": "",
+   "category": "Opera",
+   "organizer": "Teatro dell'Opera di Roma",
+   "url": "https://www.operaroma.it/spettacoli/i-due-foscari/",
+   "ticket_url": "https://www.ticketone.it/event/i-due-foscari-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243594/?affiliate=FND",
+   "source": "operaroma",
+   "tags": [],
+   "end": null,
+   "id": "e859dab43cafecec",
+   "genre": "Opera"
   },
   {
    "title": "Dialoghi sulla Costituzione 2027 – “Future generazioni”",
