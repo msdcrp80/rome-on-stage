@@ -14,7 +14,7 @@ from pathlib import Path
 import re
 from datetime import date
 
-from scrapers import (auditorium, comune, ghione, olimpico, operaroma, santacecilia,
+from scrapers import (auditorium, comune, ghione, manzoni, olimpico, operaroma, santacecilia,
                       teatro256, teatrodiroma, vittoria)
 from scrapers.common import Event, Fetcher, ROME
 
@@ -28,6 +28,7 @@ SCRAPERS = {
     "teatrodiroma": teatrodiroma.scrape,
     "vittoria": vittoria.scrape,
     "ghione": ghione.scrape,
+    "manzoni": manzoni.scrape,
     "comune": comune.scrape,   # last: fills in the theatres not read directly
 }
 
@@ -49,7 +50,7 @@ TITLE_HINTS = [  # when a site gives no genre, the title often does
     ("Comedy", r"stand.?up|comedy|\bshow\b"), ("Opera", r"\boperett|\bopera\b"),
 ]
 # Theatres whose shows are plays unless the site says otherwise
-THEATRE_DEFAULT = {"comune", "brancaccio", "salaumberto", "olimpico", "teatrodiroma", "vittoria", "ghione"}
+THEATRE_DEFAULT = {"comune", "brancaccio", "salaumberto", "olimpico", "teatrodiroma", "vittoria", "ghione", "manzoni"}
 
 
 # When a show carries several labels, the first genre in this list wins

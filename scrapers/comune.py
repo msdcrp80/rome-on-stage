@@ -1,7 +1,7 @@
 """Rome's official events listing (060608, Roma Capitale).
 
 Fills in the theatres and concert halls we don't read directly (Sistina,
-Quirino, Ambra Jovinelli, Parioli, Manzoni, Vascello, de' Servi, Belli, ...).
+Quirino, Ambra Jovinelli, Parioli, Vascello, de' Servi, Belli, ...).
 The same public API powers 060608.comune.roma.it/eventi. Listings give dates
 but no showtimes. Only events hosted in theatres, concert halls and similar
 are kept: stadiums, arenas, clubs, bars and hotels are left out on purpose.
@@ -21,7 +21,8 @@ STAGE_KINDS = {"teatri", "sale-da-concerto", "case-della-cultura", "accademie-e-
 SKIP_VENUES = {"Atlantico", "Orion Live Club", "Piazza Navona"}
 # Already read straight from the venue's own site, with more detail.
 COVERED = ("Auditorium Parco della Musica", "Teatro Olimpico", "Teatro Brancaccio", "Teatro di Roma",
-           "Teatro Vittoria", "Teatro Costanzi", "Teatro Nazionale", "Sala Umberto", "Teatro Ghione")
+           "Teatro Vittoria", "Teatro Costanzi", "Teatro Nazionale", "Sala Umberto", "Teatro Ghione",
+           "Teatro Manzoni")
 RENAME = {"Teatro Sistina - Il Sistina": "Teatro Sistina",
           "Teatro Quirino Vittorio Gassman": "Teatro Quirino",
           "Teatro Parioli Costanzo": "Teatro Parioli",
