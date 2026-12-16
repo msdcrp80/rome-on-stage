@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:41:13+01:00",
+ "generated": "2026-12-16T18:47:13+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -34,8 +34,8 @@
    "count": 125
   },
   "ghione": {
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://www.teatroghione.it/spettacoli/?ical=1"
   },
   "manzoni": {
    "ok": true,
