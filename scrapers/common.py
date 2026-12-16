@@ -68,10 +68,21 @@ class Fetcher:
             time.sleep(DELAY_SECONDS - gap)
         self._last = time.monotonic()
 
+    @staticmethod
+    def _retry(call, tries: int = 3):
+        """Retry dropped connections and timeouts, which small theatre sites do now and then."""
+        for i in range(tries):
+            try:
+                return call()
+            except (requests.ConnectionError, requests.Timeout):
+                if i == tries - 1:
+                    raise
+                time.sleep(20 * (i + 1))
+
     def get(self, url: str, **kw) -> str:
         self._wait()
         kw.setdefault("timeout", 40)
-        r = self.s.get(url, **kw)
+        r = self._retry(lambda: self.s.get(url, **kw))
         r.raise_for_status()
         r.encoding = r.encoding or "utf-8"
         return r.text
@@ -79,7 +90,7 @@ class Fetcher:
     def post(self, url: str, data: dict, **kw) -> str:
         self._wait()
         kw.setdefault("timeout", 40)
-        r = self.s.post(url, data=data, **kw)
+        r = self._retry(lambda: self.s.post(url, data=data, **kw))
         r.raise_for_status()
         return r.text
 
