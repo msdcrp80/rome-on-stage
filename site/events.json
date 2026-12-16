@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:20:35+01:00",
+ "generated": "2026-12-16T18:29:01+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -34,8 +34,8 @@
    "count": 125
   },
   "ghione": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "count": 30
   },
   "comune": {
    "ok": true,
