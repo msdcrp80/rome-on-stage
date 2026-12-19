@@ -219,7 +219,7 @@ def main(only: list[str]) -> int:
 
 
 def _from_dict(d: dict) -> Event:
-    d = {k: v for k, v in d.items() if k not in ("id", "genre")}
+    d = {k: v for k, v in d.items() if k not in ("id", "genre", "family")}
     d["start"] = datetime.fromisoformat(d["start"])
     d["end"] = date.fromisoformat(d["end"]) if d.get("end") else None
     return Event(**d)
