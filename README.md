@@ -12,9 +12,17 @@ Stadium and arena concerts are deliberately out of scope.
 | `teatro256.py` | Teatro Brancaccio, Sala Umberto | `/wp-json/teatro256/v1/spettacoli-futuri` (same theme on both sites) | Every performance |
 | `vittoria.py` | Teatro Vittoria | WordPress API for the season, then each show's "Calendario delle repliche" table | Every performance |
 | `olimpico.py` | Teatro Olimpico | The Events Calendar API (`/wp-json/tribe/events/v1/events`) | Date range only |
-| `teatrodiroma.py` | Teatro Argentina, India, Valle, Torlonia | `/wp-json/tdr/v2/plays/calendar` (POST); tours skipped | Date range only |
+| `teatrodiroma.py` | Teatro Argentina, India, Valle, Torlonia | `/wp-json/tdr/v2/plays/calendar` (POST); tours skipped. Kids' season ("Teatro Ragazzi") from its programme page, with age ranges | Date range only |
 | `manzoni.py` | Teatro Manzoni | `/programma/` page, then each show's "Dettaglio orari" lines (the site's events API needs a login); year-long series pages skipped | Every performance for short engagements; date range for long runs |
 | `ghione.py` | Teatro Ghione | iCal export (`/spettacoli/?ical=1`, slow: 1–2 min) | Date range only |
+| `lazzaroni.py` | Teatro di Villa Lazzaroni (kids' and adult shows) | Season page under "In scena"; kids' shows flagged from their descriptions | Date only |
+| `teatroverde.py` | Teatro Verde (children's theatre) | "Famiglie a Teatro" cards, times from each show page; school matinées skipped | Every performance |
+| `lemaschere.py` | Teatro Le Maschere ("Fiabe e biscottini") | WordPress API, then each show's "Date e orari"; school shows skipped | Every performance |
+| `sancarlino.py` | Teatro San Carlino (puppets, Villa Borghese) | WordPress API of its events calendar (one post per performance) | Every performance |
+| `marconi.py` | Kids' seasons of Teatro Marconi and Teatro Nino Manfredi | `/spettacoli/per-bambini-ragazzi`, then each show's "Orari" box | Every performance |
+| `teatro7off.py` | Teatro 7 Off kids | Only the next kids' show (named on the home page; the season itself is in poster images) | Next show only |
+| `parioli.py` | Il Parioli Kids | WordPress API (category "Il Parioli Kids"), then each show's "Orari Repliche" | Every performance |
+| `extrateatro.py` | ExtraTeatro (bilingual Italian/English shows for children, mostly at Teatro Belli) | Families page; the site's server often drops connections, so it retries | Every performance |
 | `comune.py` | Every other theatre and concert hall in Rome's official listing: Sistina, Quirino, Ambra Jovinelli, Parioli, Vascello, de' Servi, Belli, Off/Off, Casa del Jazz, Aula Magna (IUC) and ~40 more | 060608's public API (`ws.comune.roma.it/060608/api/public/entita/ricerca`), categories Teatro, Musica, Danza. Kept only when the host is a theatre, concert hall, Casa della cultura or conservatory; stadiums, arenas, clubs, bars, hotels and months-long "season" placeholders are dropped, and so are venues already read directly | Date range only |
 
 Where a site gives only a run ("17 Dec – 6 Jan"), the event has an `end` date and
@@ -22,8 +30,13 @@ no time; the page lists it in full on its opening day and as "Also on stage" on 
 following days. Some runs are series of separate evenings (e.g. a concert season),
 so check the theatre's page for the exact nights.
 
+**Family & kids** is a flag next to the genre (a family musical is still a musical):
+set from the venues' own labels (family, bambini, ragazzi, "Il Parioli Kids"...), the
+children's theatres above, and fairy-tale titles (`FAMILY_LABELS`, `FAMILY_TITLE`).
+School-only matinées are left out everywhere.
+
 Genres are unified in `build.py` (`GENRES`, `PRIORITY`, `TITLE_HINTS`) into: Opera,
-Ballet & dance, Classical, Concerts, Theatre, Musicals, Comedy, Family, Other.
+Ballet & dance, Classical, Concerts, Theatre, Musicals, Comedy, Other.
 
 ### Coverage notes
 

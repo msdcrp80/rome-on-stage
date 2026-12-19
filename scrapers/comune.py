@@ -22,7 +22,8 @@ SKIP_VENUES = {"Atlantico", "Orion Live Club", "Piazza Navona"}
 # Already read straight from the venue's own site, with more detail.
 COVERED = ("Auditorium Parco della Musica", "Teatro Olimpico", "Teatro Brancaccio", "Teatro di Roma",
            "Teatro Vittoria", "Teatro Costanzi", "Teatro Nazionale", "Sala Umberto", "Teatro Ghione",
-           "Teatro Manzoni")
+           "Teatro Manzoni", "Teatro di Villa Lazzaroni", "Teatro Verde", "Teatro Le Maschere",
+           "Teatro San Carlino")
 RENAME = {"Teatro Sistina - Il Sistina": "Teatro Sistina",
           "Teatro Quirino Vittorio Gassman": "Teatro Quirino",
           "Teatro Parioli Costanzo": "Teatro Parioli",

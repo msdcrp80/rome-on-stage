@@ -39,7 +39,7 @@ def scrape_site(f: Fetcher, base: str, venue: str, source: str) -> list[Event]:
     genres = _genres(f, base, [s["id"] for s in shows])
     events = []
     for s in shows:
-        if "matinee" in s["url"]:  # weekday-morning school performances
+        if "matinee" in s["url"] or "teatro-ragazzi" in s["url"]:  # school performances
             continue
         g = genres.get(s["id"], [])
         for d in s.get("date", []):

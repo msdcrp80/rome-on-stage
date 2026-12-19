@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import json
+from collections import defaultdict
 import sys
 import traceback
 from datetime import datetime, timedelta, timezone
@@ -14,8 +15,9 @@ from pathlib import Path
 import re
 from datetime import date
 
-from scrapers import (auditorium, comune, ghione, manzoni, olimpico, operaroma, santacecilia,
-                      teatro256, teatrodiroma, vittoria)
+from scrapers import (auditorium, comune, extrateatro, ghione, lazzaroni, lemaschere, manzoni, marconi, olimpico,
+                      operaroma, parioli, sancarlino, santacecilia, teatro7off, teatro256, teatrodiroma, teatroverde,
+                      vittoria)
 from scrapers.common import Event, Fetcher, ROME
 
 SCRAPERS = {
@@ -29,6 +31,16 @@ SCRAPERS = {
     "vittoria": vittoria.scrape,
     "ghione": ghione.scrape,
     "manzoni": manzoni.scrape,
+    # family and children's theatres
+    "lazzaroni": lazzaroni.scrape,
+    "teatroverde": teatroverde.scrape,
+    "lemaschere": lemaschere.scrape,
+    "sancarlino": sancarlino.scrape,
+    "marconi": marconi.marconi,
+    "ninomanfredi": marconi.ninomanfredi,
+    "teatro7off": teatro7off.scrape,
+    "parioli": parioli.scrape,
+    "extrateatro": extrateatro.scrape,
     "comune": comune.scrape,   # last: fills in the theatres not read directly
 }
 
@@ -62,7 +74,9 @@ TITLE_HINTS = [  # when a site gives no genre, the title often does
     ("Comedy", r"stand.?up|comedy|\bshow\b"), ("Opera", r"\boperett|\bopera\b"),
 ]
 # Theatres whose shows are plays unless the site says otherwise
-THEATRE_DEFAULT = {"comune", "brancaccio", "salaumberto", "olimpico", "teatrodiroma", "vittoria", "ghione", "manzoni"}
+THEATRE_DEFAULT = {"comune", "brancaccio", "salaumberto", "olimpico", "teatrodiroma", "vittoria", "ghione", "manzoni",
+                   "lazzaroni", "teatroverde", "lemaschere", "sancarlino", "marconi", "ninomanfredi",
+                   "teatro7off", "parioli", "extrateatro"}
 
 
 # When a show carries several labels, the first genre in this list wins
@@ -172,8 +186,17 @@ def main(only: list[str]) -> int:
 
     cutoff = datetime.now(ROME) - timedelta(hours=6)
     today = datetime.now(ROME).date()
+    # The city listing repeats some shows a venue's own scraper already has, with
+    # other title formatting ("ALICE E IL SUO MONDO – musical" / "Alice e il suo mondo").
+    norm = lambda t: re.sub(r"\W+", " ", t.lower()).strip()[:18]
+    direct = defaultdict(set)
+    for e in all_events:
+        if e.source != "comune":
+            direct[e.venue].add(norm(e.title))
     seen, events = set(), []
     for e in sorted(all_events, key=lambda e: (e.start, e.title)):
+        if e.source == "comune" and norm(e.title) in direct.get(e.venue, ()):
+            continue
         key = (e.start, e.end, e.title.lower(), e.venue)
         over = e.end < today if e.end else e.start < cutoff and not (e.start.hour == 0 and e.start.date() == today)
         if over or key in seen:

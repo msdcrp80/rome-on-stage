@@ -22,7 +22,10 @@ ORDER = ["Family & kids", "Opera", "Ballet & dance", "Classical", "Musicals", "T
 NAMES = {"operaroma": "Opera di Roma", "santacecilia": "Santa Cecilia", "auditorium": "Auditorium Parco della Musica",
          "brancaccio": "Teatro Brancaccio", "salaumberto": "Sala Umberto", "olimpico": "Teatro Olimpico",
          "teatrodiroma": "Teatro di Roma", "vittoria": "Teatro Vittoria", "ghione": "Teatro Ghione",
-         "manzoni": "Teatro Manzoni", "comune": "the city listing (060608)"}
+         "manzoni": "Teatro Manzoni", "comune": "the city listing (060608)",
+         "lazzaroni": "Teatro di Villa Lazzaroni", "teatroverde": "Teatro Verde", "lemaschere": "Teatro Le Maschere",
+         "sancarlino": "Teatro San Carlino", "marconi": "Teatro Marconi (kids)", "ninomanfredi": "Teatro Nino Manfredi (kids)",
+         "teatro7off": "Teatro 7 Off (kids)", "parioli": "Il Parioli Kids", "extrateatro": "ExtraTeatro"}
 MON = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
