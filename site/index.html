@@ -119,7 +119,7 @@ function chips(id,items,set,label,top){
 function counts(f){const m=new Map();all.forEach(e=>m.set(f(e),(m.get(f(e))||0)+1));return [...m].sort((a,b)=>b[1]-a[1])}
 function shown(){
  const q=st.q.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
- return all.filter(e=>(!st.venue.size||st.venue.has(e._v))&&(!st.genre.size||st.genre.has(e.genre))&&(!q||e._s.includes(q)));
+ return all.filter(e=>(!st.venue.size||st.venue.has(e._v))&&(!st.genre.size||st.genre.has(e.genre)||(e.family&&st.genre.has('Family')))&&(!q||e._s.includes(q)));
 }
 const where=e=>[e.hall,e.venue].filter(Boolean).join(', ');
 
@@ -152,7 +152,7 @@ function render(){
   const {full,also}=days.get(k);const d=new Date(k+'T00:00:00Z');const m=mon.format(d);
   const mh=m!==lastMonth?(lastMonth=m,`<h2 style="font:700 22px/1.1 Cinzel,Georgia,serif;margin:28px 0 0;color:var(--red2)">${esc(m)}</h2>`):'';
   full.sort((a,b)=>(a._t||'99').localeCompare(b._t||'99'));
-  const rows=full.map(e=>`<div class="ev"><div class="t">${e._t}</div><div><a class="ti" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="meta">${e._end?`<span class="run">${e._d<today?'Running until':'Runs to'} ${esc(dm(e._end))}${(Date.parse(e._end)-Date.parse(e._d))/864e5>45?' (selected dates)':''}</span>`:''}<span class="pill ${gcls(e.genre)}">${esc(e.genre)}</span>${esc(where(e))}${e.ticket_url?` <a class="buy" href="${esc(e.ticket_url)}" target="_blank" rel="noopener">Tickets</a>`:''}</div></div></div>`).join('');
+  const rows=full.map(e=>`<div class="ev"><div class="t">${e._t}</div><div><a class="ti" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="meta">${e._end?`<span class="run">${e._d<today?'Running until':'Runs to'} ${esc(dm(e._end))}${(Date.parse(e._end)-Date.parse(e._d))/864e5>45?' (selected dates)':''}</span>`:''}<span class="pill ${gcls(e.genre)}">${esc(e.genre)}</span>${e.family&&e.genre!=='Family'?`<span class="pill ${gcls('Family')}">Family</span>`:''}${esc(where(e))}${e.ticket_url?` <a class="buy" href="${esc(e.ticket_url)}" target="_blank" rel="noopener">Tickets</a>`:''}</div></div></div>`).join('');
   const al=also.length?`<div class="also">Also on stage: ${also.map(e=>`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a> (${esc(e.venue)}, to ${esc(dm(e._end))})`).join(' · ')}</div>`:'';
   return mh+`<section class="d" id="d-${k}"><div class="dh"><div class="n">${d.getUTCDate()}</div><div class="w"><b>${esc(wd.format(d))}</b> ${esc(monS.format(d))}</div></div><div>${rows}${al}</div></section>`;
  }).join('');
@@ -169,7 +169,7 @@ fetch('events.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()
  today=dayKey.format(new Date());
  all=data.events.map(e=>{const s=new Date(e.start);
   return {...e,genre:e.genre||'Other',_d:dayKey.format(s),_end:e.end||'',_t:e.start.slice(11,16)==='00:00'?'':hm.format(s),_v:VSHORT[e.venue]||e.venue||'Other',
-   _s:[e.title,e.hall,e.venue,e.genre,e.category,e.organizer,...(e.tags||[])].join(' ').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')}})
+   _s:[e.title,e.hall,e.venue,e.genre,e.family?'family kids bambini':'',e.category,e.organizer,...(e.tags||[])].join(' ').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')}})
   .filter(e=>(e._end||e._d)>=today).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0);
  const last=all.reduce((m,e)=>(e._end||e._d)>m?(e._end||e._d):m,'');
  const theatres=new Set(all.map(e=>e._v)).size;
@@ -180,7 +180,9 @@ fetch('events.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()
  const bad=Object.entries(data.sources||{}).filter(([,s])=>!s.ok).map(([k])=>k);
  if(bad.length)document.getElementById('foot').insertAdjacentHTML('afterbegin',`<p style="color:var(--red2)">Last update failed for: ${esc(bad.join(', '))}. Their listings are from the previous good run.</p>`);
  chips('venues',counts(e=>e._v),st.venue,k=>k,12);
- chips('genres',counts(e=>e.genre).sort((a,b)=>GORDER.indexOf(a[0])-GORDER.indexOf(b[0])),st.genre,k=>k);
+ const gc=counts(e=>e.genre).filter(([k])=>k!=='Family'),fam=all.filter(e=>e.family||e.genre==='Family').length;
+ if(fam)gc.push(['Family',fam]);
+ chips('genres',gc.sort((a,b)=>GORDER.indexOf(a[0])-GORDER.indexOf(b[0])),st.genre,k=>k==='Family'?'Family & kids':k);
  render();
 }).catch(err=>{document.getElementById('sub').innerHTML=`<span>Could not load events.json (${esc(err.message)}). Run <b>python build.py</b> first.</span>`});
 }

@@ -42,8 +42,20 @@ GENRES = {
     "Musicals": ["musical", "commedia musicale"],
     "Comedy": ["comedy", "commedia", "comico", "cabaret", "stand up", "stand-up", "comici"],
     "Theatre": ["prosa", "teatro", "theatre", "drammaturgia", "fuori abbonamento", "abbonamento"],
-    "Family": ["family", "famiglie", "bambini", "ragazzi", "abracadabra", "magia", "kids"],
 }
+# "Family & kids" is a flag next to the genre, not a genre of its own, so a family
+# musical stays a musical and still shows under the family filter.
+FAMILY_LABELS = {"family", "famiglie", "famiglia", "bambini", "ragazzi", "teatro ragazzi", "abracadabra",
+                 "kids", "per famiglie", "per bambini", "manzoni da favola"}
+FAMILY_VENUES = {"Teatro Verde", "Teatro Le Maschere", "Teatro San Carlino", "Teatro Mongiovino",
+                 "Teatro San Carlino - Teatro dei burattini"}
+FAMILY_SOURCES = {"extrateatro", "teatroverde", "lemaschere", "sancarlino"}
+FAMILY_TITLE = re.compile(
+    r"per (?:i )?bambin|bambin[ie]\b|per ragazzi|famigli|\bfiab|burattin|marionett|\bkids\b|junior|"
+    r"piccolo principe|cappuccetto|pinocchio|biancaneve|sirenetta|peter pan|bella e la bestia|"
+    r"belle e la bestia|babbo natale|\bgnom|\bfate?\b|mago di oz|alice nel paese|hansel|tre porcellini|"
+    r"gatto con gli stivali|bella addormentata|spada nella roccia|re art[uù]\b|"
+    r"racconto dei ghiacci|snowshow|\bmagic", re.I)
 TITLE_HINTS = [  # when a site gives no genre, the title often does
     ("Musicals", r"\bmusical\b"), ("Ballet & dance", r"ballett|\bdanza\b|schiaccianoci|lago dei cigni"),
     ("Concerts", r"tribute|\bin concerto\b|\blive\b|orchestra|\bband\b|sinfoni"),
@@ -54,12 +66,21 @@ THEATRE_DEFAULT = {"comune", "brancaccio", "salaumberto", "olimpico", "teatrodir
 
 
 # When a show carries several labels, the first genre in this list wins
-PRIORITY = ["Musicals", "Opera", "Ballet & dance", "Comedy", "Classical", "Concerts", "Family"]
+PRIORITY = ["Musicals", "Opera", "Ballet & dance", "Comedy", "Classical", "Concerts"]
 VENUE_ALIASES = {"Teatro Valle Franca Valeri": "Teatro Valle"}
 
 
+def labels_of(e: dict) -> list[str]:
+    return [x.lower().strip().replace("-", " ") for x in [e.get("category", "")] + list(e.get("tags", [])) if x]
+
+
+def is_family(e: dict) -> bool:
+    return (any(lab in FAMILY_LABELS for lab in labels_of(e)) or e["venue"] in FAMILY_VENUES
+            or e["source"] in FAMILY_SOURCES or bool(FAMILY_TITLE.search(e["title"])))
+
+
 def genre_of(e: dict) -> str:
-    labels = [x.lower().strip().replace("-", " ") for x in [e.get("category", "")] + list(e.get("tags", [])) if x]
+    labels = labels_of(e)
     for g in PRIORITY:
         if any(lab in GENRES[g] for lab in labels):
             return g
@@ -68,7 +89,7 @@ def genre_of(e: dict) -> str:
             return g
     if any(lab in GENRES["Theatre"] for lab in labels) or e["source"] in THEATRE_DEFAULT:
         return "Theatre"
-    return "Other"
+    return "Family" if is_family(e) else "Other"
 
 ROOT = Path(__file__).parent
 DATA = ROOT / "site" / "events.json"
@@ -161,6 +182,7 @@ def main(only: list[str]) -> int:
         d = e.to_dict()
         d["venue"] = VENUE_ALIASES.get(d["venue"], d["venue"])
         d["genre"] = genre_of(d)
+        d["family"] = is_family(d)
         events.append(d)
 
     DATA.parent.mkdir(exist_ok=True)

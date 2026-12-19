@@ -18,7 +18,7 @@ SITE = Path(__file__).parent / "site"
 PAGE = "https://msdcrp80.github.io/rome-on-stage/"
 WINDOW = 21          # days ahead in "What's on"
 NEW_DAYS = 7         # "New this week" = first seen in the last 7 days
-ORDER = ["Opera", "Ballet & dance", "Classical", "Musicals", "Theatre", "Comedy", "Concerts", "Family", "Other"]
+ORDER = ["Family & kids", "Opera", "Ballet & dance", "Classical", "Musicals", "Theatre", "Comedy", "Concerts", "Family", "Other"]
 NAMES = {"operaroma": "Opera di Roma", "santacecilia": "Santa Cecilia", "auditorium": "Auditorium Parco della Musica",
          "brancaccio": "Teatro Brancaccio", "salaumberto": "Sala Umberto", "olimpico": "Teatro Olimpico",
          "teatrodiroma": "Teatro di Roma", "vittoria": "Teatro Vittoria", "ghione": "Teatro Ghione",
@@ -70,7 +70,8 @@ def shows(events: list[dict], lo: date, hi: date) -> dict[str, list[dict]]:
 def section(title: str, groups: dict[str, list[dict]], lo: date, hi: date, note: str = "") -> tuple[str, str]:
     by_genre = defaultdict(list)
     for evs in groups.values():
-        by_genre[evs[0].get("genre", "Other")].append(evs)
+        fam = any(e.get("family") or e.get("genre") == "Family" for e in evs)
+        by_genre["Family & kids" if fam else evs[0].get("genre", "Other")].append(evs)
     h = [f'<h2 style="font:600 20px Georgia,serif;color:#8e1b17;margin:28px 0 4px">{html.escape(title)}</h2>']
     t = [f"\n{title.upper()}\n"]
     if note:
