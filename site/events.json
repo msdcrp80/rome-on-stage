@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:19:52+01:00",
+ "generated": "2026-12-21T13:09:00+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "santacecilia": {
    "ok": true,
-   "count": 131
+   "count": 129
   },
   "auditorium": {
    "ok": true,
-   "count": 184
+   "count": 189
   },
   "brancaccio": {
    "ok": false,
@@ -27,11 +27,11 @@
   },
   "teatrodiroma": {
    "ok": true,
-   "count": 68
+   "count": 70
   },
   "vittoria": {
    "ok": true,
-   "count": 125
+   "count": 122
   },
   "ghione": {
    "ok": false,
@@ -43,11 +43,11 @@
   },
   "lazzaroni": {
    "ok": true,
-   "count": 27
+   "count": 26
   },
   "teatroverde": {
    "ok": true,
-   "count": 35
+   "count": 34
   },
   "lemaschere": {
    "ok": false,
@@ -55,15 +55,15 @@
   },
   "sancarlino": {
    "ok": true,
-   "count": 32
+   "count": 30
   },
   "marconi": {
    "ok": true,
-   "count": 32
+   "count": 30
   },
   "ninomanfredi": {
    "ok": true,
-   "count": 13
+   "count": 12
   },
   "teatro7off": {
    "ok": true,
@@ -75,11 +75,11 @@
   },
   "extrateatro": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "comune": {
-   "ok": true,
-   "count": 370
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='ws.comune.roma.it', port=443): Max retries exceeded with url: /060608/api/public/entita/ricerca?page=0&size=200&codLingua=it (Caused by ConnectTimeoutError(<HTTPSConnection(host='ws.comune.roma.it', port=443) at 0x7f54b76e4980>, 'Connection to ws.comune.roma.it timed out. ("
   }
  },
  "events": [
@@ -100,86 +100,6 @@
    "family": false
   },
   {
-   "title": "63° Festival di Nuova Consonanza - “Tempo”",
-   "start": "2026-11-06T00:00:00+01:00",
-   "venue": "Villa Aurelia",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.nuovaconsonanza.it/festival.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "f6c3b2209ac54201",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Opera quiz?, al Teatro di Documenti viaggio tra meraviglie del melodramma con il pubblico protagonista",
-   "start": "2026-12-04T00:00:00+01:00",
-   "venue": "Teatro di Documenti",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.teatrodidocumenti.org/event26/opera-quiz/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "c1a0e51115b6a154",
-   "genre": "Opera",
-   "family": false
-  },
-  {
-   "title": "Figli",
-   "start": "2026-12-09T00:00:00+01:00",
-   "venue": "Teatro Ambra Jovinelli",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.ambrajovinelli.org/figli-dal-9-al-20-dicembre-2026/",
-   "ticket_url": "https://teatroambrajovinelli.vivaticket.it/it/event/figli/303748",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "316d74b9bcce9043",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Hospitality Suite",
-   "start": "2026-12-10T00:00:00+01:00",
-   "venue": "Teatro Vascello",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/384628-hospitality-suite,roma/",
-   "ticket_url": "www.vivaticket.com",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "9e04ba84e174ca39",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "04 - ma che bell'ikea",
-   "start": "2026-12-11T00:00:00+01:00",
-   "venue": "Teatro de' Servi",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.teatroservi.it/prosa/stagione-de-servi-2026-27/ma-che-bell-ikea",
-   "ticket_url": "https://www.vivaticket.com/it/ticket/04-ma-che-bell-ikea/299825",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "432441b0cd7f40c0",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Teatro stabile del giallo - natale con delitto",
    "start": "2026-12-12T00:00:00+01:00",
    "venue": "Teatro Ciak",
@@ -192,54 +112,6 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "9c2543bed9b92ccd",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "\"Meno di due\", Anna Bellato e Francesco Colella al Piccolo Eliseo",
-   "start": "2026-12-15T00:00:00+01:00",
-   "venue": "Teatro Piccolo Eliseo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/meno-di-due-bellato-colella-piccolo-eliseo-15-20-dicembre-2026.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "4a49954f217878d6",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Strappo Alla Regola",
-   "start": "2026-12-15T00:00:00+01:00",
-   "venue": "Teatro Quirino",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.teatroquirino.it/eventi/strappo-alla-regola-2026-12-15/",
-   "ticket_url": "https://www.vivaticket.com/it/venue/teatro-quirino/5394050",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "493b5cc5b2674e63",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Teatrodilina - \"Meno di due\"",
-   "start": "2026-12-15T00:00:00+01:00",
-   "venue": "Teatro Piccolo Eliseo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/384600-teatrodilina-meno-di-due-eliseo-2026,roma/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "dfaebe03ed177033",
    "genre": "Theatre",
    "family": false
   },
@@ -257,54 +129,6 @@
    "end": "2027-01-10",
    "id": "efc89d980effdba2",
    "genre": "Musicals",
-   "family": false
-  },
-  {
-   "title": "\"Serve\", lo spettacolo all’Ar.Ma Teatro",
-   "start": "2026-12-17T00:00:00+01:00",
-   "venue": "Ar.Ma Teatro",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/serve-arma-teatro-17-20-dicembre-2026.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "18db41479724c683",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Cuocolo/Bosetti",
-   "start": "2026-12-17T00:00:00+01:00",
-   "venue": "Teatro Ennio Flaiano",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "https://www.vivaticket.com/it/ticket/teatro/328612",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "c459510cc3f5cd85",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Elena Arvigo - \"Appunti per il futuro\"",
-   "start": "2026-12-17T00:00:00+01:00",
-   "venue": "Teatro Argot Studio",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/384637-elena-arvigo-appunti-per-il-futuro-dicembre-2026,roma/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "88d2562f1d2c75e2",
-   "genre": "Theatre",
    "family": false
   },
   {
@@ -327,22 +151,6 @@
    "family": true
   },
   {
-   "title": "Like the Avengers a Teatrosophia",
-   "start": "2026-12-17T00:00:00+01:00",
-   "venue": "Teatrosophia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/like-the-avengers-teatrosophia-17-20-dicembre-2026.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "eb334693a4e8a683",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Mamma Mia!",
    "start": "2026-12-17T00:00:00+01:00",
    "venue": "Teatro Sistina",
@@ -355,22 +163,6 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "a2cdef2a47032c4e",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Arcipelago Quarticciolo",
-   "start": "2026-12-18T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/arcipelago-quarticciolo/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "0d2d901a8f262333",
    "genre": "Theatre",
    "family": false
   },
@@ -391,54 +183,6 @@
    "family": false
   },
   {
-   "title": "Io & IA",
-   "start": "2026-12-18T00:00:00+01:00",
-   "venue": "Teatro Testaccio",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "5d0a785758ef1687",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "L'orso di Čechov al Teatro IF",
-   "start": "2026-12-18T00:00:00+01:00",
-   "venue": "Teatro IF",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/orso-cechov-teatro-if-18-20-dicembre-2026.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "3c67bc87d0e3df38",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Al Quarticciolo tortellini, teatro e poesia con la prima italiana del Teatro delle Ariette",
-   "start": "2026-12-19T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/quarticciolo-teatro-ariette-come-a-casa-prima-italiana.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "2a4949c4fa2492b8",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Assassinio per due",
    "start": "2026-12-19T00:00:00+01:00",
    "venue": "Spazio Diamante",
@@ -451,134 +195,6 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "3465880aa6f22697",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Bardo",
-   "start": "2026-12-19T00:00:00+01:00",
-   "venue": "Nuovo Teatro Ateneo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://nuovoteatroateneo.web.uniroma1.it/it/stagione-teatrale-2026-2027",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "6bbd22168107cb25",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Giorgio Barberio Corsetti - \"Questa è la fine\"",
-   "start": "2026-12-19T00:00:00+01:00",
-   "venue": "Nuovo Teatro Ateneo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/385510-giorgio-barberio-corsetti-questa-e-la-fine,roma/",
-   "ticket_url": "https://www.eventbrite.it/e/questa-non-e-la-fine-tickets-2003705499086",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "60551fe68936f8e5",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Siamo tutti s-connessi",
-   "start": "2026-12-19T00:00:00+01:00",
-   "venue": "Teatro Golden",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.teatrogolden.it/siamo-tutti-s-connessi-2/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-20",
-   "id": "dc59f0089dda2349",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "\"Le stelle di sotto - Uno Gnomo chiamato Cucuzzolo\" a Centrale Preneste Teatro",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Centrale Preneste Teatro",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/gnomo-cucuzzolo-centrale-preneste-teatro-20-dicembre-2026.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "41fa63fa955e2011",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "A Christmas Carol",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Teatro Villa Pamphilj",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/a-christmas-carol-2/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "d6fbc9c85307d4b7",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Appunti per una storia d’amore",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Teatro Villa Pamphilj",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/appunti-per-una-storia-damore/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "ad64b91929ed4fb2",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Buddy’s Place Big Band feat. Patrizia Conte",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Casa del Jazz",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.casadeljazz.com/evento/buddys-place-big-band-feat-patrizia-conte/",
-   "ticket_url": "https://www.ticketone.it/en/event/christmas-in-jazz-casa-del-jazz-22391776",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "421f59a43e08a86d",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "COME A CASA_Teatro delle Ariette",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/come-a-casa_teatro-delle-ariette/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "2a29189fd62d7774",
    "genre": "Theatre",
    "family": false
   },
@@ -597,58 +213,6 @@
    "id": "029ac16032600b6a",
    "genre": "Theatre",
    "family": false
-  },
-  {
-   "title": "Claudio Abate e gli artisti di San Lorenzo",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Foyer Sinopoli",
-   "category": "Mostre",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/claudio-abate-e-gli-artisti-di-san-lorenzo/",
-   "ticket_url": "",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "9afb0707f4df221c",
-   "genre": "Other",
-   "family": false
-  },
-  {
-   "title": "Flamenco de Navidad 2026",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Teatro di Villa Lazzaroni",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro di Villa Lazzaroni",
-   "url": "https://teatrovillalazzaroni.com/in-scena/stagione-2026-2027/",
-   "ticket_url": "https://www.i-ticket.it/eventi?s=lazzaroni&page=1",
-   "source": "lazzaroni",
-   "tags": [
-    "danza"
-   ],
-   "end": null,
-   "id": "91b35feea504d2e3",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "Il folletto ciabattino e gli stivali di babbo natale",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/il-folletto-ciabattino-e-gli-stivali-di-babbo-natale/325059",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "79bbd194dd7ac155",
-   "genre": "Theatre",
-   "family": true
   },
   {
    "title": "Iliade | le lacrime di achille",
@@ -680,391 +244,6 @@
    "end": "2026-12-30",
    "id": "337fdfd10fa51c0d",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "NEXT Stage",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Teatro Palladium",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatropalladium.uniroma3.it/evento/next-stage/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "7131fe333283c781",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Ocean Terminal",
-   "start": "2026-12-20T00:00:00+01:00",
-   "venue": "Off/Off Theatre",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/ocean-terminal/328065",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "ddfef2a9295ad33c",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Finalmente Natale",
-   "start": "2026-12-20T11:00:00+01:00",
-   "venue": "Teatro Nino Manfredi",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Nino Manfredi",
-   "url": "https://www.teatroninomanfredi.it/spettacoli/725/per-bambini-e-ragazzi/FINALMENTE-NATALE",
-   "ticket_url": "https://bigliettoveloce.it/spettacolo?id=8761&layout=extern&idSala=1318",
-   "source": "ninomanfredi",
-   "tags": [
-    "bambini",
-    "famiglie"
-   ],
-   "end": null,
-   "id": "2c6268b796d5316d",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Natale con la JuniOrchestra Kids e Teen",
-   "start": "2026-12-20T12:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "Classical",
-   "organizer": "Santa Cecilia",
-   "url": "https://santacecilia.it/concerto/natale-con-la-juniorchestra-kids-e-teen/?replica=1617",
-   "ticket_url": "https://www.ticketone.it/biglietti.html?affiliate=CEC&doc=artistPages%2Ftickets&fun=artist&action=tickets&evid=22338969",
-   "source": "santacecilia",
-   "tags": [],
-   "end": null,
-   "id": "c6612b4c89b8c804",
-   "genre": "Classical",
-   "family": true
-  },
-  {
-   "title": "Un natale tira l'altro – la vera storia di babbo natale",
-   "start": "2026-12-20T15:00:00+01:00",
-   "venue": "Teatro Marconi",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Marconi",
-   "url": "https://www.teatromarconi.it/spettacoli/1085/per-bambini-e-ragazzi/UN-NATALE-TIRA-LALTRO-La-vera-Storia-di-Babbo-Natale",
-   "ticket_url": "https://bv4.bigliettoveloce.it/spettacolo?id=63",
-   "source": "marconi",
-   "tags": [
-    "bambini",
-    "famiglie"
-   ],
-   "end": null,
-   "id": "23e9f0a900e5c0a5",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Aggiungi un posto a tavola",
-   "start": "2026-12-20T16:00:00+01:00",
-   "venue": "Teatro Brancaccio",
-   "hall": "",
-   "category": "family",
-   "organizer": "Teatro Brancaccio",
-   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/aggiungi-un-posto-a-tavola-2026-2027/",
-   "ticket_url": "",
-   "source": "brancaccio",
-   "tags": [
-    "musical"
-   ],
-   "end": null,
-   "id": "cd270d01a3bb09e9",
-   "genre": "Musicals",
-   "family": true
-  },
-  {
-   "title": "Babbo Natale e il mistero dei giocattoli scomparsi",
-   "start": "2026-12-20T16:00:00+01:00",
-   "venue": "Teatro Le Maschere",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Le Maschere",
-   "url": "https://www.teatrolemaschere.it/spettacoli/babbo-natale-e-il-mistero-dei-giocattoli-scomparsi/",
-   "ticket_url": "https://www.2tickets.it/biglietto/Evento/Dettaglio/1980946/T",
-   "source": "lemaschere",
-   "tags": [
-    "bambini"
-   ],
-   "end": null,
-   "id": "bfddb60955088949",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Giallo in casa di Babbo Natale",
-   "start": "2026-12-20T16:00:00+01:00",
-   "venue": "Teatro San Carlino",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro San Carlino",
-   "url": "https://www.sancarlino.it/eventi/giallo-in-casa-di-babbo-natale-domenica-20-dicembre-ore-16-00/",
-   "ticket_url": "https://www.sancarlino.it/eventi/giallo-in-casa-di-babbo-natale-domenica-20-dicembre-ore-16-00/",
-   "source": "sancarlino",
-   "tags": [
-    "bambini"
-   ],
-   "end": null,
-   "id": "cb668637d7f87101",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Mission To Mars",
-   "start": "2026-12-20T16:00:00+01:00",
-   "venue": "Teatro Belli",
-   "hall": "",
-   "category": "",
-   "organizer": "ExtraTeatro",
-   "url": "https://www.extrateatro.it/prenotazione/?event_id=1797",
-   "ticket_url": "https://www.extrateatro.it/prenotazione/?event_id=1797",
-   "source": "extrateatro",
-   "tags": [
-    "bambini",
-    "famiglie",
-    "bilingue italiano-inglese",
-    "6-11 anni"
-   ],
-   "end": null,
-   "id": "18b25bda510a4a1f",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Il lago dei cigni (Petr Il’ič Čajkovskij)",
-   "start": "2026-12-20T16:30:00+01:00",
-   "venue": "Teatro Costanzi",
-   "hall": "",
-   "category": "Ballet",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/",
-   "ticket_url": "https://www.ticketone.it/en/event/il-lago-dei-cigni-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243559/?affiliate=FND",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "15ce183b1c5b6ef4",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "Megalocoro – con Barbara Eramo e Emanuele Bultrini",
-   "start": "2026-12-20T16:30:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Cavea",
-   "category": "Pop/Rock",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/megalocoro-con-barbara-eramo-e-emanuele-bultrini/",
-   "ticket_url": "",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "0bb1d4368fd5bee1",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Ambrogio Sparagna – “Pinocchio, le storie cantate”",
-   "start": "2026-12-20T17:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Petrassi",
-   "category": "Festival",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/ambrogio-sparagna-pinocchio-le-storie-cantate/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51335",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "3a42e2b6885e69f7",
-   "genre": "Family",
-   "family": true
-  },
-  {
-   "title": "Chi ha rapito Babbo Natale?",
-   "start": "2026-12-20T17:00:00+01:00",
-   "venue": "Teatro Verde",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Verde",
-   "url": "https://www.teatroverde.it/spettacolo/rapito-babbo-natale-pomeridiane/",
-   "ticket_url": "https://www.2tickets.it/biglietto/Evento/Dettaglio/1949051/T",
-   "source": "teatroverde",
-   "tags": [
-    "bambini",
-    "Famiglie a Teatro"
-   ],
-   "end": null,
-   "id": "66d576200b71dac9",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "L’esorcismo Di Don Tonino",
-   "start": "2026-12-20T17:00:00+01:00",
-   "venue": "Sala Umberto",
-   "hall": "",
-   "category": "commedia",
-   "organizer": "Sala Umberto",
-   "url": "https://salaumberto.com/spettacoli/stagione-2026-2027/lesorcismo-di-don-tonino/",
-   "ticket_url": "",
-   "source": "salaumberto",
-   "tags": [],
-   "end": null,
-   "id": "0363dd49045ff14f",
-   "genre": "Comedy",
-   "family": false
-  },
-  {
-   "title": "Giallo in casa di Babbo Natale",
-   "start": "2026-12-20T17:30:00+01:00",
-   "venue": "Teatro San Carlino",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro San Carlino",
-   "url": "https://www.sancarlino.it/eventi/giallo-in-casa-di-babbo-natale-domenica-20-dicembre-ore-17-30/",
-   "ticket_url": "https://www.sancarlino.it/eventi/giallo-in-casa-di-babbo-natale-domenica-20-dicembre-ore-17-30/",
-   "source": "sancarlino",
-   "tags": [
-    "bambini"
-   ],
-   "end": null,
-   "id": "4eae1ef456515854",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Per questo mi chiamo giovanni",
-   "start": "2026-12-20T17:30:00+01:00",
-   "venue": "Teatro Vittoria",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Vittoria",
-   "url": "https://www.teatrovittoria.it/spettacoli/per-questo-mi-chiamo-giovanni-2/",
-   "ticket_url": "",
-   "source": "vittoria",
-   "tags": [
-    "fuori abbonamento"
-   ],
-   "end": null,
-   "id": "8aa6036e6cd9f44d",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Un natale tira l'altro – la vera storia di babbo natale",
-   "start": "2026-12-20T17:30:00+01:00",
-   "venue": "Teatro Marconi",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Marconi",
-   "url": "https://www.teatromarconi.it/spettacoli/1085/per-bambini-e-ragazzi/UN-NATALE-TIRA-LALTRO-La-vera-Storia-di-Babbo-Natale",
-   "ticket_url": "https://bv4.bigliettoveloce.it/spettacolo?id=63",
-   "source": "marconi",
-   "tags": [
-    "bambini",
-    "famiglie"
-   ],
-   "end": null,
-   "id": "c7ba6b6db388ea0a",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Babbo Natale e il mistero dei giocattoli scomparsi",
-   "start": "2026-12-20T18:00:00+01:00",
-   "venue": "Teatro Le Maschere",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Le Maschere",
-   "url": "https://www.teatrolemaschere.it/spettacoli/babbo-natale-e-il-mistero-dei-giocattoli-scomparsi/",
-   "ticket_url": "https://www.2tickets.it/biglietto/Evento/Dettaglio/1980946/T",
-   "source": "lemaschere",
-   "tags": [
-    "bambini"
-   ],
-   "end": null,
-   "id": "cb27daa7c27b6fb1",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "Eric Waddell & The Abundant Life Singers",
-   "start": "2026-12-20T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Sinopoli",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/eric-waddell-the-abundant-life-singers-4/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50022",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "54e8bc1ccac6131b",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Natale con Cantoria e Chorus",
-   "start": "2026-12-20T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "Classical",
-   "organizer": "Santa Cecilia",
-   "url": "https://santacecilia.it/concerto/saggio-cantoria-e-chorus-2026/?replica=1618",
-   "ticket_url": "https://www.ticketone.it/biglietti.html?affiliate=CEC&doc=artistPages%2Ftickets&fun=artist&action=tickets&evid=22338970",
-   "source": "santacecilia",
-   "tags": [],
-   "end": null,
-   "id": "261f038f8f14814a",
-   "genre": "Classical",
-   "family": false
-  },
-  {
-   "title": "“La rivolta della gioia” – Silvia Gallerano e Cristian Ceresoli",
-   "start": "2026-12-20T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Teatro Studio Borgna",
-   "category": "Teatro",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/la-rivolta-della-gioia-silvia-gallerano-e-cristian-ceresoli-3/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=49614",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "a967f65cc31d71e6",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "CHRISTMAS GALA 2026",
-   "start": "2026-12-20T20:00:00+01:00",
-   "venue": "Teatro Costanzi",
-   "hall": "",
-   "category": "Classical",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/christmas-gala-2026_1/",
-   "ticket_url": "",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "d8319da72baa65c3",
-   "genre": "Classical",
    "family": false
   },
   {
@@ -1242,6 +421,22 @@
    "tags": [],
    "end": null,
    "id": "2f083a61198cb595",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Inediti fugaci",
+   "start": "2026-12-22T00:00:00+01:00",
+   "venue": "Teatro Valle",
+   "hall": "",
+   "category": "",
+   "organizer": "Teatro di Roma",
+   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/inediti-fugaci/",
+   "ticket_url": "",
+   "source": "teatrodiroma",
+   "tags": [],
+   "end": "2026-12-23",
+   "id": "f82ac401eba07a5e",
    "genre": "Theatre",
    "family": false
   },
@@ -4847,6 +4042,22 @@
    "family": false
   },
   {
+   "title": "Inaudite",
+   "start": "2027-01-13T00:00:00+01:00",
+   "venue": "Teatro India Teatro Torlonia",
+   "hall": "",
+   "category": "",
+   "organizer": "Teatro di Roma",
+   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/inaudite/",
+   "ticket_url": "",
+   "source": "teatrodiroma",
+   "tags": [],
+   "end": "2027-06-16",
+   "id": "2d6fdc8bafab12c9",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "La Cosa Giusta",
    "start": "2027-01-13T00:00:00+01:00",
    "venue": "Teatro Ambra Jovinelli",
@@ -5038,6 +4249,24 @@
    "end": null,
    "id": "a5092284f38e6acc",
    "genre": "Classical",
+   "family": false
+  },
+  {
+   "title": "Lezioni di Letteratura – Giancarlo De Cataldo. “Raccontare il male. Due secoli in giallo”",
+   "start": "2027-01-14T19:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-giancarlo-de-cataldo-raccontare-il-male-due-secoli-in-giallo/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51840",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "762d795091afbe88",
+   "genre": "Other",
    "family": false
   },
   {
@@ -7597,6 +6826,24 @@
    "family": false
   },
   {
+   "title": "Lezioni di Letteratura – Paolo Di Paolo. “Madame Bovary. Gustave Flaubert”",
+   "start": "2027-01-28T19:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-paolo-di-paolo-madame-bovary-gustave-flaubert/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51845",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "8f3279abc1274718",
+   "genre": "Other",
+   "family": false
+  },
+  {
    "title": "Cio’ che vide il maggiordomo",
    "start": "2027-01-28T20:30:00+01:00",
    "venue": "Sala Umberto",
@@ -8605,6 +7852,24 @@
    "end": "2027-02-14",
    "id": "3baf41603e359c54",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Lezioni di Letteratura – Massimo Cacciari. “Manzoni o Leopardi?”",
+   "start": "2027-02-04T19:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Sala Sinopoli",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-massimo-cacciari-manzoni-o-leopardi/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51848",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "71bb9848644fce9a",
+   "genre": "Other",
    "family": false
   },
   {
@@ -10715,6 +9980,24 @@
    "end": "2027-02-19",
    "id": "61bf945a5d5eb197",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Lezioni di Letteratura – Dacia Maraini. “Il compagno segreto. Joseph Conrad”",
+   "start": "2027-02-18T19:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-dacia-maraini-il-compagno-segreto-joseph-conrad/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51851",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "b3a90735195fcb1d",
+   "genre": "Other",
    "family": false
   },
   {
@@ -13027,6 +12310,24 @@
    "end": null,
    "id": "ac8b3151361d3a4e",
    "genre": "Classical",
+   "family": false
+  },
+  {
+   "title": "Lezioni di Letteratura – Tiziano Scarpa. “Mattina. Giuseppe Ungaretti”",
+   "start": "2027-03-04T19:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-tiziano-scarpa-mattina-giuseppe-ungaretti/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51854",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "eb955ad430b0245e",
+   "genre": "Other",
    "family": false
   },
   {
@@ -15937,6 +15238,24 @@
    "family": false
   },
   {
+   "title": "Lezioni di Letteratura – Nicola Lagioia. “Cristo si è fermato a Eboli. Carlo Levi”",
+   "start": "2027-03-25T19:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-nicola-lagioia-cristo-si-e-fermato-a-eboli-carlo-levi/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51857",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "ffd8a806231c5bfd",
+   "genre": "Other",
+   "family": false
+  },
+  {
    "title": "Manfred Honeck / Beethoven",
    "start": "2027-03-25T19:30:00+01:00",
    "venue": "Auditorium Parco della Musica",
@@ -17231,6 +16550,24 @@
    "end": null,
    "id": "756c114704264d5c",
    "genre": "Classical",
+   "family": false
+  },
+  {
+   "title": "Lezioni di Letteratura – Chiara Valerio. “Le lettere. Virginia Wolf”",
+   "start": "2027-04-08T19:30:00+02:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-chiara-valerio-le-lettere-virginia-wolf/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51860",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "a5e2049de0b4ce76",
+   "genre": "Other",
    "family": false
   },
   {
@@ -19009,6 +18346,24 @@
    "family": false
   },
   {
+   "title": "Lezioni di Letteratura – Alcide Pierantozzi. “Uomini e topi. John Steinbeck”",
+   "start": "2027-04-22T19:30:00+02:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-alcide-pierantozzi-uomini-e-topi-john-steinbeck/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51863",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "54dc9f9d020493c6",
+   "genre": "Other",
+   "family": false
+  },
+  {
    "title": "ECHOES Bolognino / Bonachela / Tortelli",
    "start": "2027-04-22T20:00:00+02:00",
    "venue": "Teatro Nazionale",
@@ -20191,6 +19546,24 @@
    "id": "a1cd40ab1f0df87d",
    "genre": "Theatre",
    "family": false
+  },
+  {
+   "title": "Lezioni di Letteratura – Teresa Ciabatti. “Lessico famigliare. Natalia Ginzburg”",
+   "start": "2027-05-06T19:30:00+02:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/lezioni-di-letteratura-teresa-ciabatti-lessico-famigliare-natalia-ginzburg/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51864",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "9af533dc19b89478",
+   "genre": "Family",
+   "family": true
   },
   {
    "title": "Semyon Bychkov / Katia e Marielle Labèque",
@@ -23587,6 +22960,24 @@
    "end": null,
    "id": "6c27bcbadcd4e53c",
    "genre": "Concerts",
+   "family": false
+  },
+  {
+   "title": "Silent Bob & Sick Budd – “La strada di casa”",
+   "start": "2027-09-05T21:00:00+02:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Cavea",
+   "category": "Rap",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/silent-bob-sick-budd-la-strada-di-casa/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51832",
+   "source": "auditorium",
+   "tags": [
+    "Festival"
+   ],
+   "end": null,
+   "id": "f82a6cc0c7954566",
+   "genre": "Other",
    "family": false
   },
   {
