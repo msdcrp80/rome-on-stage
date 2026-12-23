@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:51:46+01:00",
+ "generated": "2026-12-23T12:39:59+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "auditorium": {
    "ok": true,
-   "count": 187
+   "count": 185
   },
   "brancaccio": {
    "ok": true,
-   "count": 151
+   "count": 150
   },
   "salaumberto": {
    "ok": true,
@@ -34,8 +34,8 @@
    "count": 122
   },
   "ghione": {
-   "ok": false,
-   "error": "524 Server Error: <none> for url: https://www.teatroghione.it/spettacoli/?ical=1"
+   "ok": true,
+   "count": 30
   },
   "manzoni": {
    "ok": true,
@@ -79,7 +79,7 @@
   },
   "comune": {
    "ok": true,
-   "count": 363
+   "count": 355
   }
  },
  "events": [
@@ -199,22 +199,6 @@
    "family": false
   },
   {
-   "title": "Ee Ben Hur",
-   "start": "2026-12-21T00:00:00+01:00",
-   "venue": "Teatro de' Servi",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "https://www.vivaticket.com/it/ticket/ee-ben-hur/311080",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-22",
-   "id": "a9db1f164ae50139",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "7-14-21-28",
    "start": "2026-12-22T00:00:00+01:00",
    "venue": "Teatro Vascello",
@@ -227,22 +211,6 @@
    "tags": [],
    "end": "2027-01-03",
    "id": "cb9ef3f685eeaa95",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Call | le scritture della disobbedienza",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro del Lido di Ostia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "99f75784c110f479",
    "genre": "Theatre",
    "family": false
   },
@@ -263,54 +231,6 @@
    "family": false
   },
   {
-   "title": "Il Natale Che Vorrei",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro Ghione",
-   "hall": "",
-   "category": "Concerti",
-   "organizer": "Teatro Ghione",
-   "url": "https://www.teatroghione.it/spettacoli/il-natale-che-vorrei/",
-   "ticket_url": "",
-   "source": "ghione",
-   "tags": [],
-   "end": null,
-   "id": "c83bfd4d7a71e96f",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Il bosco delle storie di natale",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro del Lido di Ostia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "2f083a61198cb595",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Iliade | le lacrime di achille",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/iliade-le-lacrime-di-achille/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-23",
-   "id": "c07184b3b37ad51d",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Inediti fugaci",
    "start": "2026-12-22T00:00:00+01:00",
    "venue": "Teatro Valle",
@@ -323,38 +243,6 @@
    "tags": [],
    "end": "2026-12-23",
    "id": "f82ac401eba07a5e",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "La Stella Distratta",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "https://www.vivaticket.com/it/ticket/la-stella-distratta/329267",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "2f083a61198cb595",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Laboratori – 2026 / 2027",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/laboratori-2026-2027/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "71a31cfb3c49551a",
    "genre": "Theatre",
    "family": false
   },
@@ -410,90 +298,6 @@
    "family": true
   },
   {
-   "title": "Uno Scherzo Del Genere",
-   "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "https://www.vivaticket.com/it/ticket/uno-scherzo-del-genere/329326",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "2f083a61198cb595",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Il lago dei cigni (Petr Il’ič Čajkovskij)",
-   "start": "2026-12-22T20:00:00+01:00",
-   "venue": "Teatro Costanzi",
-   "hall": "",
-   "category": "Ballet",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/",
-   "ticket_url": "https://www.ticketone.it/en/event/il-lago-dei-cigni-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243560/?affiliate=FND",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "6d29df05d93ef69f",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "John Lakin & Friends",
-   "start": "2026-12-22T20:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Sinopoli",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/john-lakin-friends/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50046",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "5569246165e41caa",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Il Babysitter",
-   "start": "2026-12-22T21:00:00+01:00",
-   "venue": "Teatro Brancaccio",
-   "hall": "",
-   "category": "comedy",
-   "organizer": "Teatro Brancaccio",
-   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/il-babysitter-2026/",
-   "ticket_url": "",
-   "source": "brancaccio",
-   "tags": [
-    "family"
-   ],
-   "end": null,
-   "id": "b5f99229ef329ac4",
-   "genre": "Comedy",
-   "family": true
-  },
-  {
-   "title": "Noemi",
-   "start": "2026-12-22T21:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "Pop/Rock",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/noemi-3/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=44554",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "232f491389002a32",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
    "title": "CONCERTO DI NATALE 2026 | Special Guest GIULIO TODRANI",
    "start": "2026-12-23T00:00:00+01:00",
    "venue": "Teatro Tor Bella Monaca",
@@ -506,6 +310,54 @@
    "tags": [],
    "end": null,
    "id": "4e035e7b71b812da",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Call | le scritture della disobbedienza",
+   "start": "2026-12-23T00:00:00+01:00",
+   "venue": "Teatro del Lido di Ostia",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-30",
+   "id": "a2da3afa9b563d60",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Iliade | le lacrime di achille",
+   "start": "2026-12-23T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/iliade-le-lacrime-di-achille/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "af6e5dcc349a3701",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Laboratori – 2026 / 2027",
+   "start": "2026-12-23T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/laboratori-2026-2027/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-30",
+   "id": "f18df2233be17bd9",
    "genre": "Theatre",
    "family": false
   },
@@ -708,22 +560,6 @@
    "family": false
   },
   {
-   "title": "\"La fabbrica di cioccolata - Wonka is back\", spettacolo teatrale per bambini",
-   "start": "2026-12-26T00:00:00+01:00",
-   "venue": "Teatro Tirso de Molina",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/fabbrica-cioccolata-wonka-is-back-26-dicembre-2026-10-gennaio-2027.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-10",
-   "id": "107521c5047d407a",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
    "title": "05 - Riunione Condominiale",
    "start": "2026-12-26T00:00:00+01:00",
    "venue": "Teatro de' Servi",
@@ -788,18 +624,34 @@
    "family": false
   },
   {
+   "title": "La fabbrica di cioccolata - Wonka is back",
+   "start": "2026-12-26T00:00:00+01:00",
+   "venue": "Teatro Tirso de Molina",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.romatoday.it/eventi/fabbrica-cioccolata-wonka-is-back-26-dicembre-2026-10-gennaio-2027.html",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "107521c5047d407a",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Marilyn",
    "start": "2026-12-26T00:00:00+01:00",
    "venue": "Teatro Eliseo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/violante-placido-marilyn-teatro-eliseo-26-dicembre-2026-3-gennaio-2027.html",
+   "url": "https://eliseoteatro.it/spettacoli/stagione-2026-2027/marilyn/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": "2027-01-03",
-   "id": "d1cbe4c53d79f232",
+   "id": "755c2c5babfb68f9",
    "genre": "Theatre",
    "family": false
   },
@@ -1039,6 +891,22 @@
    "id": "31bc06afa7f78e73",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Incanto di natale al municipio x",
+   "start": "2026-12-27T00:00:00+01:00",
+   "venue": "Teatro del Lido di Ostia",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/incanto-di-natale-al-municipio-x/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-29",
+   "id": "5e8029d66bcec869",
+   "genre": "Theatre",
+   "family": false
   },
   {
    "title": "Assassinio Sull’orient Express",
@@ -2379,7 +2247,7 @@
    "start": "2027-01-03T00:00:00+01:00",
    "venue": "Nuovo Teatro Orione",
    "hall": "",
-   "category": "Teatro",
+   "category": "Musica",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/un-natale-da-favola/325467",
    "ticket_url": "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14677619&tcode=vt0000616&qubsq=011b13b1-dc07-4724-a748-7becaf4af2ea&qubsp=5879f379-9090-415a-b980-ce98b9904ebd&qubsts=1796135862&qubsc=bestunion&qubse=vivaticketserver&qubsrt=Safetynet&qubsh=a55c3dbf5d11680126276311d4382a3c",
@@ -2387,7 +2255,7 @@
    "tags": [],
    "end": null,
    "id": "63c22e26a17068fb",
-   "genre": "Theatre",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -3436,18 +3304,18 @@
    "family": false
   },
   {
-   "title": "Gli Sposi",
+   "title": "GLI SPOSI - Frosini Timpano",
    "start": "2027-01-09T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/gli-sposi/327959",
+   "url": "https://teatriincomune.roma.it/events/gli-sposi-frosini-timpano/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": "2027-01-10",
-   "id": "62411042c907d50e",
+   "id": "2d332ba622fbeeb5",
    "genre": "Theatre",
    "family": false
   },
@@ -4803,7 +4671,7 @@
    "family": false
   },
   {
-   "title": "GIRAFFE | Compagnia TeatroViola",
+   "title": "GIRAFFE - Compagnia TeatroViola",
    "start": "2027-01-17T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -4815,22 +4683,6 @@
    "tags": [],
    "end": "2027-01-18",
    "id": "d61ef32175ce3540",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Giraffe - l’incredibile storia della zoologa anne innis dagg",
-   "start": "2027-01-17T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/giraffe-l-incredibile-storia-della-zoologa-anne-innis-dagg/327958",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-18",
-   "id": "c33c7c602fcb6d5b",
    "genre": "Theatre",
    "family": false
   },
@@ -5061,24 +4913,6 @@
    "family": true
   },
   {
-   "title": "Dialoghi sulla Costituzione 2027 – “Scuola e merito”",
-   "start": "2027-01-17T17:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Teatro Studio Borgna",
-   "category": "Lezioni",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-scuola-e-merito/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51634",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "79230d37b92e1699",
-   "genre": "Other",
-   "family": false
-  },
-  {
    "title": "Il Paese dei Colori",
    "start": "2027-01-17T17:00:00+01:00",
    "venue": "Teatro Verde",
@@ -5096,6 +4930,24 @@
    "id": "196335a9b09a260a",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Dialoghi sulla Costituzione 2027 – “Scuola e merito”",
+   "start": "2027-01-17T17:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-scuola-e-merito/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51634",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "4a5092e011c333a7",
+   "genre": "Other",
+   "family": false
   },
   {
    "title": "L’imbarazzo Della Scelta",
@@ -5604,22 +5456,6 @@
    "family": false
   },
   {
-   "title": "Compagnia danza zappala' - romeo&giulietta 1.1",
-   "start": "2027-01-22T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Danza",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/romeo-giulietta/323467",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "3fed351201b50734",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
    "title": "La Vedova Allegra",
    "start": "2027-01-22T00:00:00+01:00",
    "venue": "Teatro Ghione",
@@ -5682,6 +5518,22 @@
    "id": "aece22f01e366b59",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "ROMEO E GIULIETTA 1.1 (LA SFOCATURA DEI CORPI) - Roberto Zappalà / Compagnia Zappalà Danza",
+   "start": "2027-01-22T00:00:00+01:00",
+   "venue": "Teatro Biblioteca Quarticciolo",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/romeo-e-giulietta-1-1-la-sfocatura-dei-corpi-roberto-zappala-compagnia-zappala-danza/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "64d080a3a37fa3c4",
+   "genre": "Ballet & dance",
+   "family": false
   },
   {
    "title": "Rodolfo lagana' - fermo restando",
@@ -6764,7 +6616,7 @@
    "start": "2027-01-28T00:00:00+01:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Teatro",
+   "category": "Classical",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-roberta-pandolfi/323719",
    "ticket_url": "",
@@ -6772,7 +6624,7 @@
    "tags": [],
    "end": null,
    "id": "f417964a7d1e95b6",
-   "genre": "Theatre",
+   "genre": "Classical",
    "family": false
   },
   {
@@ -6972,7 +6824,7 @@
    "family": false
   },
   {
-   "title": "LA CLASSE | Fabiana Iacozzilli",
+   "title": "LA CLASSE - Fabiana Iacozzilli",
    "start": "2027-01-29T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -7000,22 +6852,6 @@
    "tags": [],
    "end": "2027-01-31",
    "id": "6e9e5fbe2dcbbf88",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "La Classe",
-   "start": "2027-01-29T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/la-classe/327964",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-02-01",
-   "id": "a4c7dcfb42a490a2",
    "genre": "Theatre",
    "family": false
   },
@@ -7503,7 +7339,7 @@
   },
   {
    "title": "Dialoghi sulla Costituzione 2027 – “Diritti e doveri”",
-   "start": "2027-01-31T17:00:00+01:00",
+   "start": "2027-01-31T17:30:00+01:00",
    "venue": "Auditorium Parco della Musica",
    "hall": "Teatro Studio Borgna",
    "category": "Lezioni",
@@ -7515,7 +7351,7 @@
     "Rassegne"
    ],
    "end": null,
-   "id": "121c02cc3371ffb5",
+   "id": "eba5c8a9b6c6bde1",
    "genre": "Other",
    "family": false
   },
@@ -7669,18 +7505,18 @@
    "family": false
   },
   {
-   "title": "Cenerentola 301",
+   "title": "CENERENTOLA 301 - Burambò",
    "start": "2027-02-02T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/cenerentola-301/327955",
+   "url": "https://teatriincomune.roma.it/events/cenerentola-301-burambo/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "5b10d2da718da6b5",
+   "id": "d056d320fabd44ff",
    "genre": "Theatre",
    "family": false
   },
@@ -8060,7 +7896,7 @@
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "",
-   "ticket_url": "www.teatriincomune.roma.it/acquista-online-i-biglietti-dei-teatri",
+   "ticket_url": "www.vivaticket.com/it/ticket/eugenio-mastrandrea-quei-ggiorni-de-carnovale/328517",
    "source": "comune",
    "tags": [],
    "end": "2027-02-07",
@@ -8283,18 +8119,18 @@
    "family": false
   },
   {
-   "title": "Interno Abbado",
+   "title": "INTERNO ABBADO - Baracco/Cupaiuolo",
    "start": "2027-02-06T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/interno-abbado/327961",
+   "url": "https://teatriincomune.roma.it/events/interno-abbado-baracco-cupaiuolo/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": "2027-02-07",
-   "id": "aa644c212bf7a08a",
+   "id": "74e4498935d42be0",
    "genre": "Theatre",
    "family": false
   },
@@ -9065,7 +8901,7 @@
    "family": false
   },
   {
-   "title": "Gino Castaldo – “Racconti di musica. 10 anni senza Bowie”",
+   "title": "Gino Castaldo – “Racconti di musica. 10 anni senza David Bowie”",
    "start": "2027-02-10T19:30:00+01:00",
    "venue": "Auditorium Parco della Musica",
    "hall": "Teatro Studio Borgna",
@@ -9343,18 +9179,18 @@
    "family": false
   },
   {
-   "title": "Michela lucenti / balletto civile - giocasta",
+   "title": "GIOCASTA - Michela Lucenti / Balletto Civile",
    "start": "2027-02-12T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/giocasta/323464",
+   "url": "https://teatriincomune.roma.it/events/giocasta-michela-lucenti-balletto-civile/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "1bb659e0af72077c",
+   "id": "1532ff8ee927ffdd",
    "genre": "Ballet & dance",
    "family": false
   },
@@ -9579,18 +9415,18 @@
    "family": false
   },
   {
-   "title": "Alice ! E' Tardi",
+   "title": "ALICE È TARDI - Teatrodelleapparizioni",
    "start": "2027-02-14T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/alice-e-tardi/327951",
+   "url": "https://teatriincomune.roma.it/events/alice-e-tardi-teatrodelleapparizioni/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "638d595b5ed182de",
+   "id": "3a6b737f974bc74d",
    "genre": "Theatre",
    "family": false
   },
@@ -9931,18 +9767,18 @@
    "family": false
   },
   {
-   "title": "Mio nonno e il mulo",
+   "title": "MIO NONNO E IL MULO - Principio Attivo Teatro",
    "start": "2027-02-17T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/mio-nonno-e-il-mulo/327966",
+   "url": "https://teatriincomune.roma.it/events/mio-nonno-e-il-mulo-principio-attivo-teatro/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "95265b236f7e20fc",
+   "id": "94dee96ec58dc744",
    "genre": "Theatre",
    "family": false
   },
@@ -10025,22 +9861,6 @@
    "tags": [],
    "end": "2027-02-21",
    "id": "0307432907b639d4",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Cb 06 - raffaello tullo / martina salvatore - algoritmo: lui e l'ai",
-   "start": "2027-02-18T00:00:00+01:00",
-   "venue": "Teatro de' Servi",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/cb-06-raffaello-tullo-martina-salvatore-algoritmo-lui-e-l-ai/301794",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-02-21",
-   "id": "a0d805d8a262f384",
    "genre": "Theatre",
    "family": false
   },
@@ -10193,7 +10013,7 @@
    "family": false
   },
   {
-   "title": "ANTIGONE | Roberto Latini",
+   "title": "ANTIGONE - Roberto Latini",
    "start": "2027-02-19T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -10205,22 +10025,6 @@
    "tags": [],
    "end": "2027-02-21",
    "id": "49ca0193d9b4a210",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Antigone",
-   "start": "2027-02-19T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/antigone/327953",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-02-21",
-   "id": "cfa412177ce80b06",
    "genre": "Theatre",
    "family": false
   },
@@ -11851,18 +11655,18 @@
    "family": false
   },
   {
-   "title": "Amleto a pranzo e a cena",
+   "title": "AMLETO A PRANZO E A CENA - Oscar De Summa",
    "start": "2027-02-28T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/amleto-a-pranzo-e-a-cena/327952",
+   "url": "https://teatriincomune.roma.it/events/amleto-a-pranzo-e-a-cena-oscar-de-summa/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "f7cf6fea9c06aad6",
+   "id": "9e0e9bd16d1cfb5c",
    "genre": "Theatre",
    "family": false
   },
@@ -12057,24 +11861,6 @@
    "family": false
   },
   {
-   "title": "Dialoghi sulla Costituzione 2027 – “Nazione e popolo”",
-   "start": "2027-02-28T17:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Teatro Studio Borgna",
-   "category": "Lezioni",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-nazione-e-popolo/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51640",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "515c4684a448befe",
-   "genre": "Other",
-   "family": false
-  },
-  {
    "title": "I meravigliosi viaggi di Gulliver",
    "start": "2027-02-28T17:00:00+01:00",
    "venue": "Teatro Verde",
@@ -12092,6 +11878,24 @@
    "id": "94e29bb087f429c1",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Dialoghi sulla Costituzione 2027 – “Nazione e popolo”",
+   "start": "2027-02-28T17:30:00+01:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-nazione-e-popolo/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51640",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "20da7af094394dd5",
+   "genre": "Other",
+   "family": false
   },
   {
    "title": "Donna Non Rieducabile",
@@ -12751,18 +12555,18 @@
    "family": false
   },
   {
-   "title": "Io Vomito Yuan",
+   "title": "IO VOMITO YUAN - Motus",
    "start": "2027-03-06T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/io-vomito-yuan/327962",
+   "url": "https://teatriincomune.roma.it/events/io-vomito-yuan-motus/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "b17242a35387c002",
+   "id": "4cacaedbe3427a23",
    "genre": "Theatre",
    "family": false
   },
@@ -12967,18 +12771,34 @@
    "family": true
   },
   {
-   "title": "Mdlsx",
+   "title": "MDLSX - Motus",
    "start": "2027-03-07T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/mdlsx/327965",
+   "url": "https://teatriincomune.roma.it/events/mdlsx-motus-2/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "eafe6ec460d3e933",
+   "id": "3dc9d931e3c2ec75",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Travolta da un insolito destino",
+   "start": "2027-03-07T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/travolta-da-un-insolito-destino/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "0d9f5fb3989f4d1c",
    "genre": "Theatre",
    "family": false
   },
@@ -13511,18 +13331,18 @@
    "family": false
   },
   {
-   "title": "Nini' E La Balena",
+   "title": "NINÌ E LA BALENA - Michelangelo Campanale / Antonella Ruggiero",
    "start": "2027-03-12T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/nini-e-la-balena/327968",
+   "url": "https://teatriincomune.roma.it/events/nini-e-la-balena-michelangelo-campanale-antonella-ruggiero/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": "2027-03-13",
-   "id": "937bc26e2ac166d4",
+   "id": "f5f01e6bb49738df",
    "genre": "Theatre",
    "family": false
   },
@@ -13847,18 +13667,18 @@
    "family": false
   },
   {
-   "title": "Dj Show",
+   "title": "DJ SHOW - Sotterraneo",
    "start": "2027-03-14T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/dj-show/327957",
+   "url": "https://teatriincomune.roma.it/events/dj-show-sotterraneo/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "479c7959cde9e552",
+   "id": "e54eadb0662c94e3",
    "genre": "Comedy",
    "family": false
   },
@@ -14735,18 +14555,18 @@
    "family": false
   },
   {
-   "title": "Processo A Elena",
+   "title": "PROCESSO A ELENA - Paola Fresa/Accademia Perduta",
    "start": "2027-03-20T00:00:00+01:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/processo-a-elena/327969",
+   "url": "https://teatriincomune.roma.it/events/processo-a-elena-paola-fresa-accademia-perduta/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": "2027-03-21",
-   "id": "5e3a3ce988f3123f",
+   "id": "7165dbcffa653ebd",
    "genre": "Theatre",
    "family": false
   },
@@ -15934,22 +15754,6 @@
    "family": false
   },
   {
-   "title": "Elisa sbaragli / tir danza - se domani",
-   "start": "2027-04-02T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Danza",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/se-domani/323468",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "0ddbe51f5d155e46",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
    "title": "La Vie en Rose – Bolero – Balletto di Milano",
    "start": "2027-04-02T00:00:00+02:00",
    "venue": "Teatro Olimpico",
@@ -15995,6 +15799,22 @@
    "end": null,
    "id": "54e33bc425a1ae5e",
    "genre": "Comedy",
+   "family": false
+  },
+  {
+   "title": "SE DOMANI - Elisa Sbaragli / TIR Danza",
+   "start": "2027-04-02T00:00:00+02:00",
+   "venue": "Teatro Biblioteca Quarticciolo",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/se-domani-elisa-sbaragli-tir-danza/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "1c2bb851cad71c4c",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -16699,7 +16519,7 @@
    "start": "2027-04-08T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Teatro",
+   "category": "Danza",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-silvia-giliberto/323718",
    "ticket_url": "",
@@ -16707,7 +16527,7 @@
    "tags": [],
    "end": null,
    "id": "0e8bb6d6c17b22b7",
-   "genre": "Theatre",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -17077,7 +16897,7 @@
    "family": false
   },
   {
-   "title": "THE END | Babilonia Teatri",
+   "title": "THE END - Babilonia Teatri",
    "start": "2027-04-10T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -17089,22 +16909,6 @@
    "tags": [],
    "end": "2027-04-11",
    "id": "b94a42b145356895",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "The End",
-   "start": "2027-04-10T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/the-end/327971",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-04-11",
-   "id": "d562efb9a6217062",
    "genre": "Theatre",
    "family": false
   },
@@ -17318,24 +17122,6 @@
    "family": true
   },
   {
-   "title": "Dialoghi sulla Costituzione 2027 – “Cittadino e straniero”",
-   "start": "2027-04-11T17:00:00+02:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Teatro Studio Borgna",
-   "category": "Lezioni",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-cittadino-e-straniero/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51642",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "459c42ab8ec04dc9",
-   "genre": "Other",
-   "family": false
-  },
-  {
    "title": "Il Gatto con gli stivali",
    "start": "2027-04-11T17:00:00+02:00",
    "venue": "Teatro Verde",
@@ -17353,6 +17139,24 @@
    "id": "5d75bf391d4aca9a",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Dialoghi sulla Costituzione 2027 – “Cittadino e straniero”",
+   "start": "2027-04-11T17:30:00+02:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Teatro Studio Borgna",
+   "category": "Lezioni",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-cittadino-e-straniero/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51642",
+   "source": "auditorium",
+   "tags": [
+    "Rassegne"
+   ],
+   "end": null,
+   "id": "dc2c8d5515ad84ca",
+   "genre": "Other",
+   "family": false
   },
   {
    "title": "Le Due Regine",
@@ -17485,6 +17289,22 @@
    "family": false
   },
   {
+   "title": "Omaggio a dalla e de gregori",
+   "start": "2027-04-13T00:00:00+02:00",
+   "venue": "Teatro Ghione",
+   "hall": "",
+   "category": "Concerti",
+   "organizer": "Teatro Ghione",
+   "url": "https://www.teatroghione.it/spettacoli/omaggio-a-dalla-e-de-gregori/",
+   "ticket_url": "",
+   "source": "ghione",
+   "tags": [],
+   "end": null,
+   "id": "a459062b5128f238",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Il sindaco del rione sanita’",
    "start": "2027-04-13T20:30:00+02:00",
    "venue": "Sala Umberto",
@@ -17552,6 +17372,22 @@
    "end": null,
    "id": "7fae3c6b9a5aa485",
    "genre": "Classical",
+   "family": false
+  },
+  {
+   "title": "Immanuel casto - non ha senso ma mi adeguo",
+   "start": "2027-04-14T00:00:00+02:00",
+   "venue": "Teatro Ghione",
+   "hall": "",
+   "category": "Prosa",
+   "organizer": "Teatro Ghione",
+   "url": "https://www.teatroghione.it/spettacoli/immanuel-casto-non-ha-senso-ma-mi-adeguo/",
+   "ticket_url": "",
+   "source": "ghione",
+   "tags": [],
+   "end": null,
+   "id": "64e74f0a33cc4648",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -19278,7 +19114,7 @@
    "start": "2027-04-29T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Danza",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-elide-sulsenti/323715",
    "ticket_url": "",
@@ -19286,7 +19122,7 @@
    "tags": [],
    "end": null,
    "id": "aacc47a2ba1e3c87",
-   "genre": "Ballet & dance",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -19770,6 +19606,22 @@
    "family": false
   },
   {
+   "title": "EDEN – FIGURE - Michele Di Stefano / mk",
+   "start": "2027-05-06T00:00:00+02:00",
+   "venue": "Teatro Biblioteca Quarticciolo",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/eden-figure-michele-di-stefano-mk/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-05-07",
+   "id": "6271fc014bfe6f0c",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Il gufo e la gattina",
    "start": "2027-05-06T00:00:00+02:00",
    "venue": "Teatro Manzoni",
@@ -19798,22 +19650,6 @@
    "tags": [],
    "end": null,
    "id": "7092ca52652730c2",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "Mk - Eden Figure",
-   "start": "2027-05-06T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Danza",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/eden-figure/323461",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-05-07",
-   "id": "0bc5539487922796",
    "genre": "Ballet & dance",
    "family": false
   },
@@ -20181,7 +20017,7 @@
    "family": false
   },
   {
-   "title": "BALLAVAMO SEMPRE | BumBumFritz",
+   "title": "BALLAVAMO SEMPRE - BumBumFritz",
    "start": "2027-05-09T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -20194,22 +20030,6 @@
    "end": null,
    "id": "81712725fdf8f683",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Ballavamo Sempre",
-   "start": "2027-05-09T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/ballavamo-sempre/327954",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "5862cc916bf6ce08",
-   "genre": "Concerts",
    "family": false
   },
   {
@@ -20688,7 +20508,7 @@
    "family": false
   },
   {
-   "title": "PROCESSO ALL’ESISTENZA | Emanuele d’Errico",
+   "title": "PROCESSO ALL’ESISTENZA - Emanuele d’Errico",
    "start": "2027-05-14T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -20700,22 +20520,6 @@
    "tags": [],
    "end": null,
    "id": "a7f116a811bd44fe",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Processo all'esistenza: melodramma moderno di poeta fallito",
-   "start": "2027-05-14T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/processo-all-esistenza-melodramma-moderno-di-poeta-fallito/327970",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "4927a5d5f961edae",
    "genre": "Theatre",
    "family": false
   },
@@ -20804,23 +20608,7 @@
    "family": false
   },
   {
-   "title": "Is this europe? analisi empirica degli errori della storia",
-   "start": "2027-05-15T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/is-this-europe-analisi-empirica-degli-errori-della-storia/327963",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "288ec5faa368b96d",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "LEO – L’unica arte è un pugno| Cubo Teatro",
+   "title": "LEO REDUX – Ring cuore del pugilato | Cubo Teatro",
    "start": "2027-05-15T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -20886,18 +20674,18 @@
    "family": false
   },
   {
-   "title": "Concerto Per Uno Sconosciuto",
+   "title": "CONCERTO PER UNO SCONOSCIUTO - Dimore Creative",
    "start": "2027-05-16T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/concerto-per-uno-sconosciuto/327956",
+   "url": "https://teatriincomune.roma.it/events/concerto-per-uno-sconosciuto-dimore-creative/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "ac72d3e21cee05ba",
+   "id": "46cddc55ff5ce767",
    "genre": "Theatre",
    "family": false
   },
@@ -21157,7 +20945,7 @@
    "start": "2027-05-20T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Teatro",
+   "category": "Danza",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-aurora-orsini/323714",
    "ticket_url": "",
@@ -21165,7 +20953,7 @@
    "tags": [],
    "end": null,
    "id": "30b483b79aedc1cf",
-   "genre": "Theatre",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -21995,23 +21783,7 @@
    "family": false
   },
   {
-   "title": "I've Loss Of Attention",
-   "start": "2027-05-29T00:00:00+02:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Danza",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/i-ve-loss-of-attention/327960",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "07f0bf817458342a",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "I’VE LOSS OF ATTENTION | Collettivo EFFE",
+   "title": "I’VE LOSS OF ATTENTION - Collettivo EFFE",
    "start": "2027-05-29T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
@@ -22093,18 +21865,18 @@
    "family": false
   },
   {
-   "title": "Mio padre e' silvester stallone",
+   "title": "Mio padre è silvester stallone - a.d.d.a. teatro",
    "start": "2027-05-30T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/mio-padre-e-silvester-stallone/327967",
+   "url": "https://teatriincomune.roma.it/events/mio-padre-e-silvester-stallone-a-d-d-a-teatro/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "3b85970591596765",
+   "id": "d1a72a0e030fafba",
    "genre": "Theatre",
    "family": false
   },
@@ -23011,6 +22783,22 @@
    "family": false
   },
   {
+   "title": "Tony Levin’s Stickmen",
+   "start": "2027-07-05T00:00:00+02:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/tony-levins-stickmen/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "6d055c9fb9d307ec",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Lynyrd Skynyrd",
    "start": "2027-07-06T21:00:00+02:00",
    "venue": "Auditorium Parco della Musica",
@@ -23199,6 +22987,22 @@
    ],
    "end": null,
    "id": "4d00b0795e7a35c0",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
+   "title": "Sergio Cammariere",
+   "start": "2027-07-20T00:00:00+02:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/sergio-cammariere/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "87af5139cc7036f5",
    "genre": "Concerts",
    "family": false
   },
