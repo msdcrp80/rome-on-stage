@@ -15,7 +15,7 @@ from pathlib import Path
 import re
 from datetime import date
 
-from scrapers import (auditorium, comune, extrateatro, ghione, lazzaroni, lemaschere, manzoni, marconi, olimpico,
+from scrapers import (auditorium, comune, extrateatro, ghione, lazzaroni, lemaschere, manzoni, marconi, mostre, olimpico,
                       operaroma, parioli, sancarlino, santacecilia, teatro7off, teatro256, teatrodiroma, teatroverde,
                       vittoria)
 from scrapers.common import Event, Fetcher, ROME
@@ -41,6 +41,9 @@ SCRAPERS = {
     "teatro7off": teatro7off.scrape,
     "parioli": parioli.scrape,
     "extrateatro": extrateatro.scrape,
+    # exhibitions and talks (060608)
+    "mostre": mostre.mostre,
+    "incontri": mostre.incontri,
     "comune": comune.scrape,   # last: fills in the theatres not read directly
 }
 
@@ -53,6 +56,8 @@ GENRES = {
                  "concerti", "concerto", "music", "musica", "tributo"],
     "Musicals": ["musical", "commedia musicale"],
     "Comedy": ["comedy", "commedia", "comico", "cabaret", "stand up", "stand-up", "comici"],
+    "Talks": ["incontro", "incontri", "lezioni", "lezione", "divulgazione"],
+    "Exhibitions": ["mostra", "mostre"],
     "Theatre": ["prosa", "teatro", "theatre", "drammaturgia", "fuori abbonamento", "abbonamento"],
 }
 # "Family & kids" is a flag next to the genre, not a genre of its own, so a family
@@ -80,7 +85,8 @@ THEATRE_DEFAULT = {"comune", "brancaccio", "salaumberto", "olimpico", "teatrodir
 
 
 # When a show carries several labels, the first genre in this list wins
-PRIORITY = ["Musicals", "Opera", "Ballet & dance", "Comedy", "Classical", "Concerts"]
+PRIORITY = ["Exhibitions", "Musicals", "Opera", "Ballet & dance", "Comedy", "Classical", "Concerts", "Talks"]
+EXHIBITION_SOURCES = {"mostre"}
 VENUE_ALIASES = {"Teatro Valle Franca Valeri": "Teatro Valle"}
 
 
@@ -156,6 +162,7 @@ def main(only: list[str]) -> int:
     previous = {}
     if DATA.exists():
         previous = json.loads(DATA.read_text())
+    previous["events"] = previous.get("events", []) + previous.get("exhibitions", [])
     f = Fetcher()
     all_events: list[Event] = []
     status = {}
@@ -193,7 +200,7 @@ def main(only: list[str]) -> int:
     for e in all_events:
         if e.source != "comune":
             direct[e.venue].add(norm(e.title))
-    seen, events = set(), []
+    seen, events, exhibitions = set(), [], []
     for e in sorted(all_events, key=lambda e: (e.start, e.title)):
         if e.source == "comune" and norm(e.title) in direct.get(e.venue, ()):
             continue
@@ -206,15 +213,20 @@ def main(only: list[str]) -> int:
         d["venue"] = VENUE_ALIASES.get(d["venue"], d["venue"])
         d["genre"] = genre_of(d)
         d["family"] = is_family(d)
-        events.append(d)
+        # exhibitions running several days get their own view, not a line on every day
+        if e.source in EXHIBITION_SOURCES and e.end and (e.end - e.start.date()).days >= 2:
+            exhibitions.append(d)
+        else:
+            events.append(d)
 
     DATA.parent.mkdir(exist_ok=True)
     DATA.write_text(json.dumps({
         "generated": datetime.now(ROME).isoformat(timespec="seconds"),
         "sources": status, "events": events,
+        "exhibitions": sorted(exhibitions, key=lambda d: (d["end"], d["title"])),
     }, ensure_ascii=False, indent=1))
     write_ics(events)
-    print(f"wrote {len(events)} events -> {DATA.relative_to(ROOT)}, {ICS.relative_to(ROOT)}")
+    print(f"wrote {len(events)} events, {len(exhibitions)} exhibitions -> {DATA.relative_to(ROOT)}, {ICS.relative_to(ROOT)}")
     return 1 if failed else 0
 
 

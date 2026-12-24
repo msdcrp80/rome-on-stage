@@ -64,6 +64,7 @@ footer a{color:var(--red2)}
 .pill.g0{background:var(--red);color:#fff}.pill.g1{background:#3d4f7a;color:#fff}.pill.g2{background:#5c3b2a;color:#fff}.pill.g3{background:var(--ochre);color:#1b1515}.pill.g4{background:#1f6157;color:#fff}.pill.g5{background:#7a3d6b;color:#fff}.pill.g6{background:#2f5d8a;color:#fff}.pill.g7{background:#9a5b12;color:#fff}
 @media(max-width:600px){.row.sc{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.row.sc .chip,.row.sc .lab{flex:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -77,8 +78,10 @@ footer a{color:var(--red2)}
 </header>
 <div class="tools band">
  <div class="in">
-  <div class="row"><input type="search" id="q" placeholder="Search a show, artist, composer or theatre" aria-label="Search"><span id="count"></span></div>
-  <div class="row sc" id="venues"><span class="lab">Theatre</span></div>
+  <div class="row" id="views"><button class="chip" data-v="cal" aria-pressed="true">Calendar</button><button class="chip" data-v="ex" aria-pressed="false">Exhibitions <span id="exn" style="opacity:.7"></span></button></div>
+  <div class="row"><input type="search" id="q" placeholder="Search a show, exhibition, artist or venue" aria-label="Search"><span id="count"></span></div>
+  <div class="row" id="exrow" hidden><span class="lab">Venue</span><select id="exvenue" aria-label="Exhibition venue"><option value="">All venues</option></select></div>
+  <div class="row sc" id="venues"><span class="lab">Venue</span></div>
   <div class="row sc" id="genres"><span class="lab">Genre</span></div>
  </div>
 </div>
@@ -87,7 +90,7 @@ footer a{color:var(--red2)}
 <script>
 {
 const TZ='Europe/Rome';
-const GORDER=['Opera','Ballet & dance','Classical','Concerts','Theatre','Musicals','Comedy','Family','Other'];
+const GORDER=['Opera','Ballet & dance','Classical','Concerts','Theatre','Musicals','Comedy','Family','Talks','Exhibitions','Other'];
 const VSHORT={'Auditorium Parco della Musica':'Auditorium'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dayKey=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'});
@@ -123,7 +126,34 @@ function shown(){
 }
 const where=e=>[e.hall,e.venue].filter(Boolean).join(', ');
 
+let view=location.hash==='#exhibitions'?'ex':'cal',ex=[];
 function render(){
+ const isEx=view==='ex';
+ document.querySelectorAll('#views .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));
+ for(const id of ['venues','genres'])document.getElementById(id).hidden=isEx;
+ document.getElementById('exrow').hidden=!isEx;
+ document.getElementById('strip').hidden=isEx;document.querySelector('.legend').hidden=isEx;
+ isEx?renderEx():renderCal();
+}
+function renderEx(){
+ const q=st.q.toLowerCase().normalize('NFD').replace(/\p{M}/gu,''),v=document.getElementById('exvenue').value;
+ const xs=ex.filter(e=>(!v||e.venue===v)&&(!q||e._s.includes(q)));
+ document.getElementById('count').textContent=`${xs.length} of ${ex.length} exhibitions`;
+ const soon=addDays(today,14),days=k=>Math.round((Date.parse(k)-Date.parse(today))/864e5);
+ const groups=[
+  ['Closing soon',xs.filter(e=>e._d<=today&&e._end<=soon)],
+  ['Now on',xs.filter(e=>e._d<=today&&e._end>soon)],
+  ['Opening soon',xs.filter(e=>e._d>today).sort((a,b)=>a._d.localeCompare(b._d))]];
+ const when=e=>{const open=(e.tags||[]).includes('open-ended');
+  if(open)return e._d<=today?`open since ${dm(e._d)}, no closing date given`:`opens ${dm(e._d)}, no closing date given`;
+  if(e._d>today)return `${dm(e._d)} – ${dm(e._end)}${e._end.slice(0,4)!==today.slice(0,4)?' '+e._end.slice(0,4):''}`;
+  const n=days(e._end);return n<=14?`closes ${n===0?'today':n===1?'tomorrow':'in '+n+' days'} (${dm(e._end)})`:`until ${dm(e._end)}${e._end.slice(0,4)!==today.slice(0,4)?' '+e._end.slice(0,4):''}`};
+ const list=document.getElementById('list');
+ if(!xs.length){list.innerHTML='<p class="empty">No exhibitions match.</p>';return}
+ list.innerHTML=groups.filter(g=>g[1].length).map(([h,g])=>`<h2 style="font:700 22px/1.1 Cinzel,Georgia,serif;margin:28px 0 8px;color:var(--red2)">${esc(h)} <span style="font:14px Inter,sans-serif;color:var(--mute)">${g.length}</span></h2>`+
+  g.map(e=>`<div class="ev" style="grid-template-columns:minmax(0,1fr)"><div><a class="ti" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a><div class="meta"><span class="run">${esc(when(e))}</span>${esc(e.venue)}${e.family?` <span class="pill ${gcls('Family')}">Family</span>`:''}${e.ticket_url?` <a class="buy" href="${esc(e.ticket_url)}" target="_blank" rel="noopener">Tickets</a>`:''}</div></div></div>`).join('')).join('');
+}
+function renderCal(){
  const evs=shown();
  document.getElementById('count').textContent=`${evs.length} of ${all.length} listings`;
  // days: full entries (performances, and runs on their first visible day) + runs continuing that day
@@ -163,6 +193,9 @@ document.getElementById('strip').addEventListener('click',ev=>{
  const el=document.getElementById('d-'+b.dataset.d)||[...document.querySelectorAll('.d')].find(s=>s.id.slice(2)>=b.dataset.d);
  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
 });
+document.getElementById('views').addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;view=b.dataset.v;
+ history.replaceState(null,'',view==='ex'?'#exhibitions':location.pathname+location.search);render();window.scrollTo({top:0})});
+document.getElementById('exvenue').addEventListener('change',render);
 let tq;document.getElementById('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{st.q=e.target.value;render()},120)});
 
 fetch('events.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(data=>{
@@ -179,6 +212,11 @@ fetch('events.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()
   `<a href="calendar.ics">Add to your calendar (.ics)</a>`;
  const bad=Object.entries(data.sources||{}).filter(([,s])=>!s.ok).map(([k])=>k);
  if(bad.length)document.getElementById('foot').insertAdjacentHTML('afterbegin',`<p style="color:var(--red2)">Last update failed for: ${esc(bad.join(', '))}. Their listings are from the previous good run.</p>`);
+ ex=(data.exhibitions||[]).map(e=>({...e,_d:e.start.slice(0,10),_end:e.end||e.start.slice(0,10),
+   _s:[e.title,e.venue,...(e.tags||[])].join(' ').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')})).filter(e=>e._end>=today);
+ document.getElementById('exn').textContent=ex.length;
+ const exv=[...new Set(ex.map(e=>e.venue))].sort((a,b)=>a.localeCompare(b));
+ document.getElementById('exvenue').insertAdjacentHTML('beforeend',exv.map(x=>`<option value="${esc(x)}">${esc(x)} (${ex.filter(e=>e.venue===x).length})</option>`).join(''));
  chips('venues',counts(e=>e._v),st.venue,k=>k,12);
  const gc=counts(e=>e.genre).filter(([k])=>k!=='Family'),fam=all.filter(e=>e.family||e.genre==='Family').length;
  if(fam)gc.push(['Family',fam]);

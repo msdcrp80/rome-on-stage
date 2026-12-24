@@ -23,6 +23,7 @@ Stadium and arena concerts are deliberately out of scope.
 | `teatro7off.py` | Teatro 7 Off kids | Only the next kids' show (named on the home page; the season itself is in poster images) | Next show only |
 | `parioli.py` | Il Parioli Kids | WordPress API (category "Il Parioli Kids"), then each show's "Orari Repliche" | Every performance |
 | `extrateatro.py` | ExtraTeatro (bilingual Italian/English shows for children, mostly at Teatro Belli) | Families page; the site's server often drops connections, so it retries | Every performance |
+| `mostre.py` | Exhibitions (MAXXI, Musei Capitolini, MACRO, Palazzo delle Esposizioni, Scuderie, galleries…) and talks | 060608 categories "mostre" and "incontri". Exhibitions running several days go to the Exhibitions view (`exhibitions` in `events.json`, not in the calendar or `.ics`); one-day ones and talks of up to 3 days go in the calendar. Open-ended entries are kept for a year, permanent collections dropped | Date range only |
 | `comune.py` | Every other theatre and concert hall in Rome's official listing: Sistina, Quirino, Ambra Jovinelli, Parioli, Vascello, de' Servi, Belli, Off/Off, Casa del Jazz, Aula Magna (IUC) and ~40 more | 060608's public API (`ws.comune.roma.it/060608/api/public/entita/ricerca`), categories Teatro, Musica, Danza. Kept only when the host is a theatre, concert hall, Casa della cultura or conservatory; stadiums, arenas, clubs, bars, hotels and months-long "season" placeholders are dropped, and so are venues already read directly | Date range only |
 
 Where a site gives only a run ("17 Dec – 6 Jan"), the event has an `end` date and
@@ -36,7 +37,7 @@ children's theatres above, and fairy-tale titles (`FAMILY_LABELS`, `FAMILY_TITLE
 School-only matinées are left out everywhere.
 
 Genres are unified in `build.py` (`GENRES`, `PRIORITY`, `TITLE_HINTS`) into: Opera,
-Ballet & dance, Classical, Concerts, Theatre, Musicals, Comedy, Other.
+Ballet & dance, Classical, Concerts, Theatre, Musicals, Comedy, Talks, Exhibitions, Other.
 
 ### Coverage notes
 
@@ -97,3 +98,9 @@ first appeared in the past 7 days ("New this week", tracked in
 `site/first_seen.json`) and everything on in the next 3 weeks, one line per show,
 grouped by genre. A weekly scheduled task in Claude fetches that file and emails it
 from the owner's Gmail.
+
+## Not included: ticketing platforms
+
+Fever, Ticketone and similar platforms are not scraped: they sell these listings,
+their terms generally forbid automated collection, and their sites block bots.
+Shows they sell that are also announced by the venue or the city still appear.

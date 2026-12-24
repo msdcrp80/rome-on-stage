@@ -18,7 +18,7 @@ SITE = Path(__file__).parent / "site"
 PAGE = "https://msdcrp80.github.io/rome-on-stage/"
 WINDOW = 21          # days ahead in "What's on"
 NEW_DAYS = 7         # "New this week" = first seen in the last 7 days
-ORDER = ["Family & kids", "Opera", "Ballet & dance", "Classical", "Musicals", "Theatre", "Comedy", "Concerts", "Family", "Other"]
+ORDER = ["Family & kids", "Opera", "Ballet & dance", "Classical", "Musicals", "Theatre", "Comedy", "Concerts", "Talks", "Exhibitions", "Family", "Other"]
 NAMES = {"operaroma": "Opera di Roma", "santacecilia": "Santa Cecilia", "auditorium": "Auditorium Parco della Musica",
          "brancaccio": "Teatro Brancaccio", "salaumberto": "Sala Umberto", "olimpico": "Teatro Olimpico",
          "teatrodiroma": "Teatro di Roma", "vittoria": "Teatro Vittoria", "ghione": "Teatro Ghione",
@@ -101,6 +101,32 @@ def section(title: str, groups: dict[str, list[dict]], lo: date, hi: date, note:
     return "".join(h), "".join(t)
 
 
+def exhibitions(items: list[dict], today: date) -> tuple[str, str]:
+    """Exhibitions opening in the next 7 days and closing in the next 14."""
+    opening = sorted((e for e in items if today <= d(e["start"]) <= today + timedelta(days=6)),
+                     key=lambda e: e["start"])
+    closing = sorted((e for e in items if d(e["start"]) < today and d(e["end"]) <= today + timedelta(days=13)
+                      and "open-ended" not in e.get("tags", [])), key=lambda e: e["end"])
+    h = [f'<h2 style="font:600 20px Georgia,serif;color:#8e1b17;margin:28px 0 4px">Exhibitions</h2>'
+         f'<p style="margin:0 0 8px;color:#666;font-size:13px"><a href="{PAGE}#exhibitions" style="color:#8e1b17">'
+         f'All {len(items)} exhibitions on now or coming up</a></p>']
+    t = ["\nEXHIBITIONS\n"]
+    for label, group, dates in (("Opening this week", opening, lambda e: "opens " + fmt(d(e["start"])) + " · until " + fmt(d(e["end"]))),
+                                ("Last chance (closing within 2 weeks)", closing, lambda e: "until " + fmt(d(e["end"])))):
+        if not group:
+            continue
+        h.append(f'<h3 style="font:600 14px Arial,sans-serif;color:#b07a12;text-transform:uppercase;letter-spacing:.05em;'
+                 f'margin:16px 0 4px">{label} ({len(group)})</h3><ul style="margin:0;padding-left:18px">')
+        t.append(f"\n{label}\n")
+        for e in group:
+            h.append(f'<li style="margin:3px 0"><a href="{html.escape(e.get("url") or PAGE)}" style="color:#222;'
+                     f'font-weight:600;text-decoration:none">{html.escape(e["title"])}</a> <span style="color:#666">· '
+                     f'{html.escape(e["venue"])} · {html.escape(dates(e))}</span></li>')
+            t.append(f"- {e['title']} · {e['venue']} · {dates(e)}\n")
+        h.append("</ul>")
+    return "".join(h), "".join(t)
+
+
 def main() -> None:
     data = json.loads((SITE / "events.json").read_text())
     events = data["events"]
@@ -126,6 +152,7 @@ def main() -> None:
     h1, t1 = section("New this week", new, today, date.max - timedelta(days=1),
                      "Shows that appeared on a venue's site in the past 7 days.")
     h2, t2 = section(f"What's on: {span(today, horizon)}", soon, today, horizon)
+    h3, t3 = exhibitions(data.get("exhibitions", []), today)
     failed = [NAMES.get(n, n) for n, s in data["sources"].items() if not s.get("ok")]
     warn = (f'<p style="color:#8e1b17;font-size:13px">Not refreshed this week: {html.escape(", ".join(failed))} '
             "(their last listings are still included).</p>") if failed else ""
@@ -134,10 +161,10 @@ def main() -> None:
     body = (f'<div style="max-width:680px;margin:auto;font:14px/1.45 Arial,sans-serif;color:#222">'
             f'<h1 style="font:600 26px Georgia,serif;color:#8e1b17;margin:0">Rome on stage</h1>'
             f'<p style="margin:4px 0 0;color:#666">Week of {fmt(today)} {today.year} · '
-            f'<a href="{PAGE}" style="color:#8e1b17">full calendar</a></p>{warn}{h1}{h2}'
+            f'<a href="{PAGE}" style="color:#8e1b17">full calendar</a></p>{warn}{h1}{h2}{h3}'
             f'<p style="margin-top:28px;color:#999;font-size:12px">Built from the venues\' own sites and '
             f'060608. Check the venue page before buying.</p></div>')
-    text = f"Rome on stage, week of {fmt(today)} {today.year}\n{PAGE}\n{t1}{t2}"
+    text = f"Rome on stage, week of {fmt(today)} {today.year}\n{PAGE}\n{t1}{t2}{t3}"
     (SITE / "digest.json").write_text(json.dumps({"subject": subject, "html": body, "text": text,
                                                   "generated": datetime.now().isoformat(timespec="minutes")},
                                                  ensure_ascii=False))
