@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:08:01+01:00",
+ "generated": "2026-12-24T12:41:53+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -79,7 +79,7 @@
   },
   "mostre": {
    "ok": true,
-   "count": 251
+   "count": 254
   },
   "incontri": {
    "ok": true,
@@ -329,7 +329,7 @@
    "category": "Ballet",
    "organizer": "Teatro dell'Opera di Roma",
    "url": "https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/",
-   "ticket_url": "https://www.ticketone.it/en/event/il-lago-dei-cigni-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243562/?affiliate=FND",
+   "ticket_url": "",
    "source": "operaroma",
    "tags": [],
    "end": null,
@@ -4302,6 +4302,22 @@
    "family": false
   },
   {
+   "title": "Paola Gandolfi - Queste sono io, curated by Martina Caruso and Marta Federici",
+   "start": "2027-01-13T00:00:00+01:00",
+   "venue": "Lateral Roma",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://zero.eu/it/eventi/388439-paola-gandolfi-queste-sono-io-curated-by-martina-caruso-and-marta-federici,roma/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": null,
+   "id": "25260efa96e6e126",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
    "title": "Sergi polo - english comedy",
    "start": "2027-01-13T00:00:00+01:00",
    "venue": "Teatro Ghione",
@@ -5713,6 +5729,22 @@
    "end": "2027-01-21",
    "id": "f6727bbc3601a270",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Lawrence Lek - \"NOX Mezzanine\"",
+   "start": "2027-01-20T00:00:00+01:00",
+   "venue": "Basement Roma",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://zero.eu/it/eventi/388356-lawrence-lek-nox-mezzanine,roma/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": null,
+   "id": "3b35d55803d721a1",
+   "genre": "Exhibitions",
    "family": false
   },
   {
@@ -24997,22 +25029,6 @@
    "family": false
   },
   {
-   "title": "Palazzo Merulana aperto durante le festività: mostre temporanee e collezione permanente da visitare",
-   "start": "2026-12-24T00:00:00+01:00",
-   "venue": "Palazzo Merulana",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/palazzo-merulana-mostre-aperte-festivita-natale-2026.html",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2026-12-31",
-   "id": "2c95bac012296abc",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
    "title": "Saturno contro la Terra",
    "start": "2026-12-01T00:00:00+01:00",
    "venue": "La Vaccheria",
@@ -25073,6 +25089,22 @@
    "tags": [],
    "end": "2027-01-03",
    "id": "c903223163a511db",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "Natura Naturans, mostra allo Studio Dal Basso",
+   "start": "2026-12-19T00:00:00+01:00",
+   "venue": "VICOLO D'ASTE",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.romatoday.it/eventi/natura-naturans-mostra-studio-dal-basso-19-dicembre-2026-3-gennaio-2027.html",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-03",
+   "id": "b66a74c3765ece08",
    "genre": "Exhibitions",
    "family": false
   },
@@ -26181,6 +26213,22 @@
    "family": false
   },
   {
+   "title": "Mostra sul cambiamento climatico",
+   "start": "2027-01-12T00:00:00+01:00",
+   "venue": "Auditorium Albergotti",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://cambioiocambiailmondo.it/eventi/auditorium-albergotti/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-24",
+   "id": "31b1fe3906ad2814",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
    "title": "Chiara Camoni - \"I fiori del male\"",
    "start": "2026-10-09T00:00:00+02:00",
    "venue": "VIA GREGORIANA 40",
@@ -26289,6 +26337,22 @@
    "tags": [],
    "end": "2027-01-30",
    "id": "5b9c001bea87b22b",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "Il necessario per l’altrove",
+   "start": "2027-01-08T00:00:00+01:00",
+   "venue": "Spazio Curva Pura",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://zero.eu/it/eventi/388351-il-necessario-per-laltrove,roma/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-30",
+   "id": "9cdca7cac82d933b",
    "genre": "Exhibitions",
    "family": false
   },
@@ -27153,22 +27217,6 @@
    "tags": [],
    "end": "2027-02-27",
    "id": "fd386d3020f74cfc",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "\"Nino Migliori. Codice Tempo\" al Museo Nazionale Romano-Palazzo Altemps",
-   "start": "2026-12-16T00:00:00+01:00",
-   "venue": "Museo Nazionale Romano - Palazzo Altemps",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/nino-migliori-codice-tempo-museo-nazionale-romano-palazzo-altemps.html",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2027-02-28",
-   "id": "b8bdbfc6448f10e2",
    "genre": "Exhibitions",
    "family": false
   },
