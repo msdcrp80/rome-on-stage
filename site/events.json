@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:41:53+01:00",
+ "generated": "2026-12-25T12:42:47+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -83,11 +83,11 @@
   },
   "incontri": {
    "ok": true,
-   "count": 24
+   "count": 22
   },
   "comune": {
    "ok": true,
-   "count": 359
+   "count": 361
   }
  },
  "events": [
@@ -130,12 +130,12 @@
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://gloriailmusical.it/",
+   "url": "https://auditoriumconciliazione.it/spettacolo/gloria-il-musical/",
    "ticket_url": "https://auditoriumconciliazione.it/tickets/?event=gloria-il-musical",
    "source": "comune",
    "tags": [],
    "end": "2027-01-10",
-   "id": "efc89d980effdba2",
+   "id": "cfc0cf69abe92ab5",
    "genre": "Musicals",
    "family": false
   },
@@ -291,7 +291,7 @@
   },
   {
    "title": "Call | le scritture della disobbedienza",
-   "start": "2026-12-24T00:00:00+01:00",
+   "start": "2026-12-25T00:00:00+01:00",
    "venue": "Teatro del Lido di Ostia",
    "hall": "",
    "category": "Teatro",
@@ -301,13 +301,13 @@
    "source": "comune",
    "tags": [],
    "end": "2026-12-30",
-   "id": "cab7e87ce64da740",
+   "id": "159608ecfc265f76",
    "genre": "Theatre",
    "family": false
   },
   {
    "title": "Laboratori – 2026 / 2027",
-   "start": "2026-12-24T00:00:00+01:00",
+   "start": "2026-12-25T00:00:00+01:00",
    "venue": "Teatro Tor Bella Monaca",
    "hall": "",
    "category": "Teatro",
@@ -317,24 +317,8 @@
    "source": "comune",
    "tags": [],
    "end": "2026-12-30",
-   "id": "a8810e49681a32de",
+   "id": "138e246ed89495c5",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Il lago dei cigni (Petr Il’ič Čajkovskij)",
-   "start": "2026-12-24T11:00:00+01:00",
-   "venue": "Teatro Costanzi",
-   "hall": "",
-   "category": "Ballet",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/",
-   "ticket_url": "",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "6c06299363eac357",
-   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -451,6 +435,22 @@
    "end": "2027-01-10",
    "id": "c2270fa1d707ecf6",
    "genre": "Comedy",
+   "family": false
+  },
+  {
+   "title": "Forza Venite Gente - Anniversario - Edizione Speciale",
+   "start": "2026-12-26T00:00:00+01:00",
+   "venue": "Nuovo Teatro Orione",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatrorione.it",
+   "ticket_url": "www.ticketone.it/artist/forza-gente-venite",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-29",
+   "id": "f8dd51188cb2bf42",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -1484,6 +1484,22 @@
    "family": false
   },
   {
+   "title": "Le avventure del Drago Arturo",
+   "start": "2026-12-30T00:00:00+01:00",
+   "venue": "MAXXI",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.maxxi.art/events/le-avventure-del-drago-arturo-30dicembre/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": null,
+   "id": "0fb78189fb1c2ef2",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
    "title": "Ritrovarsi",
    "start": "2026-12-30T00:00:00+01:00",
    "venue": "MAXXI",
@@ -1698,6 +1714,22 @@
    "id": "6736a59519ffd540",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Confusi e felici.. e se l'Amore ci complica - Speciale Capodanno",
+   "start": "2026-12-31T00:00:00+01:00",
+   "venue": "Teatro Nino Manfredi",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "",
+   "ticket_url": "https://bigliettoveloce.it/spettacolo?id=8511&layout=extern&idSala=1317",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "3bf8b7787a436682",
+   "genre": "Theatre",
+   "family": false
   },
   {
    "title": "FRONTIERE + Il Villaggio Olimpico di Roma",
@@ -4144,15 +4176,15 @@
    "start": "2027-01-12T00:00:00+01:00",
    "venue": "Mattatoio",
    "hall": "",
-   "category": "Incontro",
+   "category": "Mostra",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.mattatoioroma.it/evento/lavoro-e-lotte-degli-autoferrotranvieri-a-roma",
    "ticket_url": "",
-   "source": "incontri",
+   "source": "mostre",
    "tags": [],
    "end": null,
-   "id": "85064cf9ab1a02de",
-   "genre": "Talks",
+   "id": "db1472abf29bacd4",
+   "genre": "Exhibitions",
    "family": false
   },
   {
@@ -5229,15 +5261,15 @@
    "start": "2027-01-17T00:00:00+01:00",
    "venue": "Mattatoio",
    "hall": "",
-   "category": "Incontro",
+   "category": "Mostra",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.mattatoioroma.it/evento/sogno-o-realta-un-mondo-di-pace",
    "ticket_url": "",
-   "source": "incontri",
+   "source": "mostre",
    "tags": [],
    "end": null,
-   "id": "97f2627d1245d163",
-   "genre": "Talks",
+   "id": "d4f5f052ac9339cb",
+   "genre": "Exhibitions",
    "family": false
   },
   {
@@ -5926,6 +5958,22 @@
    "family": false
   },
   {
+   "title": "Supermagic Impossibile",
+   "start": "2027-01-21T00:00:00+01:00",
+   "venue": "Auditorium Conciliazione",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.supermagic.it/supermagic-impossibile-2027/",
+   "ticket_url": "www.ticketone.it/artist/supermagic",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-02-07",
+   "id": "0e307a8da0e5f3ec",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "À tout prix. Conversazioni sul collezionare",
    "start": "2027-01-21T00:00:00+01:00",
    "venue": "MAXXI",
@@ -6324,7 +6372,7 @@
    "start": "2027-01-23T00:00:00+01:00",
    "venue": "Nuovo Teatro Orione",
    "hall": "",
-   "category": "Danza",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/passi-di-luce/327897",
    "ticket_url": "",
@@ -6332,7 +6380,7 @@
    "tags": [],
    "end": null,
    "id": "7e368274b2f1b365",
-   "genre": "Ballet & dance",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -8724,7 +8772,7 @@
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "",
-   "ticket_url": "www.vivaticket.com/it/ticket/eugenio-mastrandrea-quei-ggiorni-de-carnovale/328517",
+   "ticket_url": "www.teatriincomune.roma.it/acquista-online-i-biglietti-dei-teatri",
    "source": "comune",
    "tags": [],
    "end": "2027-02-07",
@@ -9427,7 +9475,7 @@
    "start": "2027-02-08T00:00:00+01:00",
    "venue": "Auditorium Conciliazione",
    "hall": "",
-   "category": "Teatro",
+   "category": "Classical",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://auditoriumconciliazione.it/spettacolo/margherita-vicario/",
    "ticket_url": "https://auditoriumconciliazione.it/tickets/?event=margherita-vicario",
@@ -9435,7 +9483,7 @@
    "tags": [],
    "end": null,
    "id": "a826436f321f1bab",
-   "genre": "Theatre",
+   "genre": "Classical",
    "family": false
   },
   {
@@ -10525,22 +10573,6 @@
    "tags": [],
    "end": "2027-02-17",
    "id": "78e635b80abbc224",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "La storia a processo! colpevole o innocente?",
-   "start": "2027-02-16T00:00:00+01:00",
-   "venue": "Teatro Parioli",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/la-storia-a-processo-colpevole-o-innocente/310580",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-04-13",
-   "id": "ff5d434fc22bdfb1",
    "genre": "Theatre",
    "family": false
   },
@@ -15168,22 +15200,6 @@
    "end": null,
    "id": "2373eda0cfcd48c6",
    "genre": "Classical",
-   "family": false
-  },
-  {
-   "title": "Spot! Jannis Kounellis",
-   "start": "2027-03-17T00:00:00+01:00",
-   "venue": "Palazzo delle Esposizioni",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.palazzoesposizioniroma.it/evento/spot-jannis-kounellis",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "86e65e2224996ff8",
-   "genre": "Exhibitions",
    "family": false
   },
   {
@@ -24901,22 +24917,6 @@
  ],
  "exhibitions": [
   {
-   "title": "Arte contemporanea e del '900 per la Collettiva di Fine Anno",
-   "start": "2026-11-27T00:00:00+01:00",
-   "venue": "Edarcom Europa Galleria d'Arte Contemporanea",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/mostra-mercato-arte-contemporanea.html",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2026-12-24",
-   "id": "c7bf5f5cd836fdc8",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
    "title": "1946: nasce la Repubblica. L'Assemblea Costituente a Montecitorio",
    "start": "2026-05-07T00:00:00+02:00",
    "venue": "Palazzo di Montecitorio (sede della Camera dei Deputati - Parlamento)",
@@ -26219,12 +26219,12 @@
    "hall": "",
    "category": "Mostra",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://cambioiocambiailmondo.it/eventi/auditorium-albergotti/",
+   "url": "https://auditoriumalbergotti.roma.it/it/eventi/mostra-sul-cambiamento-climatico",
    "ticket_url": "",
    "source": "mostre",
    "tags": [],
    "end": "2027-01-24",
-   "id": "31b1fe3906ad2814",
+   "id": "f0cdfa11d27ea23c",
    "genre": "Exhibitions",
    "family": false
   },
@@ -26305,22 +26305,6 @@
    "tags": [],
    "end": "2027-01-30",
    "id": "1099f640783e5526",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "I volti di Palazzo Esposizioni Roma",
-   "start": "2026-11-29T00:00:00+01:00",
-   "venue": "Palazzo delle Esposizioni",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.palazzoesposizioniroma.it/evento/i-volti-di-palazzo-esposizioni-roma",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2027-01-30",
-   "id": "b6185c80dcc43681",
    "genre": "Exhibitions",
    "family": false
   },
@@ -27655,7 +27639,7 @@
   {
    "title": "NEGOTIVM. Roma e il mercato del mondo",
    "start": "2026-12-22T00:00:00+01:00",
-   "venue": "Parco archeologico di Ostia Antica",
+   "venue": "MuCiv - Museo delle Civiltà",
    "hall": "",
    "category": "Mostra",
    "organizer": "060608 (Roma Capitale)",
