@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:42:47+01:00",
+ "generated": "2026-12-26T12:09:16+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "auditorium": {
    "ok": true,
-   "count": 188
+   "count": 186
   },
   "brancaccio": {
    "ok": true,
@@ -79,7 +79,7 @@
   },
   "mostre": {
    "ok": true,
-   "count": 254
+   "count": 255
   },
   "incontri": {
    "ok": true,
@@ -128,7 +128,7 @@
    "start": "2026-12-16T00:00:00+01:00",
    "venue": "Auditorium Conciliazione",
    "hall": "",
-   "category": "Teatro",
+   "category": "Classical",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://auditoriumconciliazione.it/spettacolo/gloria-il-musical/",
    "ticket_url": "https://auditoriumconciliazione.it/tickets/?event=gloria-il-musical",
@@ -136,7 +136,7 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "cfc0cf69abe92ab5",
-   "genre": "Musicals",
+   "genre": "Classical",
    "family": false
   },
   {
@@ -290,90 +290,6 @@
    "family": false
   },
   {
-   "title": "Call | le scritture della disobbedienza",
-   "start": "2026-12-25T00:00:00+01:00",
-   "venue": "Teatro del Lido di Ostia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "159608ecfc265f76",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Laboratori – 2026 / 2027",
-   "start": "2026-12-25T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/laboratori-2026-2027/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "138e246ed89495c5",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Silvia Manco Xmas Special Quartet",
-   "start": "2026-12-25T00:00:00+01:00",
-   "venue": "Casa del Jazz",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.casadeljazz.com/evento/silvia-manco-xmas-special-quartet/",
-   "ticket_url": "https://www.ticketone.it/en/event/christmas-in-jazz-casa-del-jazz-22391787/",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "8c4d666afde0da72",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Harlem Gospel Choir – “Remembering Whitney & Tina”",
-   "start": "2026-12-25T17:30:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/harlem-gospel-choir-remembering-whitney-tina/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50058",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "3f888f6c30effb9b",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Harlem Gospel Choir – “Remembering Whitney & Tina”",
-   "start": "2026-12-25T21:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/harlem-gospel-choir-remembering-whitney-tina-2/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50061",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "555b7bfc80c9dcdb",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
    "title": "05 - Riunione Condominiale",
    "start": "2026-12-26T00:00:00+01:00",
    "venue": "Teatro de' Servi",
@@ -422,6 +338,22 @@
    "family": true
   },
   {
+   "title": "Call | le scritture della disobbedienza",
+   "start": "2026-12-26T00:00:00+01:00",
+   "venue": "Teatro del Lido di Ostia",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-30",
+   "id": "88c865412ae66d56",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Dracula a comedy of terrors",
    "start": "2026-12-26T00:00:00+01:00",
    "venue": "Teatro Piccolo Eliseo",
@@ -466,6 +398,22 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "107521c5047d407a",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Laboratori – 2026 / 2027",
+   "start": "2026-12-26T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/laboratori-2026-2027/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-30",
+   "id": "d926e00dd38adb95",
    "genre": "Theatre",
    "family": false
   },
@@ -2479,7 +2427,7 @@
    "start": "2027-01-03T00:00:00+01:00",
    "venue": "Nuovo Teatro Orione",
    "hall": "",
-   "category": "Teatro",
+   "category": "Musica",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/un-natale-da-favola/325467",
    "ticket_url": "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14677619&tcode=vt0000616&qubsq=011b13b1-dc07-4724-a748-7becaf4af2ea&qubsp=5879f379-9090-415a-b980-ce98b9904ebd&qubsts=1796135862&qubsc=bestunion&qubse=vivaticketserver&qubsrt=Safetynet&qubsh=a55c3dbf5d11680126276311d4382a3c",
@@ -2487,7 +2435,7 @@
    "tags": [],
    "end": null,
    "id": "63c22e26a17068fb",
-   "genre": "Theatre",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -4366,22 +4314,6 @@
    "family": false
   },
   {
-   "title": "Spot! Jasper Johns",
-   "start": "2027-01-13T00:00:00+01:00",
-   "venue": "Palazzo delle Esposizioni",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.palazzoesposizioniroma.it/evento/spot-jasper-johns",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "651fc937f8bcbe46",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
    "title": "Dolori Bianchi Dolori Neri",
    "start": "2027-01-13T18:00:00+01:00",
    "venue": "Teatro Manzoni",
@@ -5954,22 +5886,6 @@
    "tags": [],
    "end": "2027-01-24",
    "id": "f77b024ea3d0f1d7",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Supermagic Impossibile",
-   "start": "2027-01-21T00:00:00+01:00",
-   "venue": "Auditorium Conciliazione",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.supermagic.it/supermagic-impossibile-2027/",
-   "ticket_url": "www.ticketone.it/artist/supermagic",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-02-07",
-   "id": "0e307a8da0e5f3ec",
    "genre": "Theatre",
    "family": false
   },
@@ -9475,7 +9391,7 @@
    "start": "2027-02-08T00:00:00+01:00",
    "venue": "Auditorium Conciliazione",
    "hall": "",
-   "category": "Classical",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://auditoriumconciliazione.it/spettacolo/margherita-vicario/",
    "ticket_url": "https://auditoriumconciliazione.it/tickets/?event=margherita-vicario",
@@ -9483,7 +9399,7 @@
    "tags": [],
    "end": null,
    "id": "a826436f321f1bab",
-   "genre": "Classical",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -10043,7 +9959,7 @@
    "start": "2027-02-12T00:00:00+01:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Classical",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/fratres-jacopo-petrucci/328983",
    "ticket_url": "",
@@ -10051,7 +9967,7 @@
    "tags": [],
    "end": null,
    "id": "34edc5638ea59c3d",
-   "genre": "Classical",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -10573,6 +10489,22 @@
    "tags": [],
    "end": "2027-02-17",
    "id": "78e635b80abbc224",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "La storia a processo! colpevole o innocente?",
+   "start": "2027-02-16T00:00:00+01:00",
+   "venue": "Teatro Parioli",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.vivaticket.com/it/ticket/la-storia-a-processo-colpevole-o-innocente/310580",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-04-13",
+   "id": "ff5d434fc22bdfb1",
    "genre": "Theatre",
    "family": false
   },
@@ -17190,6 +17122,22 @@
    "end": null,
    "id": "f9f51a20f6f2fe03",
    "genre": "Comedy",
+   "family": false
+  },
+  {
+   "title": "Virginia Veludo: Un altro mondo davanti",
+   "start": "2027-04-04T00:00:00+02:00",
+   "venue": "Teatro Palladium",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://dice.fm/event/6b2523327655ea0001c967ef",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "fd5c3e66af148729",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -24917,6 +24865,22 @@
  ],
  "exhibitions": [
   {
+   "title": "Le domeniche con Roald Dahl: da Willy Wonka a GGG, la rassegna al Cinema Troisi",
+   "start": "2026-11-08T00:00:00+01:00",
+   "venue": "Cinema Troisi",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.romatoday.it/eventi/roald-dahl-al-cinema-troisi-la-rassegna-8-novembre-27-dicembre-2026.html",
+   "ticket_url": "https://www.liveticket.it/opera.aspx",
+   "source": "mostre",
+   "tags": [],
+   "end": "2026-12-27",
+   "id": "7de2dcf9b4aa8efa",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
    "title": "1946: nasce la Repubblica. L'Assemblea Costituente a Montecitorio",
    "start": "2026-05-07T00:00:00+02:00",
    "venue": "Palazzo di Montecitorio (sede della Camera dei Deputati - Parlamento)",
@@ -26305,6 +26269,22 @@
    "tags": [],
    "end": "2027-01-30",
    "id": "1099f640783e5526",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "I volti di Palazzo Esposizioni Roma",
+   "start": "2026-11-29T00:00:00+01:00",
+   "venue": "Palazzo delle Esposizioni",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.palazzoesposizioniroma.it/evento/i-volti-di-palazzo-esposizioni-roma",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-30",
+   "id": "b6185c80dcc43681",
    "genre": "Exhibitions",
    "family": false
   },
