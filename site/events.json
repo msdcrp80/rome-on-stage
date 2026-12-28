@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:20:42+01:00",
+ "generated": "2026-12-28T14:21:44+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -11,15 +11,15 @@
   },
   "auditorium": {
    "ok": true,
-   "count": 180
+   "count": 176
   },
   "brancaccio": {
    "ok": true,
-   "count": 148
+   "count": 149
   },
   "salaumberto": {
    "ok": true,
-   "count": 88
+   "count": 86
   },
   "olimpico": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "teatrodiroma": {
    "ok": true,
-   "count": 69
+   "count": 70
   },
   "vittoria": {
    "ok": true,
@@ -43,11 +43,11 @@
   },
   "lazzaroni": {
    "ok": true,
-   "count": 26
+   "count": 25
   },
   "teatroverde": {
    "ok": true,
-   "count": 33
+   "count": 32
   },
   "lemaschere": {
    "ok": true,
@@ -83,7 +83,7 @@
   },
   "incontri": {
    "ok": true,
-   "count": 22
+   "count": 20
   },
   "comune": {
    "ok": true,
@@ -370,54 +370,6 @@
    "family": false
   },
   {
-   "title": "03:33 Prima della fine - Il Polo del fantastico: rete nazionale dedicata alle culture dell’immaginario",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "VIA DELLA STAZIONE DI CESANO 402",
-   "hall": "",
-   "category": "Incontro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/polo-fantastico-culture-immaginario-27-dicembre-2026.html",
-   "ticket_url": "",
-   "source": "incontri",
-   "tags": [],
-   "end": null,
-   "id": "413735eedd8fb6e0",
-   "genre": "Talks",
-   "family": false
-  },
-  {
-   "title": "05 - Riunione Condominiale",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "Teatro de' Servi",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/05-riunione-condominiale/299826",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-10",
-   "id": "414e50b5079934a0",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Call | le scritture della disobbedienza",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "Teatro del Lido di Ostia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "5897e3fefe7af87a",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Donne da buttare",
    "start": "2026-12-27T00:00:00+01:00",
    "venue": "Teatro Golden",
@@ -431,22 +383,6 @@
    "end": "2026-12-28",
    "id": "0c915a63b67cb011",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Emanuele Urso & His Sextet – From Swing to Bop",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "Casa del Jazz",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.casadeljazz.com/evento/emanuele-urso-his-sextet-from-swing-to-bop/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "877e7a2b80f025fb",
-   "genre": "Concerts",
    "family": false
   },
   {
@@ -466,26 +402,24 @@
    "family": false
   },
   {
-   "title": "Il racconto dei ghiacci",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "Teatro di Villa Lazzaroni",
+   "title": "Call | le scritture della disobbedienza",
+   "start": "2026-12-28T00:00:00+01:00",
+   "venue": "Teatro del Lido di Ostia",
    "hall": "",
-   "category": "",
-   "organizer": "Teatro di Villa Lazzaroni",
-   "url": "https://teatrovillalazzaroni.com/in-scena/stagione-2026-2027/",
-   "ticket_url": "https://www.i-ticket.it/eventi?s=lazzaroni&page=1",
-   "source": "lazzaroni",
-   "tags": [
-    "bambini"
-   ],
-   "end": null,
-   "id": "31bc06afa7f78e73",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2026-12-30",
+   "id": "95a1f9b11337efe5",
    "genre": "Theatre",
-   "family": true
+   "family": false
   },
   {
    "title": "Incanto di natale al municipio x",
-   "start": "2026-12-27T00:00:00+01:00",
+   "start": "2026-12-28T00:00:00+01:00",
    "venue": "Teatro del Lido di Ostia",
    "hall": "",
    "category": "Teatro",
@@ -495,13 +429,13 @@
    "source": "comune",
    "tags": [],
    "end": "2026-12-29",
-   "id": "5e8029d66bcec869",
+   "id": "598a7ed8ec03e7ef",
    "genre": "Theatre",
    "family": false
   },
   {
    "title": "Laboratori – 2026 / 2027",
-   "start": "2026-12-27T00:00:00+01:00",
+   "start": "2026-12-28T00:00:00+01:00",
    "venue": "Teatro Tor Bella Monaca",
    "hall": "",
    "category": "Teatro",
@@ -511,227 +445,8 @@
    "source": "comune",
    "tags": [],
    "end": "2026-12-30",
-   "id": "fb6e6c4bf1ede301",
+   "id": "4878cfc3ce22bdbb",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Sophie Calle",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/sophie-calle-visita-guidata-27dicembre/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "5cac98e0c884c8fa",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Assassinio Sull’orient Express",
-   "start": "2026-12-27T16:00:00+01:00",
-   "venue": "Teatro Brancaccio",
-   "hall": "",
-   "category": "prosa",
-   "organizer": "Teatro Brancaccio",
-   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/assassinio-sullorient-express/",
-   "ticket_url": "",
-   "source": "brancaccio",
-   "tags": [],
-   "end": null,
-   "id": "c70cf4922636735e",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Il lago dei cigni (Petr Il’ič Čajkovskij)",
-   "start": "2026-12-27T16:30:00+01:00",
-   "venue": "Teatro Costanzi",
-   "hall": "",
-   "category": "Ballet",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/",
-   "ticket_url": "https://www.ticketone.it/en/event/il-lago-dei-cigni-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243563/?affiliate=FND",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "81747ff004b87f15",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "Il Pifferaio di Hamelin",
-   "start": "2026-12-27T17:00:00+01:00",
-   "venue": "Teatro Verde",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Verde",
-   "url": "https://www.teatroverde.it/spettacolo/pifferaio-hamelin-pomeridiane-2/",
-   "ticket_url": "https://www.2tickets.it/biglietto/Evento/Dettaglio/1952990/T",
-   "source": "teatroverde",
-   "tags": [
-    "bambini",
-    "Famiglie a Teatro"
-   ],
-   "end": null,
-   "id": "f8d4bf9201607dfa",
-   "genre": "Theatre",
-   "family": true
-  },
-  {
-   "title": "L’esorcismo Di Don Tonino",
-   "start": "2026-12-27T17:00:00+01:00",
-   "venue": "Sala Umberto",
-   "hall": "",
-   "category": "commedia",
-   "organizer": "Sala Umberto",
-   "url": "https://salaumberto.com/spettacoli/stagione-2026-2027/lesorcismo-di-don-tonino/",
-   "ticket_url": "",
-   "source": "salaumberto",
-   "tags": [],
-   "end": null,
-   "id": "feda6195592eb36b",
-   "genre": "Comedy",
-   "family": false
-  },
-  {
-   "title": "MuSa Jazz Orchestra diretta da Roberto Spadoni",
-   "start": "2026-12-27T17:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Cavea",
-   "category": "Jazz",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/musa-jazz-orchestra-diretta-da-roberto-spadoni/",
-   "ticket_url": "",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "648a87893cc740ed",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "L’imbarazzo Della Scelta",
-   "start": "2026-12-27T17:30:00+01:00",
-   "venue": "Teatro Vittoria",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Vittoria",
-   "url": "https://www.teatrovittoria.it/spettacoli/limbarazzo-della-scelta-2/",
-   "ticket_url": "",
-   "source": "vittoria",
-   "tags": [
-    "fuori abbonamento"
-   ],
-   "end": null,
-   "id": "3d7974ae13dbe606",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Arthur Gremillion & Friends Community Choir",
-   "start": "2026-12-27T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Sinopoli",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/arthur-gremillion-friends-community-choir-2/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50065",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "f57200845977c18c",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Fabio Concato – “Altro di me”",
-   "start": "2026-12-27T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "D'autore",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/fabio-concato-altro-di-me/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51146",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "3fd97b35736231e5",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "“Dittico Circense” – “La Vertigine del Desiderio” e “Time to Loop”",
-   "start": "2026-12-27T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Teatro Studio Borgna",
-   "category": "Circo contemporaneo",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/dittico-circense-la-vertigine-del-desiderio-e-time-to-loop-2/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51046",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "81afdefc18fabfd8",
-   "genre": "Other",
-   "family": false
-  },
-  {
-   "title": "Max Gazzè – “L’ornamento delle cose secondarie”",
-   "start": "2026-12-27T20:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Petrassi",
-   "category": "Pop/Rock",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/max-gazze-lornamento-delle-cose-secondarie-2/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=45962",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "f6899abf471b75ec",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "L’esorcismo Di Don Tonino",
-   "start": "2026-12-27T21:00:00+01:00",
-   "venue": "Sala Umberto",
-   "hall": "",
-   "category": "commedia",
-   "organizer": "Sala Umberto",
-   "url": "https://salaumberto.com/spettacoli/stagione-2026-2027/lesorcismo-di-don-tonino/",
-   "ticket_url": "",
-   "source": "salaumberto",
-   "tags": [],
-   "end": null,
-   "id": "f825fc64d652063e",
-   "genre": "Comedy",
-   "family": false
-  },
-  {
-   "title": "FUBAR — Fucked Up Beyond All Recognition",
-   "start": "2026-12-28T00:00:00+01:00",
-   "venue": "Magma",
-   "hall": "",
-   "category": "Incontro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/388149-fubar-fucked-up-beyond-all-recognition,roma/",
-   "ticket_url": "",
-   "source": "incontri",
-   "tags": [],
-   "end": null,
-   "id": "26ccaa10da52a26e",
-   "genre": "Talks",
    "family": false
   },
   {
@@ -831,6 +546,22 @@
    "tags": [],
    "end": null,
    "id": "49593db562e0509b",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "05 - Riunione Condominiale",
+   "start": "2026-12-29T00:00:00+01:00",
+   "venue": "Teatro de' Servi",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.vivaticket.com/it/ticket/05-riunione-condominiale/299826",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "148e790b86ecfbcc",
    "genre": "Theatre",
    "family": false
   },
@@ -1831,6 +1562,54 @@
    "tags": [],
    "end": "2027-01-05",
    "id": "f12deec46f2c30d8",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Roma Capodarte 2027",
+   "start": "2027-01-01T00:00:00+01:00",
+   "venue": "Teatro India Teatro Valle",
+   "hall": "",
+   "category": "",
+   "organizer": "Teatro di Roma",
+   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/roma-capodarte-2027/",
+   "ticket_url": "",
+   "source": "teatrodiroma",
+   "tags": [],
+   "end": null,
+   "id": "68fcc560670fce58",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Roma Capodarte 2027 - Boom_Istruzioni per farsi brillare",
+   "start": "2027-01-01T00:00:00+01:00",
+   "venue": "Teatro Biblioteca Quarticciolo",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "977c5ed7fc382f51",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Roma Capodarte 2027 - La strega Bruttarella",
+   "start": "2027-01-01T00:00:00+01:00",
+   "venue": "Teatro Villa Pamphilj",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "977c5ed7fc382f51",
    "genre": "Theatre",
    "family": false
   },
@@ -3147,6 +2926,22 @@
    "family": false
   },
   {
+   "title": "Mamma me lo diceva sempre",
+   "start": "2027-01-08T00:00:00+01:00",
+   "venue": "Teatro Trastevere",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "ba830734abea5342",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Pericoloso",
    "start": "2027-01-08T00:00:00+01:00",
    "venue": "Off/Off Theatre",
@@ -3408,6 +3203,22 @@
    "id": "4e43d8ef8b3e5dc4",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Assassinio Sull’orient Express",
+   "start": "2027-01-09T16:00:00+01:00",
+   "venue": "Teatro Brancaccio",
+   "hall": "",
+   "category": "prosa",
+   "organizer": "Teatro Brancaccio",
+   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/assassinio-sullorient-express/",
+   "ticket_url": "",
+   "source": "brancaccio",
+   "tags": [],
+   "end": null,
+   "id": "d60ba4cfb398c856",
+   "genre": "Theatre",
+   "family": false
   },
   {
    "title": "L’esorcismo Di Don Tonino",
@@ -5685,22 +5496,6 @@
    "family": false
   },
   {
-   "title": "Supermagic Impossibile",
-   "start": "2027-01-21T00:00:00+01:00",
-   "venue": "Auditorium Conciliazione",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.supermagic.it/supermagic-impossibile-2027/",
-   "ticket_url": "www.ticketone.it/artist/supermagic",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-02-07",
-   "id": "0e307a8da0e5f3ec",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "À tout prix. Conversazioni sul collezionare",
    "start": "2027-01-21T00:00:00+01:00",
    "venue": "MAXXI",
@@ -6099,7 +5894,7 @@
    "start": "2027-01-23T00:00:00+01:00",
    "venue": "Nuovo Teatro Orione",
    "hall": "",
-   "category": "Teatro",
+   "category": "Danza",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/passi-di-luce/327897",
    "ticket_url": "",
@@ -6107,7 +5902,7 @@
    "tags": [],
    "end": null,
    "id": "7e368274b2f1b365",
-   "genre": "Theatre",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -9794,22 +9589,6 @@
    "tags": [],
    "end": null,
    "id": "1532ff8ee927ffdd",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "Shen Yun 2027",
-   "start": "2027-02-12T00:00:00+01:00",
-   "venue": "Auditorium Conciliazione",
-   "hall": "",
-   "category": "Danza",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://auditoriumconciliazione.it/spettacolo/shen-yun-2027/",
-   "ticket_url": "https://www.ticketone.it/artist/shen-yun/",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-02-28",
-   "id": "c210aedb6695723c",
    "genre": "Ballet & dance",
    "family": false
   },
@@ -17416,7 +17195,7 @@
    "start": "2027-04-08T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Teatro",
+   "category": "Danza",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-silvia-giliberto/323718",
    "ticket_url": "",
@@ -17424,7 +17203,7 @@
    "tags": [],
    "end": null,
    "id": "0e8bb6d6c17b22b7",
-   "genre": "Theatre",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -19603,6 +19382,22 @@
    "family": false
   },
   {
+   "title": "E Se Domani…",
+   "start": "2027-04-24T00:00:00+02:00",
+   "venue": "Teatro Brancaccio",
+   "hall": "",
+   "category": "one-man-woman-show",
+   "organizer": "Teatro Brancaccio",
+   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/e-se-domani-2027/",
+   "ticket_url": "",
+   "source": "brancaccio",
+   "tags": [],
+   "end": null,
+   "id": "f4fb2be8d24bf81c",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Piantala!",
    "start": "2027-04-24T00:00:00+02:00",
    "venue": "MAXXI",
@@ -19776,6 +19571,22 @@
    "end": null,
    "id": "71feaed10e518ca2",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Cristina D’Avena feat. Gem Boy Show",
+   "start": "2027-04-25T20:00:00+02:00",
+   "venue": "Auditorium Parco della Musica",
+   "hall": "Sala Santa Cecilia",
+   "category": "Pop/Rock",
+   "organizer": "Fondazione Musica per Roma",
+   "url": "https://www.auditorium.com/it/event/cristina-davena-feat-gem-boy-show/",
+   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51925",
+   "source": "auditorium",
+   "tags": [],
+   "end": null,
+   "id": "9ef10e4f4ba43de5",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -20043,7 +19854,7 @@
    "start": "2027-04-29T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Danza",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-elide-sulsenti/323715",
    "ticket_url": "",
@@ -20051,7 +19862,7 @@
    "tags": [],
    "end": null,
    "id": "aacc47a2ba1e3c87",
-   "genre": "Ballet & dance",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -25152,6 +24963,22 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "ea05b64d2859f954",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "Black Market, 5000 metri quadrati di shopping al chilo a Pratibus District",
+   "start": "2026-11-27T00:00:00+01:00",
+   "venue": "PratiBus District",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://black-market.it/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "78592917a10989c3",
    "genre": "Exhibitions",
    "family": false
   },
