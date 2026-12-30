@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:45:52+01:00",
+ "generated": "2026-12-30T13:03:12+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "auditorium": {
    "ok": true,
-   "count": 173
+   "count": 167
   },
   "brancaccio": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "salaumberto": {
    "ok": true,
-   "count": 87
+   "count": 86
   },
   "olimpico": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "marconi": {
    "ok": true,
-   "count": 30
+   "count": 29
   },
   "ninomanfredi": {
    "ok": true,
@@ -83,11 +83,11 @@
   },
   "incontri": {
    "ok": true,
-   "count": 21
+   "count": 24
   },
   "comune": {
    "ok": true,
-   "count": 364
+   "count": 376
   }
  },
  "events": [
@@ -322,22 +322,6 @@
    "family": false
   },
   {
-   "title": "Forza Venite Gente - Anniversario - Edizione Speciale",
-   "start": "2026-12-26T00:00:00+01:00",
-   "venue": "Nuovo Teatro Orione",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatrorione.it",
-   "ticket_url": "www.ticketone.it/artist/forza-gente-venite",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-29",
-   "id": "f8dd51188cb2bf42",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "La fabbrica di cioccolata - Wonka is back",
    "start": "2026-12-26T00:00:00+01:00",
    "venue": "Teatro Tirso de Molina",
@@ -360,12 +344,12 @@
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://eliseoteatro.it/spettacoli/stagione-2026-2027/marilyn/",
+   "url": "https://www.romatoday.it/eventi/violante-placido-marilyn-teatro-eliseo-26-dicembre-2026-3-gennaio-2027.html",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": "2027-01-03",
-   "id": "755c2c5babfb68f9",
+   "id": "d1cbe4c53d79f232",
    "genre": "Theatre",
    "family": false
   },
@@ -386,38 +370,6 @@
    "family": false
   },
   {
-   "title": "05 - Riunione Condominiale",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Teatro de' Servi",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/05-riunione-condominiale/299826",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-10",
-   "id": "148e790b86ecfbcc",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Call | le scritture della disobbedienza",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Teatro del Lido di Ostia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "53ccddbc2fb82edf",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Dialoghi sinfonici – Operette",
    "start": "2026-12-29T00:00:00+01:00",
    "venue": "Teatro Valle",
@@ -430,38 +382,6 @@
    "tags": [],
    "end": "2026-12-30",
    "id": "20b3125f3b0d1512",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "FRONTIERE + Il Villaggio Olimpico di Roma",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/frontiere-il-villaggio-olimpico-di-roma-visita-guidata-29dicembre/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "7b9a90be1cbd07d9",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Gianluca Galvani Art Ensemble – Omaggio a Fats Waller",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Casa del Jazz",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.casadeljazz.com/evento/gianluca-galvani-art-ensemble-omaggio-a-fats-waller/",
-   "ticket_url": "https://www.ticketone.it/en/event/christmas-in-jazz-casa-del-jazz-22391786",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "bd3c1600a23e4075",
    "genre": "Concerts",
    "family": false
   },
@@ -498,38 +418,6 @@
    "family": false
   },
   {
-   "title": "Incanto di natale al municipio x",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Teatro del Lido di Ostia",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/incanto-di-natale-al-municipio-x/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "2a31acacddbf8897",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Laboratori – 2026 / 2027",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/laboratori-2026-2027/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2026-12-30",
-   "id": "a0adde1eeeb8172a",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Niccolò Fettarappa - \"La sparanoia\"",
    "start": "2026-12-29T00:00:00+01:00",
    "venue": "Spazio Diamante",
@@ -543,38 +431,6 @@
    "end": "2027-01-03",
    "id": "9f97a1d903c1d343",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Shirin Neshat",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/shirin-neshat-visita-guidata-29dicembre/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "3749a340444d96ea",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Sophie Calle",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/sophie-calle-visita-guidata-29dicembre/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "d7be2c0b95a3038f",
-   "genre": "Exhibitions",
    "family": false
   },
   {
@@ -626,170 +482,18 @@
    "family": false
   },
   {
-   "title": "“Mamma ho perso l’aereo!” in concerto",
-   "start": "2026-12-29T16:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "Colonne sonore",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/mamma-ho-perso-laereo-in-concerto/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50654",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "308c3c91353de418",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "P-Funking Band",
-   "start": "2026-12-29T19:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Cavea",
-   "category": "Jazz",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/p-funking-band-2/",
-   "ticket_url": "",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "8dfb704098d251a6",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Il lago dei cigni (Petr Il’ič Čajkovskij)",
-   "start": "2026-12-29T20:00:00+01:00",
-   "venue": "Teatro Costanzi",
+   "title": "05 - Riunione Condominiale",
+   "start": "2026-12-30T00:00:00+01:00",
+   "venue": "Teatro de' Servi",
    "hall": "",
-   "category": "Ballet",
-   "organizer": "Teatro dell'Opera di Roma",
-   "url": "https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/",
-   "ticket_url": "https://www.ticketone.it/en/event/il-lago-dei-cigni-teatro-dellopera-di-roma-teatro-dellopera-di-roma-22243564/?affiliate=FND",
-   "source": "operaroma",
-   "tags": [],
-   "end": null,
-   "id": "25217607b037ece7",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "Max Gazzè – “L’ornamento delle cose secondarie”",
-   "start": "2026-12-29T20:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Petrassi",
-   "category": "Pop/Rock",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/max-gazze-lornamento-delle-cose-secondarie-4/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=45964",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "f005959f182a0266",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Vincent Bohanan & The Victorious Army",
-   "start": "2026-12-29T20:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Sinopoli",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/vincent-bohanan-the-victorious-army/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50077",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "245f5027791eb9bb",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "“Ricordati”",
-   "start": "2026-12-29T20:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Teatro Studio Borgna",
-   "category": "Circo contemporaneo",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/ricordati/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51048",
-   "source": "auditorium",
-   "tags": [
-    "Rassegne"
-   ],
-   "end": null,
-   "id": "f3804d22ca0f6e97",
-   "genre": "Other",
-   "family": false
-  },
-  {
-   "title": "Assassinio Sull’orient Express",
-   "start": "2026-12-29T20:30:00+01:00",
-   "venue": "Teatro Brancaccio",
-   "hall": "",
-   "category": "prosa",
-   "organizer": "Teatro Brancaccio",
-   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/assassinio-sullorient-express/",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.vivaticket.com/it/ticket/05-riunione-condominiale/299826",
    "ticket_url": "",
-   "source": "brancaccio",
+   "source": "comune",
    "tags": [],
-   "end": null,
-   "id": "d4cb26c37536cf71",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "L’esorcismo Di Don Tonino",
-   "start": "2026-12-29T20:30:00+01:00",
-   "venue": "Sala Umberto",
-   "hall": "",
-   "category": "commedia",
-   "organizer": "Sala Umberto",
-   "url": "https://salaumberto.com/spettacoli/stagione-2026-2027/lesorcismo-di-don-tonino/",
-   "ticket_url": "",
-   "source": "salaumberto",
-   "tags": [],
-   "end": null,
-   "id": "d412efbb9797dffa",
-   "genre": "Comedy",
-   "family": false
-  },
-  {
-   "title": "“Mamma ho perso l’aereo!” in concerto",
-   "start": "2026-12-29T20:30:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "Colonne sonore",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/mamma-ho-perso-laereo-in-concerto-2/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50657",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "edc2cb19226ee3f6",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "L’imbarazzo Della Scelta",
-   "start": "2026-12-29T21:00:00+01:00",
-   "venue": "Teatro Vittoria",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Vittoria",
-   "url": "https://www.teatrovittoria.it/spettacoli/limbarazzo-della-scelta-2/",
-   "ticket_url": "",
-   "source": "vittoria",
-   "tags": [
-    "fuori abbonamento"
-   ],
-   "end": null,
-   "id": "b849e3b3f82e1b31",
+   "end": "2027-01-10",
+   "id": "2452be469ecfe372",
    "genre": "Theatre",
    "family": false
   },
@@ -826,6 +530,22 @@
    "family": false
   },
   {
+   "title": "Call | le scritture della disobbedienza",
+   "start": "2026-12-30T00:00:00+01:00",
+   "venue": "Teatro del Lido di Ostia",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/call-le-scritture-della-disobbedienza/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "27600c1ed0a7d1cd",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Gordon Matta-Clark",
    "start": "2026-12-30T00:00:00+01:00",
    "venue": "MAXXI",
@@ -838,6 +558,38 @@
    "tags": [],
    "end": null,
    "id": "eeebc13fd8412767",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "Laboratori – 2026 / 2027",
+   "start": "2026-12-30T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/laboratori-2026-2027/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "c1fc60cb2a98e7ec",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Le avventure del Drago Arturo",
+   "start": "2026-12-30T00:00:00+01:00",
+   "venue": "MAXXI",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.maxxi.art/events/le-avventure-del-drago-arturo-30dicembre/",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": null,
+   "id": "0fb78189fb1c2ef2",
    "genre": "Exhibitions",
    "family": false
   },
@@ -1514,6 +1266,22 @@
    "family": false
   },
   {
+   "title": "Roma Capodarte 2027 - Stefano Rossini BR4et Jazz Brasileiro – Batuque Percussion 4",
+   "start": "2027-01-01T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/stefano-rossini-br4et-jazz-brasileiro-batuque-percussion-4/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "88373bdc05d31e15",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Sensing the Future",
    "start": "2027-01-01T00:00:00+01:00",
    "venue": "MAXXI",
@@ -1527,22 +1295,6 @@
    "end": null,
    "id": "8dd1fc59cac6ef71",
    "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Stefano Rossini BR4et Jazz Brasileiro – “Batuque Percussion 4”",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Casa del Jazz",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.casadeljazz.com/evento/stefano-rossini-br4et-jazz-brasileiro-batuque-percussion-4/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "88373bdc05d31e15",
-   "genre": "Concerts",
    "family": false
   },
   {
@@ -1901,7 +1653,7 @@
    "start": "2027-01-03T00:00:00+01:00",
    "venue": "Nuovo Teatro Orione",
    "hall": "",
-   "category": "Musica",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/un-natale-da-favola/325467",
    "ticket_url": "https://shop.vivaticket.com/it/sell/?cmd=prices&pcode=14677619&tcode=vt0000616&qubsq=011b13b1-dc07-4724-a748-7becaf4af2ea&qubsp=5879f379-9090-415a-b980-ce98b9904ebd&qubsts=1796135862&qubsc=bestunion&qubse=vivaticketserver&qubsrt=Safetynet&qubsh=a55c3dbf5d11680126276311d4382a3c",
@@ -1909,7 +1661,7 @@
    "tags": [],
    "end": null,
    "id": "63c22e26a17068fb",
-   "genre": "Concerts",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -2400,6 +2152,22 @@
    "end": null,
    "id": "5e69e97344eb1ad9",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Epifania al museo della FAO",
+   "start": "2027-01-06T00:00:00+01:00",
+   "venue": "FAO MuNe - Museo e Rete per l’Alimentazione e l’Agricoltura",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.romatoday.it/eventi/epifania-museo-fao-6-gennaio-2026.html",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": null,
+   "id": "848b60d81ce436c8",
+   "genre": "Exhibitions",
    "family": false
   },
   {
@@ -3102,6 +2870,25 @@
    "family": false
   },
   {
+   "title": "La bella e la bestia",
+   "start": "2027-01-09T00:00:00+01:00",
+   "venue": "Teatro Marconi",
+   "hall": "",
+   "category": "",
+   "organizer": "Teatro Marconi",
+   "url": "https://www.teatromarconi.it/spettacoli/1099/per-bambini-e-ragazzi/LA-BELLA-E-LA-BESTIA",
+   "ticket_url": "https://bv4.bigliettoveloce.it/spettacolo?id=68",
+   "source": "marconi",
+   "tags": [
+    "bambini",
+    "famiglie"
+   ],
+   "end": "2027-01-16",
+   "id": "d6c5f8ca4fd13f6c",
+   "genre": "Theatre",
+   "family": true
+  },
+  {
    "title": "La pazzia di Re Giorgio",
    "start": "2027-01-09T00:00:00+01:00",
    "venue": "Teatro Argentina",
@@ -3148,25 +2935,6 @@
    "id": "5bd62c829519cb23",
    "genre": "Talks",
    "family": false
-  },
-  {
-   "title": "La bella e la bestia",
-   "start": "2027-01-09T15:00:00+01:00",
-   "venue": "Teatro Marconi",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Marconi",
-   "url": "https://www.teatromarconi.it/spettacoli/1099/per-bambini-e-ragazzi/LA-BELLA-E-LA-BESTIA",
-   "ticket_url": "https://bv4.bigliettoveloce.it/spettacolo?id=68",
-   "source": "marconi",
-   "tags": [
-    "bambini",
-    "famiglie"
-   ],
-   "end": null,
-   "id": "4e43d8ef8b3e5dc4",
-   "genre": "Theatre",
-   "family": true
   },
   {
    "title": "Assassinio Sull’orient Express",
@@ -4194,6 +3962,22 @@
    "family": false
   },
   {
+   "title": "Gegè Munari Quintet “Play Standards”",
+   "start": "2027-01-15T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/gege-munari-quintet-play-standards/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "95ec41a7a82bc5bc",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Il Mio Amico Ayrton",
    "start": "2027-01-15T00:00:00+01:00",
    "venue": "Teatro Tor Bella Monaca",
@@ -4390,6 +4174,22 @@
    "family": false
   },
   {
+   "title": "Elisabetta Antonini – “The Beat goes on. Sulla strada della Beat Generation”",
+   "start": "2027-01-16T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/elisabetta-antonini-the-beat-goes-on-sulla-strada-della-beat-generation/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "f4d662d3f938ef36",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "GIOVANNI BELLUCCI in concerto",
    "start": "2027-01-16T00:00:00+01:00",
    "venue": "Teatro del Lido di Ostia",
@@ -4487,25 +4287,6 @@
    "id": "ba9be48fc1a80265",
    "genre": "Theatre",
    "family": false
-  },
-  {
-   "title": "Una Famiglia Da Incubo",
-   "start": "2027-01-16T15:00:00+01:00",
-   "venue": "Teatro Marconi",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Marconi",
-   "url": "https://www.teatromarconi.it/spettacoli/1100/per-bambini-e-ragazzi/UNA-FAMIGLIA-DA-INCUBO",
-   "ticket_url": "https://bv4.bigliettoveloce.it/spettacolo?id=69",
-   "source": "marconi",
-   "tags": [
-    "bambini",
-    "famiglie"
-   ],
-   "end": null,
-   "id": "8e594add7eae18f3",
-   "genre": "Theatre",
-   "family": true
   },
   {
    "title": "Captivo",
@@ -4708,6 +4489,22 @@
    "end": "2027-02-21",
    "id": "796b5749a1f6b7c1",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Edoardo Liberati Synthetics Trio – “Fading Corners”",
+   "start": "2027-01-17T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/edoardo-liberati-synthetics-trio-fading-corners/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "bf824a1358b22f47",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -5476,6 +5273,22 @@
    "family": false
   },
   {
+   "title": "Partiture per uno sguardo rovescio / 2",
+   "start": "2027-01-21T00:00:00+01:00",
+   "venue": "MACRO",
+   "hall": "",
+   "category": "Incontro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.museomacro.it/evento/partiture-per-uno-sguardo-rovescio-2",
+   "ticket_url": "",
+   "source": "incontri",
+   "tags": [],
+   "end": null,
+   "id": "8cf70326927a1126",
+   "genre": "Talks",
+   "family": false
+  },
+  {
    "title": "Quartett",
    "start": "2027-01-21T00:00:00+01:00",
    "venue": "Teatro Torlonia",
@@ -5688,6 +5501,22 @@
    "family": false
   },
   {
+   "title": "Sonia Ziccardi – “Driade”",
+   "start": "2027-01-22T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/sonia-ziccardi-driade/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "7cc33efa0a86ed52",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Tutto A Posto",
    "start": "2027-01-22T00:00:00+01:00",
    "venue": "Teatro Belli",
@@ -5886,6 +5715,22 @@
    "family": false
   },
   {
+   "title": "Nicola Concettini Quintet – “In becoming”",
+   "start": "2027-01-23T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/nicola-concettini-quintet-in-becoming/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "3fc10e51eb975d50",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Passi Di Luce",
    "start": "2027-01-23T00:00:00+01:00",
    "venue": "Nuovo Teatro Orione",
@@ -6072,6 +5917,22 @@
    ],
    "end": null,
    "id": "5191cc7a7cfbdef3",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
+   "title": "Danilo Blaiotta piano solo – “Around Paolo Conte”",
+   "start": "2027-01-24T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/danilo-blaiotta-piano-solo-around-paolo-conte/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "530beee3d055fd95",
    "genre": "Concerts",
    "family": false
   },
@@ -6562,6 +6423,22 @@
    "family": false
   },
   {
+   "title": "Profit e no-profit nel settore culturale: Enti del Terzo Settore e Aziende a confronto",
+   "start": "2027-01-26T00:00:00+01:00",
+   "venue": "Auditorium Albergotti",
+   "hall": "",
+   "category": "Incontro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.auditoriumalbergotti.roma.it/it/eventi/profit-e-no-profit-nel-settore-culturale-enti-del-terzo-settore-e-aziende-confronto",
+   "ticket_url": "",
+   "source": "incontri",
+   "tags": [],
+   "end": null,
+   "id": "d26ed381a0d9017f",
+   "genre": "Talks",
+   "family": false
+  },
+  {
    "title": "San costanzo show amici di miazia",
    "start": "2027-01-26T00:00:00+01:00",
    "venue": "Teatro Ghione",
@@ -7022,6 +6899,22 @@
    "family": false
   },
   {
+   "title": "Partiture per uno sguardo rovescio / 3",
+   "start": "2027-01-28T00:00:00+01:00",
+   "venue": "MACRO",
+   "hall": "",
+   "category": "Incontro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.museomacro.it/evento/partiture-per-uno-sguardo-rovescio-3",
+   "ticket_url": "",
+   "source": "incontri",
+   "tags": [],
+   "end": null,
+   "id": "c76fd60133368044",
+   "genre": "Talks",
+   "family": false
+  },
+  {
    "title": "Sess'a Pil",
    "start": "2027-01-28T00:00:00+01:00",
    "venue": "Teatro Parioli",
@@ -7186,6 +7079,22 @@
    "family": false
   },
   {
+   "title": "Marilena Paradisi, Natalino Marchetti – “Blue prelude”",
+   "start": "2027-01-29T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/marilena-paradisi-natalino-marchetti-blue-prelude/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "a0117d52ecc0e935",
+   "genre": "Concerts",
+   "family": false
+  },
+  {
    "title": "Ogni stupida cosa",
    "start": "2027-01-29T00:00:00+01:00",
    "venue": "Teatro di Villa Lazzaroni",
@@ -7313,6 +7222,22 @@
    "end": "2027-01-31",
    "id": "7e163a5827435ec8",
    "genre": "Ballet & dance",
+   "family": false
+  },
+  {
+   "title": "Giulio Gentile Trio – “Dreams Museum”",
+   "start": "2027-01-30T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/giulio-gentile-trio-dreams-museum/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "74104a7927ed7ec0",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -7486,6 +7411,22 @@
    "end": null,
    "id": "a2a164315bd2c1c0",
    "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Antonello Sorrentino Quartet – “Nicanora”",
+   "start": "2027-01-31T00:00:00+01:00",
+   "venue": "Casa del Jazz",
+   "hall": "",
+   "category": "Musica",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.casadeljazz.com/evento/antonello-sorrentino-quartet-nicanora/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "90afdb9903778ec0",
+   "genre": "Concerts",
    "family": false
   },
   {
@@ -13095,6 +13036,22 @@
    "family": false
   },
   {
+   "title": "Dimmi di sì",
+   "start": "2027-03-06T00:00:00+01:00",
+   "venue": "Teatro Villa Pamphilj",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/dimmi-di-si/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "bdbc4305ce8c817f",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Flusso",
    "start": "2027-03-06T00:00:00+01:00",
    "venue": "Teatro India",
@@ -13140,6 +13097,22 @@
    "end": null,
    "id": "af064de4c75442dc",
    "genre": "Classical",
+   "family": false
+  },
+  {
+   "title": "Storie dall’altro mondo",
+   "start": "2027-03-06T00:00:00+01:00",
+   "venue": "Teatro Villa Pamphilj",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/storie-dallaltro-mondo/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "e0ac5c349b94bd25",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -13343,7 +13316,7 @@
    "family": false
   },
   {
-   "title": "Travolta da un insolito destino",
+   "title": "TRAVOLTA (da un insolito sogno nel colorato delirio di primavera)",
    "start": "2027-03-07T00:00:00+01:00",
    "venue": "Teatro Tor Bella Monaca",
    "hall": "",
@@ -13986,6 +13959,22 @@
    "id": "27530e5f947fe7b7",
    "genre": "Theatre",
    "family": true
+  },
+  {
+   "title": "Heroes",
+   "start": "2027-03-13T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/heroes/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-03-14",
+   "id": "49a5ce83040d181e",
+   "genre": "Theatre",
+   "family": false
   },
   {
    "title": "Mani Nella Terra",
@@ -15330,6 +15319,22 @@
    "family": false
   },
   {
+   "title": "FIABE DIPINTE | Il giardiniere dei sogni e altri racconti",
+   "start": "2027-03-21T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/fiabe-dipinte-il-giardiniere-dei-sogni-e-altri-racconti/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "ed22502c0caf7655",
+   "genre": "Theatre",
+   "family": true
+  },
+  {
    "title": "Massimo Recalcati",
    "start": "2027-03-21T00:00:00+01:00",
    "venue": "Auditorium Conciliazione",
@@ -15670,6 +15675,22 @@
    "tags": [],
    "end": "2027-03-27",
    "id": "286b4efa87bab369",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Stabat Mater",
+   "start": "2027-03-23T00:00:00+01:00",
+   "venue": "Teatro Tor Bella Monaca",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/stabat-mater-2/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-03-27",
+   "id": "b29b7016a6440855",
    "genre": "Theatre",
    "family": false
   },
@@ -17191,7 +17212,7 @@
    "start": "2027-04-08T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Teatro",
+   "category": "Danza",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-silvia-giliberto/323718",
    "ticket_url": "",
@@ -17199,7 +17220,7 @@
    "tags": [],
    "end": null,
    "id": "0e8bb6d6c17b22b7",
-   "genre": "Theatre",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -21410,6 +21431,22 @@
    "family": false
   },
   {
+   "title": "Meglio Dal Vivo",
+   "start": "2027-05-15T20:30:00+02:00",
+   "venue": "Teatro Brancaccio",
+   "hall": "",
+   "category": "",
+   "organizer": "Teatro Brancaccio",
+   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/meglio-dal-vivo/",
+   "ticket_url": "",
+   "source": "brancaccio",
+   "tags": [],
+   "end": null,
+   "id": "4f1d71e24ea65710",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "CONCERTO PER UNO SCONOSCIUTO - Dimore Creative",
    "start": "2027-05-16T00:00:00+02:00",
    "venue": "Teatro Biblioteca Quarticciolo",
@@ -21715,7 +21752,7 @@
    "start": "2027-05-20T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Danza",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-aurora-orsini/323714",
    "ticket_url": "",
@@ -21723,7 +21760,7 @@
    "tags": [],
    "end": null,
    "id": "30b483b79aedc1cf",
-   "genre": "Ballet & dance",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -22068,6 +22105,22 @@
    "end": null,
    "id": "2ebf77832e301cae",
    "genre": "Ballet & dance",
+   "family": false
+  },
+  {
+   "title": "Radio Tortura. Triste radiodramma teatrale per esseri umani e non.",
+   "start": "2027-05-23T00:00:00+02:00",
+   "venue": "Teatro Villa Pamphilj",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://teatriincomune.roma.it/events/radio-tortura-triste-radiodramma-teatrale-per-esseri-umani-e-non/",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": null,
+   "id": "9aa5d3db544b8ec1",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -24755,6 +24808,22 @@
    "family": false
   },
   {
+   "title": "La Coppa Davis esposta alla Galleria Alberto Sordi di Roma",
+   "start": "2026-12-24T00:00:00+01:00",
+   "venue": "Galleria Alberto Sordi (già Colonna)",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.fitp.it/Federazione/News/Attivita-nazionale/trophy-tour-davis-cup-roma-galleria-alberto-sordi",
+   "ticket_url": "",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-04",
+   "id": "7a6dc5973d4ae7ac",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
    "title": "Rachel Davidson // Rocketgirl a Insula Gallery",
    "start": "2026-12-19T00:00:00+01:00",
    "venue": "MAM - Media Art Museum",
@@ -24783,22 +24852,6 @@
    "tags": [],
    "end": "2027-01-06",
    "id": "ca65a93af8791574",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Le avventure del Drago Arturo",
-   "start": "2026-12-30T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/le-avventure-del-drago-arturo-30dicembre/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2027-01-06",
-   "id": "0fb78189fb1c2ef2",
    "genre": "Exhibitions",
    "family": false
   },
@@ -25007,6 +25060,22 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "ea05b64d2859f954",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "Christmas Garden",
+   "start": "2026-11-19T00:00:00+01:00",
+   "venue": "Orto Botanico",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://christmas-garden.it/",
+   "ticket_url": "https://www.vivaticket.com/it/ticket/christmas-garden/320189",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "27c9dc7ddcd58ed8",
    "genre": "Exhibitions",
    "family": false
   },
@@ -26937,12 +27006,12 @@
    "hall": "",
    "category": "Mostra",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/384977-nino-migliori-codice-tempo,roma/",
+   "url": "https://museonazionaleromano.it/2026/11/nino-migliori-a-palazzo-altemps/",
    "ticket_url": "",
    "source": "mostre",
    "tags": [],
    "end": "2027-02-28",
-   "id": "8870177ed39cc128",
+   "id": "3b3163d3a90644d8",
    "genre": "Exhibitions",
    "family": false
   },
@@ -27269,7 +27338,7 @@
   {
    "title": "NEGOTIVM. Roma e il mercato del mondo",
    "start": "2026-12-22T00:00:00+01:00",
-   "venue": "MuCiv - Museo delle Civiltà",
+   "venue": "Castel Sant'Angelo",
    "hall": "",
    "category": "Mostra",
    "organizer": "060608 (Roma Capitale)",
