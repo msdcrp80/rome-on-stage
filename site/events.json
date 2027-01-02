@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:59:04+01:00",
+ "generated": "2027-01-02T12:38:29+01:00",
  "sources": {
   "operaroma": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "auditorium": {
    "ok": true,
-   "count": 163
+   "count": 160
   },
   "brancaccio": {
    "ok": true,
@@ -19,15 +19,15 @@
   },
   "salaumberto": {
    "ok": true,
-   "count": 83
+   "count": 82
   },
   "olimpico": {
    "ok": true,
-   "count": 38
+   "count": 37
   },
   "teatrodiroma": {
    "ok": true,
-   "count": 69
+   "count": 68
   },
   "vittoria": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "manzoni": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "lazzaroni": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "sancarlino": {
    "ok": true,
-   "count": 30
+   "count": 29
   },
   "marconi": {
    "ok": true,
@@ -79,15 +79,15 @@
   },
   "mostre": {
    "ok": true,
-   "count": 241
+   "count": 236
   },
   "incontri": {
    "ok": true,
-   "count": 26
+   "count": 25
   },
   "comune": {
    "ok": true,
-   "count": 378
+   "count": 372
   }
  },
  "events": [
@@ -274,22 +274,6 @@
    "family": true
   },
   {
-   "title": "ORARIO BOTTEGHINO Orari botteghino",
-   "start": "2026-12-23T00:00:00+01:00",
-   "venue": "Teatro Manzoni",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Manzoni",
-   "url": "https://teatromanzoniroma.it/programma/buone-feste/",
-   "ticket_url": null,
-   "source": "manzoni",
-   "tags": [],
-   "end": "2027-01-01",
-   "id": "feb0723a7da63b04",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "Abracadabra 2026",
    "start": "2026-12-26T00:00:00+01:00",
    "venue": "Teatro Ghione",
@@ -354,38 +338,6 @@
    "family": false
   },
   {
-   "title": "Grasso è bello! Capodanno al Teatro Belli",
-   "start": "2026-12-27T00:00:00+01:00",
-   "venue": "Teatro Belli",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.romatoday.it/eventi/grasso-bello-capodanno-teatro-belli.html",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-01",
-   "id": "49cf53c2fe6903f7",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Grasso è bello!",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Teatro Belli",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/grasso-e-bello/326977",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-01",
-   "id": "e69e554cf6356852",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "I Migliori Danni",
    "start": "2026-12-29T00:00:00+01:00",
    "venue": "Teatro Parioli",
@@ -418,22 +370,6 @@
    "family": false
   },
   {
-   "title": "Una giornata qualunque - ANNULLATO",
-   "start": "2026-12-29T00:00:00+01:00",
-   "venue": "Teatro Belli",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://zero.eu/it/eventi/384646-una-giornata-qualunque,roma/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": "2027-01-01",
-   "id": "08d92e0550ffc2c3",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
    "title": "È TORNATO CAROSELLO! contro il logorio della vita moderna!",
    "start": "2026-12-29T00:00:00+01:00",
    "venue": "Teatro Manzoni",
@@ -451,7 +387,7 @@
   },
   {
    "title": "05 - Riunione Condominiale",
-   "start": "2027-01-01T00:00:00+01:00",
+   "start": "2027-01-02T00:00:00+01:00",
    "venue": "Teatro de' Servi",
    "hall": "",
    "category": "Teatro",
@@ -461,252 +397,8 @@
    "source": "comune",
    "tags": [],
    "end": "2027-01-10",
-   "id": "bc6e276d076fa9d7",
+   "id": "ef3feed5f5f66d26",
    "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "1° gennaio. roma capodarte 2027: nel segno di nicolini per i 50 anni dell’estate romana | cantiere nerone – studio n.2",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Teatro Tor Bella Monaca",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana-cantiere-nerone-studio-n-2/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "397f28c1a3060cef",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "BOOM_istruzioni per farsi brillare | Gioia Salvatori",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://teatriincomune.roma.it/events/boom_istruzioni-per-farsi-brillare-gioia-salvatori/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "eff2a87fcb320bff",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Capodarte 2027 all'Archivio Storico Capitolino - SOLD OUT",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Archivio Storico Capitolino",
-   "hall": "",
-   "category": "Incontro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "",
-   "ticket_url": "",
-   "source": "incontri",
-   "tags": [],
-   "end": null,
-   "id": "6793616f0fc0fa62",
-   "genre": "Talks",
-   "family": false
-  },
-  {
-   "title": "Il corpo gioca e il gioco riunisce",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/il-corpo-gioca-e-il-gioco-riunisce-1gennaio/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "275069d9e9bd90a3",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Maurizio Battista – Se non vinco…imparo – SPECIALE INIZIO ANNO",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Teatro Olimpico",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Olimpico",
-   "url": "https://www.teatroolimpico.it/evento/maurizio-battista-se-non-vinco-imparo-speciale-inizio-anno/",
-   "ticket_url": "",
-   "source": "olimpico",
-   "tags": [],
-   "end": "2027-01-05",
-   "id": "f12deec46f2c30d8",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Roma Capodarte 2027",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Teatro India Teatro Valle",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro di Roma",
-   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/roma-capodarte-2027/",
-   "ticket_url": "",
-   "source": "teatrodiroma",
-   "tags": [],
-   "end": null,
-   "id": "68fcc560670fce58",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Roma Capodarte 2027 - Boom_Istruzioni per farsi brillare",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Teatro Biblioteca Quarticciolo",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "977c5ed7fc382f51",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Roma Capodarte 2027 - La strega Bruttarella",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Teatro Villa Pamphilj",
-   "hall": "",
-   "category": "Teatro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "977c5ed7fc382f51",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Roma Capodarte 2027 - Stefano Rossini BR4et Jazz Brasileiro – Batuque Percussion 4",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "Casa del Jazz",
-   "hall": "",
-   "category": "Musica",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.casadeljazz.com/evento/stefano-rossini-br4et-jazz-brasileiro-batuque-percussion-4/",
-   "ticket_url": "",
-   "source": "comune",
-   "tags": [],
-   "end": null,
-   "id": "88373bdc05d31e15",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "Sensing the Future",
-   "start": "2027-01-01T00:00:00+01:00",
-   "venue": "MAXXI",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.maxxi.art/events/sensing-the-future-visita-guidata-1gennaio/",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": null,
-   "id": "8dd1fc59cac6ef71",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Capodarte 2027 – “Il Primo Ballo. Invasione di balli sociali in Auditorium”",
-   "start": "2027-01-01T15:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Spazi vari",
-   "category": "Danza",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/capodarte-2027-il-primo-ballo-invasione-di-balli-sociali-in-auditorium/",
-   "ticket_url": "",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "6c59181759cf7bec",
-   "genre": "Ballet & dance",
-   "family": false
-  },
-  {
-   "title": "L’imbarazzo Della Scelta",
-   "start": "2027-01-01T17:30:00+01:00",
-   "venue": "Teatro Vittoria",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro Vittoria",
-   "url": "https://www.teatrovittoria.it/spettacoli/limbarazzo-della-scelta-2/",
-   "ticket_url": "",
-   "source": "vittoria",
-   "tags": [
-    "fuori abbonamento"
-   ],
-   "end": null,
-   "id": "1967ffb1ac2c6c4f",
-   "genre": "Theatre",
-   "family": false
-  },
-  {
-   "title": "Vincent Tharpe & Kenosis",
-   "start": "2027-01-01T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Sinopoli",
-   "category": "Gospel",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/vincent-tharpe-kenosis-2/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=50086",
-   "source": "auditorium",
-   "tags": [
-    "Festival"
-   ],
-   "end": null,
-   "id": "579273eaba02ae0c",
-   "genre": "Concerts",
-   "family": false
-  },
-  {
-   "title": "“Alla scoperta di Morricone vol.3” – Ensemble Symphony Orchestra diretta da Giacomo Loprieno",
-   "start": "2027-01-01T18:00:00+01:00",
-   "venue": "Auditorium Parco della Musica",
-   "hall": "Sala Santa Cecilia",
-   "category": "Contemporanea",
-   "organizer": "Fondazione Musica per Roma",
-   "url": "https://www.auditorium.com/it/event/alla-scoperta-di-morricone-vol-3-ensemble-symphony-orchestra-diretta-da-giacomo-loprieno/",
-   "ticket_url": "https://www.auditorium.com/ticket-one/?eid=51129",
-   "source": "auditorium",
-   "tags": [],
-   "end": null,
-   "id": "255c7a5fccb2620a",
-   "genre": "Classical",
-   "family": false
-  },
-  {
-   "title": "L’esorcismo Di Don Tonino",
-   "start": "2027-01-01T18:30:00+01:00",
-   "venue": "Sala Umberto",
-   "hall": "",
-   "category": "commedia",
-   "organizer": "Sala Umberto",
-   "url": "https://salaumberto.com/spettacoli/stagione-2026-2027/lesorcismo-di-don-tonino/",
-   "ticket_url": "",
-   "source": "salaumberto",
-   "tags": [],
-   "end": null,
-   "id": "059bc40c2f8c3101",
-   "genre": "Comedy",
    "family": false
   },
   {
@@ -740,24 +432,6 @@
    "id": "54ecdec1eea611ae",
    "genre": "Comedy",
    "family": false
-  },
-  {
-   "title": "Le Favole di Esopo",
-   "start": "2027-01-02T16:30:00+01:00",
-   "venue": "Teatro San Carlino",
-   "hall": "",
-   "category": "",
-   "organizer": "Teatro San Carlino",
-   "url": "https://www.sancarlino.it/le-favole-di-esopo/",
-   "ticket_url": "https://www.sancarlino.it/eventi/le-favole-di-esopo-sabato-2-gennaio-ore-16-30/",
-   "source": "sancarlino",
-   "tags": [
-    "bambini"
-   ],
-   "end": null,
-   "id": "c20aa8b2856bbb67",
-   "genre": "Theatre",
-   "family": true
   },
   {
    "title": "La Libreria Fantastica",
@@ -1338,7 +1012,7 @@
    "ticket_url": "",
    "source": "comune",
    "tags": [],
-   "end": "2027-01-17",
+   "end": null,
    "id": "bf094150411f21ef",
    "genre": "Theatre",
    "family": false
@@ -2198,6 +1872,22 @@
    "family": false
   },
   {
+   "title": "\"5 - Atto unico d'amore\" al Teatro IF",
+   "start": "2027-01-09T00:00:00+01:00",
+   "venue": "Teatro IF",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.romatoday.it/eventi/5-atto-unico-amore-teatro-if-9-10-gennaio-2027.html",
+   "ticket_url": "",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "20cbf0a85d85608f",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
    "title": "Albainclemente",
    "start": "2027-01-09T00:00:00+01:00",
    "venue": "Teatro della Cometa",
@@ -2226,22 +1916,6 @@
    "tags": [],
    "end": null,
    "id": "589a88d112a18834",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "Elena Giannotti",
-   "start": "2027-01-09T00:00:00+01:00",
-   "venue": "MACRO",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.museomacro.it/evento/elena-giannotti",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2027-01-10",
-   "id": "e6813678a7709259",
    "genre": "Exhibitions",
    "family": false
   },
@@ -2854,15 +2528,15 @@
    "start": "2027-01-12T00:00:00+01:00",
    "venue": "Mattatoio",
    "hall": "",
-   "category": "Mostra",
+   "category": "Incontro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.mattatoioroma.it/evento/lavoro-e-lotte-degli-autoferrotranvieri-a-roma",
    "ticket_url": "",
-   "source": "mostre",
+   "source": "incontri",
    "tags": [],
    "end": null,
-   "id": "db1472abf29bacd4",
-   "genre": "Exhibitions",
+   "id": "85064cf9ab1a02de",
+   "genre": "Talks",
    "family": false
   },
   {
@@ -4741,6 +4415,22 @@
    "tags": [],
    "end": "2027-01-24",
    "id": "f77b024ea3d0f1d7",
+   "genre": "Theatre",
+   "family": false
+  },
+  {
+   "title": "Supermagic Impossibile",
+   "start": "2027-01-21T00:00:00+01:00",
+   "venue": "Auditorium Conciliazione",
+   "hall": "",
+   "category": "Teatro",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://www.supermagic.it/supermagic-impossibile-2027/",
+   "ticket_url": "www.ticketone.it/artist/supermagic",
+   "source": "comune",
+   "tags": [],
+   "end": "2027-02-07",
+   "id": "0e307a8da0e5f3ec",
    "genre": "Theatre",
    "family": false
   },
@@ -8406,7 +8096,7 @@
    "start": "2027-02-08T00:00:00+01:00",
    "venue": "Auditorium Conciliazione",
    "hall": "",
-   "category": "Teatro",
+   "category": "Classical",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://auditoriumconciliazione.it/spettacolo/margherita-vicario/",
    "ticket_url": "https://auditoriumconciliazione.it/tickets/?event=margherita-vicario",
@@ -8414,7 +8104,7 @@
    "tags": [],
    "end": null,
    "id": "a826436f321f1bab",
-   "genre": "Theatre",
+   "genre": "Classical",
    "family": false
   },
   {
@@ -14326,22 +14016,6 @@
    "family": false
   },
   {
-   "title": "Spot! Jannis Kounellis",
-   "start": "2027-03-17T00:00:00+01:00",
-   "venue": "Palazzo delle Esposizioni",
-   "hall": "",
-   "category": "Incontro",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.palazzoesposizioniroma.it/evento/spot-jannis-kounellis",
-   "ticket_url": "",
-   "source": "incontri",
-   "tags": [],
-   "end": null,
-   "id": "1977e533509f8a23",
-   "genre": "Talks",
-   "family": false
-  },
-  {
    "title": "Non c’è due senza me",
    "start": "2027-03-17T17:00:00+01:00",
    "venue": "Teatro Vittoria",
@@ -14640,12 +14314,12 @@
    "hall": "",
    "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.vivaticket.com/it/ticket/luca-ravenna/303476",
+   "url": "https://auditoriumconciliazione.it/spettacolo/luca-ravenna-3/",
    "ticket_url": "",
    "source": "comune",
    "tags": [],
    "end": null,
-   "id": "0f823af6c8a3fe62",
+   "id": "f761732a66f20252",
    "genre": "Theatre",
    "family": false
   },
@@ -19615,7 +19289,7 @@
    "start": "2027-04-29T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Teatro",
+   "category": "Danza",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-elide-sulsenti/323715",
    "ticket_url": "",
@@ -19623,7 +19297,7 @@
    "tags": [],
    "end": null,
    "id": "aacc47a2ba1e3c87",
-   "genre": "Theatre",
+   "genre": "Ballet & dance",
    "family": false
   },
   {
@@ -21512,7 +21186,7 @@
    "start": "2027-05-20T00:00:00+02:00",
    "venue": "Sala Casella",
    "hall": "",
-   "category": "Danza",
+   "category": "Teatro",
    "organizer": "060608 (Roma Capitale)",
    "url": "https://www.vivaticket.com/it/ticket/assoli-aurora-orsini/323714",
    "ticket_url": "",
@@ -21520,7 +21194,7 @@
    "tags": [],
    "end": null,
    "id": "30b483b79aedc1cf",
-   "genre": "Ballet & dance",
+   "genre": "Theatre",
    "family": false
   },
   {
@@ -24378,22 +24052,6 @@
  ],
  "exhibitions": [
   {
-   "title": "Chloé Delarue - TAFAA – SIGNAL (SPIN AN EMPTY VESSEL, THIS IS FINE)",
-   "start": "2026-12-19T00:00:00+01:00",
-   "venue": "Istituto Svizzero",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.istitutosvizzero.it/arte/tafaa-signal-spin-an-empty-vessel-this-is-fine",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2027-01-01",
-   "id": "461d2ea13e9ac7e8",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
    "title": "Dayanita Singh. Archivio",
    "start": "2026-09-25T00:00:00+02:00",
    "venue": "ETRU - Museo Nazionale Etrusco di Villa Giulia",
@@ -24710,6 +24368,22 @@
    "tags": [],
    "end": "2027-01-10",
    "id": "ea05b64d2859f954",
+   "genre": "Exhibitions",
+   "family": false
+  },
+  {
+   "title": "Christmas Garden",
+   "start": "2026-11-19T00:00:00+01:00",
+   "venue": "Orto Botanico",
+   "hall": "",
+   "category": "Mostra",
+   "organizer": "060608 (Roma Capitale)",
+   "url": "https://christmas-garden.it/",
+   "ticket_url": "https://www.vivaticket.com/it/ticket/christmas-garden/320189",
+   "source": "mostre",
+   "tags": [],
+   "end": "2027-01-10",
+   "id": "27c9dc7ddcd58ed8",
    "genre": "Exhibitions",
    "family": false
   },
@@ -26790,22 +26464,6 @@
    "tags": [],
    "end": "2027-03-21",
    "id": "da7582d8ab21380f",
-   "genre": "Exhibitions",
-   "family": false
-  },
-  {
-   "title": "In viaggio con Ileana",
-   "start": "2026-11-22T00:00:00+01:00",
-   "venue": "Palazzo delle Esposizioni",
-   "hall": "",
-   "category": "Mostra",
-   "organizer": "060608 (Roma Capitale)",
-   "url": "https://www.palazzoesposizioniroma.it/evento/in-viaggio-con-ileana",
-   "ticket_url": "",
-   "source": "mostre",
-   "tags": [],
-   "end": "2027-03-21",
-   "id": "13660cb7672a6ccf",
    "genre": "Exhibitions",
    "family": false
   },
